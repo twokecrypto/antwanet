@@ -1,0 +1,7 @@
+# Min ak ekstraksyon resous
+
+Katab sa a rezève pou sijè B.99 ki soti nan Pwoje_A.md.
+
+Estati: katab pare, atik prensipal la poko ekri.
+
+Règ: pa mete fichye sa a nan done fòmasyon. Lè atik la ekri, li dwe vin nan fichye $(@{Kod=B.99; Tit=Min ak ekstraksyon resous; Dosye=min_ekstraksyon_resous; ChemenEgziste=; Liv=}.Dosye).md ak seksyon Metadone, Rezime, Mo Kle, Sou-sijè, epi Atik.

@@ -1,0 +1,1214 @@
+# Endèks Sous Gramè
+
+Sous: Koleksyon Antwanèt
+
+Kòd sous baz yo sèvi pou tout paj gramè yo. Paj yo pa kopye tèks sous yo; yo sèvi ak sous yo pou kad òtograf, grafèm, aprantisaj, ak pwen gramè jeneral.
+
+- AKA-ORTO - Akademi Kreyòl Ayisyen - kad òtograf, grafèm, lekti, ekriti, ak zouti referans - https://www.akademikreyol.net/
+- AKA-GRAFEM - Dokiman grafèm Akademi Kreyòl - 32 grafèm ak fonèm kòm baz aprantisaj grafi - https://assets.zyrosite.com/A0xVkRMJGJsZ9qOx/krita-konkou-chan-sou-grafa-m-1lMH63MFns8A6Yok.pdf
+- MIT-GRAM - Gid gramè kreyòl MIT D-Lab - prensip òtograf, son, fraz, ak baz gramè - https://web.mit.edu/D-Lab/Website%20Redo/haiti/creole_grammar.pdf
+- MIT-AYITI - MIT-Ayiti - aprantisaj aktif an kreyòl ak glosè domèn syans - https://haiti.mit.edu/glossaryglose/
+- WIK-GRAM - Atik referans sou kreyòl ayisyen - apèsi sou òtograf, mak tan, ak estrikti fraz pou konpare ak sous prensipal yo - https://en.wikipedia.org/wiki/Haitian_Creole
+
+- GR-0001 - grafèm ak fonèm nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0002 - grafèm ak fonèm nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0003 - grafèm ak fonèm nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0004 - grafèm ak fonèm nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0005 - grafèm ak fonèm nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0006 - grafèm ak fonèm nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0007 - grafèm ak fonèm nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0008 - grafèm ak fonèm nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0009 - grafèm ak fonèm nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0010 - grafèm ak fonèm nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0011 - vwayèl senp nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0012 - vwayèl senp nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0013 - vwayèl senp nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0014 - vwayèl senp nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0015 - vwayèl senp nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0016 - vwayèl senp nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0017 - vwayèl senp nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0018 - vwayèl senp nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0019 - vwayèl senp nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0020 - vwayèl senp nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0021 - vwayèl nen nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0022 - vwayèl nen nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0023 - vwayèl nen nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0024 - vwayèl nen nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0025 - vwayèl nen nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0026 - vwayèl nen nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0027 - vwayèl nen nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0028 - vwayèl nen nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0029 - vwayèl nen nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0030 - vwayèl nen nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0031 - aksan grav nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0032 - aksan grav nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0033 - aksan grav nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0034 - aksan grav nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0035 - aksan grav nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0036 - aksan grav nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0037 - aksan grav nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0038 - aksan grav nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0039 - aksan grav nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0040 - aksan grav nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0041 - digraf nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0042 - digraf nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0043 - digraf nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0044 - digraf nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0045 - digraf nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0046 - digraf nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0047 - digraf nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0048 - digraf nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0049 - digraf nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0050 - digraf nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0051 - silab nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0052 - silab nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0053 - silab nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0054 - silab nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0055 - silab nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0056 - silab nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0057 - silab nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0058 - silab nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0059 - silab nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0060 - silab nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0061 - ritm pawòl nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0062 - ritm pawòl nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0063 - ritm pawòl nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0064 - ritm pawòl nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0065 - ritm pawòl nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0066 - ritm pawòl nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0067 - ritm pawòl nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0068 - ritm pawòl nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0069 - ritm pawòl nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0070 - ritm pawòl nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0071 - fwontyè mo nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0072 - fwontyè mo nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0073 - fwontyè mo nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0074 - fwontyè mo nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0075 - fwontyè mo nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0076 - fwontyè mo nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0077 - fwontyè mo nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0078 - fwontyè mo nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0079 - fwontyè mo nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0080 - fwontyè mo nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0081 - dikte nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0082 - dikte nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0083 - dikte nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0084 - dikte nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0085 - dikte nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0086 - dikte nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0087 - dikte nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0088 - dikte nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0089 - dikte nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0090 - dikte nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0091 - lekti awotvwa nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0092 - lekti awotvwa nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0093 - lekti awotvwa nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0094 - lekti awotvwa nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0095 - lekti awotvwa nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0096 - lekti awotvwa nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0097 - lekti awotvwa nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0098 - lekti awotvwa nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0099 - lekti awotvwa nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0100 - lekti awotvwa nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0101 - rasin mo nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0102 - rasin mo nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0103 - rasin mo nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0104 - rasin mo nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0105 - rasin mo nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0106 - rasin mo nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0107 - rasin mo nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0108 - rasin mo nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0109 - rasin mo nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0110 - rasin mo nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0111 - mo konpoze nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0112 - mo konpoze nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0113 - mo konpoze nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0114 - mo konpoze nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0115 - mo konpoze nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0116 - mo konpoze nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0117 - mo konpoze nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0118 - mo konpoze nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0119 - mo konpoze nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0120 - mo konpoze nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0121 - mo prete nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0122 - mo prete nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0123 - mo prete nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0124 - mo prete nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0125 - mo prete nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0126 - mo prete nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0127 - mo prete nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0128 - mo prete nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0129 - mo prete nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0130 - mo prete nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0131 - mo fanmi nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0132 - mo fanmi nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0133 - mo fanmi nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0134 - mo fanmi nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0135 - mo fanmi nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0136 - mo fanmi nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0137 - mo fanmi nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0138 - mo fanmi nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0139 - mo fanmi nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0140 - mo fanmi nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0141 - sans literal nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0142 - sans literal nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0143 - sans literal nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0144 - sans literal nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0145 - sans literal nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0146 - sans literal nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0147 - sans literal nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0148 - sans literal nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0149 - sans literal nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0150 - sans literal nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0151 - sans figire nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0152 - sans figire nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0153 - sans figire nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0154 - sans figire nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0155 - sans figire nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0156 - sans figire nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0157 - sans figire nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0158 - sans figire nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0159 - sans figire nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0160 - sans figire nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0161 - non aksyon nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0162 - non aksyon nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0163 - non aksyon nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0164 - non aksyon nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0165 - non aksyon nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0166 - non aksyon nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0167 - non aksyon nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0168 - non aksyon nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0169 - non aksyon nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0170 - non aksyon nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0171 - non moun nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0172 - non moun nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0173 - non moun nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0174 - non moun nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0175 - non moun nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0176 - non moun nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0177 - non moun nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0178 - non moun nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0179 - non moun nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0180 - non moun nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0181 - chanjman domèn nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0182 - chanjman domèn nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0183 - chanjman domèn nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0184 - chanjman domèn nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0185 - chanjman domèn nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0186 - chanjman domèn nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0187 - chanjman domèn nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0188 - chanjman domèn nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0189 - chanjman domèn nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0190 - chanjman domèn nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0191 - chwa mo natirèl nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0192 - chwa mo natirèl nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0193 - chwa mo natirèl nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0194 - chwa mo natirèl nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0195 - chwa mo natirèl nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0196 - chwa mo natirèl nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0197 - chwa mo natirèl nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0198 - chwa mo natirèl nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0199 - chwa mo natirèl nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0200 - chwa mo natirèl nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0201 - non komen nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0202 - non komen nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0203 - non komen nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0204 - non komen nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0205 - non komen nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0206 - non komen nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0207 - non komen nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0208 - non komen nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0209 - non komen nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0210 - non komen nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0211 - non pwòp nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0212 - non pwòp nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0213 - non pwòp nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0214 - non pwòp nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0215 - non pwòp nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0216 - non pwòp nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0217 - non pwòp nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0218 - non pwòp nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0219 - non pwòp nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0220 - non pwòp nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0221 - detèminan la nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0222 - detèminan la nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0223 - detèminan la nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0224 - detèminan la nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0225 - detèminan la nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0226 - detèminan la nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0227 - detèminan la nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0228 - detèminan la nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0229 - detèminan la nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0230 - detèminan la nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0231 - detèminan yon nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0232 - detèminan yon nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0233 - detèminan yon nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0234 - detèminan yon nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0235 - detèminan yon nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0236 - detèminan yon nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0237 - detèminan yon nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0238 - detèminan yon nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0239 - detèminan yon nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0240 - detèminan yon nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0241 - pliryèl yo nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0242 - pliryèl yo nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0243 - pliryèl yo nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0244 - pliryèl yo nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0245 - pliryèl yo nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0246 - pliryèl yo nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0247 - pliryèl yo nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0248 - pliryèl yo nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0249 - pliryèl yo nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0250 - pliryèl yo nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0251 - kantite nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0252 - kantite nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0253 - kantite nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0254 - kantite nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0255 - kantite nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0256 - kantite nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0257 - kantite nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0258 - kantite nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0259 - kantite nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0260 - kantite nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0261 - mezi nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0262 - mezi nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0263 - mezi nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0264 - mezi nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0265 - mezi nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0266 - mezi nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0267 - mezi nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0268 - mezi nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0269 - mezi nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0270 - mezi nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0271 - posesyon nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0272 - posesyon nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0273 - posesyon nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0274 - posesyon nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0275 - posesyon nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0276 - posesyon nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0277 - posesyon nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0278 - posesyon nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0279 - posesyon nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0280 - posesyon nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0281 - adjektif apre non nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0282 - adjektif apre non nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0283 - adjektif apre non nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0284 - adjektif apre non nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0285 - adjektif apre non nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0286 - adjektif apre non nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0287 - adjektif apre non nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0288 - adjektif apre non nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0289 - adjektif apre non nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0290 - adjektif apre non nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0291 - non ak detay nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0292 - non ak detay nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0293 - non ak detay nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0294 - non ak detay nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0295 - non ak detay nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0296 - non ak detay nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0297 - non ak detay nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0298 - non ak detay nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0299 - non ak detay nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0300 - non ak detay nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0301 - mwen ak m nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0302 - mwen ak m nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0303 - mwen ak m nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0304 - mwen ak m nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0305 - mwen ak m nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0306 - mwen ak m nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0307 - mwen ak m nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0308 - mwen ak m nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0309 - mwen ak m nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0310 - mwen ak m nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0311 - ou nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0312 - ou nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0313 - ou nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0314 - ou nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0315 - ou nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0316 - ou nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0317 - ou nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0318 - ou nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0319 - ou nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0320 - ou nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0321 - li ak l nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0322 - li ak l nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0323 - li ak l nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0324 - li ak l nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0325 - li ak l nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0326 - li ak l nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0327 - li ak l nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0328 - li ak l nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0329 - li ak l nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0330 - li ak l nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0331 - nou nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0332 - nou nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0333 - nou nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0334 - nou nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0335 - nou nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0336 - nou nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0337 - nou nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0338 - nou nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0339 - nou nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0340 - nou nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0341 - yo nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0342 - yo nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0343 - yo nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0344 - yo nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0345 - yo nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0346 - yo nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0347 - yo nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0348 - yo nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0349 - yo nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0350 - yo nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0351 - pwonon kout nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0352 - pwonon kout nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0353 - pwonon kout nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0354 - pwonon kout nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0355 - pwonon kout nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0356 - pwonon kout nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0357 - pwonon kout nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0358 - pwonon kout nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0359 - pwonon kout nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0360 - pwonon kout nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0361 - pwonon objè nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0362 - pwonon objè nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0363 - pwonon objè nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0364 - pwonon objè nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0365 - pwonon objè nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0366 - pwonon objè nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0367 - pwonon objè nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0368 - pwonon objè nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0369 - pwonon objè nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0370 - pwonon objè nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0371 - referans klè nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0372 - referans klè nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0373 - referans klè nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0374 - referans klè nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0375 - referans klè nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0376 - referans klè nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0377 - referans klè nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0378 - referans klè nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0379 - referans klè nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0380 - referans klè nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0381 - anbigwite nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0382 - anbigwite nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0383 - anbigwite nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0384 - anbigwite nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0385 - anbigwite nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0386 - anbigwite nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0387 - anbigwite nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0388 - anbigwite nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0389 - anbigwite nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0390 - anbigwite nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0391 - chanjman moun nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0392 - chanjman moun nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0393 - chanjman moun nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0394 - chanjman moun nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0395 - chanjman moun nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0396 - chanjman moun nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0397 - chanjman moun nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0398 - chanjman moun nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0399 - chanjman moun nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0400 - chanjman moun nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0401 - te nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0402 - te nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0403 - te nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0404 - te nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0405 - te nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0406 - te nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0407 - te nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0408 - te nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0409 - te nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0410 - te nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0411 - ap nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0412 - ap nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0413 - ap nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0414 - ap nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0415 - ap nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0416 - ap nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0417 - ap nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0418 - ap nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0419 - ap nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0420 - ap nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0421 - pral nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0422 - pral nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0423 - pral nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0424 - pral nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0425 - pral nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0426 - pral nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0427 - pral nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0428 - pral nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0429 - pral nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0430 - pral nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0431 - ta nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0432 - ta nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0433 - ta nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0434 - ta nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0435 - ta nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0436 - ta nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0437 - ta nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0438 - ta nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0439 - ta nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0440 - ta nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0441 - ka nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0442 - ka nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0443 - ka nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0444 - ka nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0445 - ka nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0446 - ka nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0447 - ka nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0448 - ka nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0449 - ka nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0450 - ka nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0451 - dwe nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0452 - dwe nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0453 - dwe nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0454 - dwe nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0455 - dwe nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0456 - dwe nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0457 - dwe nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0458 - dwe nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0459 - dwe nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0460 - dwe nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0461 - vle nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0462 - vle nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0463 - vle nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0464 - vle nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0465 - vle nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0466 - vle nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0467 - vle nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0468 - vle nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0469 - vle nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0470 - vle nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0471 - gen pou nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0472 - gen pou nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0473 - gen pou nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0474 - gen pou nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0475 - gen pou nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0476 - gen pou nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0477 - gen pou nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0478 - gen pou nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0479 - gen pou nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0480 - gen pou nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0481 - te ap nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0482 - te ap nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0483 - te ap nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0484 - te ap nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0485 - te ap nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0486 - te ap nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0487 - te ap nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0488 - te ap nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0489 - te ap nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0490 - te ap nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0491 - ta ka nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0492 - ta ka nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0493 - ta ka nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0494 - ta ka nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0495 - ta ka nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0496 - ta ka nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0497 - ta ka nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0498 - ta ka nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0499 - ta ka nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0500 - ta ka nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0501 - pa nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0502 - pa nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0503 - pa nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0504 - pa nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0505 - pa nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0506 - pa nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0507 - pa nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0508 - pa nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0509 - pa nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0510 - pa nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0511 - p ap nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0512 - p ap nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0513 - p ap nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0514 - p ap nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0515 - p ap nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0516 - p ap nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0517 - p ap nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0518 - p ap nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0519 - p ap nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0520 - p ap nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0521 - pa t nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0522 - pa t nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0523 - pa t nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0524 - pa t nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0525 - pa t nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0526 - pa t nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0527 - pa t nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0528 - pa t nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0529 - pa t nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0530 - pa t nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0531 - èske nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0532 - èske nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0533 - èske nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0534 - èske nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0535 - èske nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0536 - èske nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0537 - èske nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0538 - èske nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0539 - èske nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0540 - èske nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0541 - ki nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0542 - ki nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0543 - ki nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0544 - ki nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0545 - ki nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0546 - ki nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0547 - ki nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0548 - ki nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0549 - ki nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0550 - ki nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0551 - kisa nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0552 - kisa nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0553 - kisa nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0554 - kisa nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0555 - kisa nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0556 - kisa nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0557 - kisa nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0558 - kisa nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0559 - kisa nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0560 - kisa nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0561 - poukisa nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0562 - poukisa nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0563 - poukisa nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0564 - poukisa nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0565 - poukisa nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0566 - poukisa nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0567 - poukisa nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0568 - poukisa nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0569 - poukisa nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0570 - poukisa nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0571 - kijan nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0572 - kijan nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0573 - kijan nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0574 - kijan nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0575 - kijan nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0576 - kijan nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0577 - kijan nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0578 - kijan nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0579 - kijan nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0580 - kijan nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0581 - repons wi non nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0582 - repons wi non nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0583 - repons wi non nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0584 - repons wi non nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0585 - repons wi non nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0586 - repons wi non nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0587 - repons wi non nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0588 - repons wi non nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0589 - repons wi non nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0590 - repons wi non nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0591 - mande klarifikasyon nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0592 - mande klarifikasyon nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0593 - mande klarifikasyon nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0594 - mande klarifikasyon nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0595 - mande klarifikasyon nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0596 - mande klarifikasyon nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0597 - mande klarifikasyon nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0598 - mande klarifikasyon nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0599 - mande klarifikasyon nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0600 - mande klarifikasyon nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0601 - sijè anvan vèb nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0602 - sijè anvan vèb nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0603 - sijè anvan vèb nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0604 - sijè anvan vèb nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0605 - sijè anvan vèb nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0606 - sijè anvan vèb nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0607 - sijè anvan vèb nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0608 - sijè anvan vèb nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0609 - sijè anvan vèb nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0610 - sijè anvan vèb nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0611 - vèb san konjigezon nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0612 - vèb san konjigezon nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0613 - vèb san konjigezon nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0614 - vèb san konjigezon nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0615 - vèb san konjigezon nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0616 - vèb san konjigezon nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0617 - vèb san konjigezon nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0618 - vèb san konjigezon nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0619 - vèb san konjigezon nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0620 - vèb san konjigezon nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0621 - konpleman dirèk nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0622 - konpleman dirèk nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0623 - konpleman dirèk nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0624 - konpleman dirèk nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0625 - konpleman dirèk nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0626 - konpleman dirèk nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0627 - konpleman dirèk nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0628 - konpleman dirèk nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0629 - konpleman dirèk nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0630 - konpleman dirèk nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0631 - kote nan fraz nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0632 - kote nan fraz nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0633 - kote nan fraz nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0634 - kote nan fraz nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0635 - kote nan fraz nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0636 - kote nan fraz nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0637 - kote nan fraz nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0638 - kote nan fraz nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0639 - kote nan fraz nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0640 - kote nan fraz nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0641 - tan nan fraz nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0642 - tan nan fraz nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0643 - tan nan fraz nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0644 - tan nan fraz nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0645 - tan nan fraz nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0646 - tan nan fraz nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0647 - tan nan fraz nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0648 - tan nan fraz nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0649 - tan nan fraz nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0650 - tan nan fraz nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0651 - fraz deskriptif nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0652 - fraz deskriptif nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0653 - fraz deskriptif nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0654 - fraz deskriptif nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0655 - fraz deskriptif nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0656 - fraz deskriptif nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0657 - fraz deskriptif nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0658 - fraz deskriptif nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0659 - fraz deskriptif nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0660 - fraz deskriptif nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0661 - fraz aksyon nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0662 - fraz aksyon nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0663 - fraz aksyon nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0664 - fraz aksyon nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0665 - fraz aksyon nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0666 - fraz aksyon nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0667 - fraz aksyon nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0668 - fraz aksyon nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0669 - fraz aksyon nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0670 - fraz aksyon nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0671 - fraz san vèb klè nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0672 - fraz san vèb klè nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0673 - fraz san vèb klè nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0674 - fraz san vèb klè nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0675 - fraz san vèb klè nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0676 - fraz san vèb klè nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0677 - fraz san vèb klè nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0678 - fraz san vèb klè nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0679 - fraz san vèb klè nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0680 - fraz san vèb klè nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0681 - mete detay nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0682 - mete detay nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0683 - mete detay nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0684 - mete detay nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0685 - mete detay nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0686 - mete detay nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0687 - mete detay nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0688 - mete detay nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0689 - mete detay nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0690 - mete detay nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0691 - retire detay nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0692 - retire detay nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0693 - retire detay nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0694 - retire detay nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0695 - retire detay nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0696 - retire detay nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0697 - retire detay nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0698 - retire detay nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0699 - retire detay nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0700 - retire detay nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0701 - paske nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0702 - paske nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0703 - paske nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0704 - paske nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0705 - paske nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0706 - paske nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0707 - paske nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0708 - paske nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0709 - paske nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0710 - paske nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0711 - lè nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0712 - lè nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0713 - lè nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0714 - lè nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0715 - lè nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0716 - lè nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0717 - lè nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0718 - lè nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0719 - lè nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0720 - lè nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0721 - si nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0722 - si nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0723 - si nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0724 - si nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0725 - si nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0726 - si nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0727 - si nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0728 - si nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0729 - si nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0730 - si nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0731 - men nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0732 - men nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0733 - men nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0734 - men nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0735 - men nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0736 - men nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0737 - men nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0738 - men nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0739 - men nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0740 - men nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0741 - epi nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0742 - epi nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0743 - epi nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0744 - epi nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0745 - epi nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0746 - epi nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0747 - epi nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0748 - epi nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0749 - epi nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0750 - epi nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0751 - pandan nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0752 - pandan nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0753 - pandan nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0754 - pandan nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0755 - pandan nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0756 - pandan nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0757 - pandan nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0758 - pandan nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0759 - pandan nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0760 - pandan nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0761 - anvan nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0762 - anvan nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0763 - anvan nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0764 - anvan nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0765 - anvan nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0766 - anvan nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0767 - anvan nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0768 - anvan nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0769 - anvan nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0770 - anvan nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0771 - apre nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0772 - apre nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0773 - apre nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0774 - apre nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0775 - apre nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0776 - apre nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0777 - apre nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0778 - apre nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0779 - apre nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0780 - apre nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0781 - menm si nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0782 - menm si nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0783 - menm si nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0784 - menm si nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0785 - menm si nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0786 - menm si nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0787 - menm si nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0788 - menm si nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0789 - menm si nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0790 - menm si nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0791 - pou nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0792 - pou nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0793 - pou nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0794 - pou nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0795 - pou nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0796 - pou nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0797 - pou nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0798 - pou nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0799 - pou nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0800 - pou nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0801 - adjektif apre non nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0802 - adjektif apre non nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0803 - adjektif apre non nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0804 - adjektif apre non nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0805 - adjektif apre non nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0806 - adjektif apre non nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0807 - adjektif apre non nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0808 - adjektif apre non nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0809 - adjektif apre non nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0810 - adjektif apre non nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0811 - advèb fason nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0812 - advèb fason nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0813 - advèb fason nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0814 - advèb fason nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0815 - advèb fason nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0816 - advèb fason nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0817 - advèb fason nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0818 - advèb fason nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0819 - advèb fason nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0820 - advèb fason nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0821 - advèb degre nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0822 - advèb degre nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0823 - advèb degre nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0824 - advèb degre nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0825 - advèb degre nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0826 - advèb degre nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0827 - advèb degre nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0828 - advèb degre nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0829 - advèb degre nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0830 - advèb degre nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0831 - advèb tan nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0832 - advèb tan nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0833 - advèb tan nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0834 - advèb tan nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0835 - advèb tan nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0836 - advèb tan nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0837 - advèb tan nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0838 - advèb tan nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0839 - advèb tan nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0840 - advèb tan nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0841 - nan nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0842 - nan nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0843 - nan nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0844 - nan nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0845 - nan nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0846 - nan nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0847 - nan nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0848 - nan nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0849 - nan nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0850 - nan nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0851 - sou nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0852 - sou nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0853 - sou nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0854 - sou nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0855 - sou nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0856 - sou nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0857 - sou nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0858 - sou nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0859 - sou nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0860 - sou nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0861 - anba nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0862 - anba nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0863 - anba nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0864 - anba nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0865 - anba nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0866 - anba nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0867 - anba nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0868 - anba nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0869 - anba nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0870 - anba nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0871 - devan nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0872 - devan nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0873 - devan nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0874 - devan nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0875 - devan nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0876 - devan nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0877 - devan nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0878 - devan nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0879 - devan nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0880 - devan nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0881 - dèyè nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0882 - dèyè nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0883 - dèyè nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0884 - dèyè nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0885 - dèyè nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0886 - dèyè nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0887 - dèyè nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0888 - dèyè nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0889 - dèyè nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0890 - dèyè nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0891 - ak nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0892 - ak nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0893 - ak nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0894 - ak nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0895 - ak nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0896 - ak nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0897 - ak nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0898 - ak nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0899 - ak nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0900 - ak nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0901 - salitasyon nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0902 - salitasyon nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0903 - salitasyon nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0904 - salitasyon nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0905 - salitasyon nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0906 - salitasyon nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0907 - salitasyon nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0908 - salitasyon nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0909 - salitasyon nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0910 - salitasyon nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0911 - mande èd nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0912 - mande èd nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0913 - mande èd nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0914 - mande èd nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0915 - mande èd nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0916 - mande èd nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0917 - mande èd nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0918 - mande èd nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0919 - mande èd nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0920 - mande èd nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0921 - reponn kout nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0922 - reponn kout nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0923 - reponn kout nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0924 - reponn kout nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0925 - reponn kout nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0926 - reponn kout nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0927 - reponn kout nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0928 - reponn kout nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0929 - reponn kout nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0930 - reponn kout nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0931 - bay detay nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0932 - bay detay nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0933 - bay detay nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0934 - bay detay nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0935 - bay detay nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0936 - bay detay nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0937 - bay detay nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0938 - bay detay nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0939 - bay detay nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0940 - bay detay nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0941 - dezakò polit nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0942 - dezakò polit nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0943 - dezakò polit nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0944 - dezakò polit nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0945 - dezakò polit nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0946 - dezakò polit nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0947 - dezakò polit nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0948 - dezakò polit nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0949 - dezakò polit nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0950 - dezakò polit nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0951 - repare malantandi nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0952 - repare malantandi nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0953 - repare malantandi nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0954 - repare malantandi nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0955 - repare malantandi nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0956 - repare malantandi nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0957 - repare malantandi nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0958 - repare malantandi nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0959 - repare malantandi nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0960 - repare malantandi nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0961 - rejis familye nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0962 - rejis familye nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0963 - rejis familye nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0964 - rejis familye nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0965 - rejis familye nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0966 - rejis familye nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0967 - rejis familye nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0968 - rejis familye nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0969 - rejis familye nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0970 - rejis familye nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0971 - rejis fòmèl nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0972 - rejis fòmèl nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0973 - rejis fòmèl nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0974 - rejis fòmèl nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0975 - rejis fòmèl nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0976 - rejis fòmèl nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0977 - rejis fòmèl nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0978 - rejis fòmèl nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0979 - rejis fòmèl nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0980 - rejis fòmèl nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0981 - sèvis kliyan nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0982 - sèvis kliyan nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0983 - sèvis kliyan nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0984 - sèvis kliyan nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0985 - sèvis kliyan nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0986 - sèvis kliyan nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0987 - sèvis kliyan nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0988 - sèvis kliyan nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0989 - sèvis kliyan nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0990 - sèvis kliyan nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0991 - pale ofisyèl nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0992 - pale ofisyèl nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0993 - pale ofisyèl nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0994 - pale ofisyèl nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0995 - pale ofisyèl nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0996 - pale ofisyèl nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0997 - pale ofisyèl nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0998 - pale ofisyèl nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-0999 - pale ofisyèl nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1000 - pale ofisyèl nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1001 - pwen final nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1002 - pwen final nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1003 - pwen final nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1004 - pwen final nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1005 - pwen final nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1006 - pwen final nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1007 - pwen final nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1008 - pwen final nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1009 - pwen final nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1010 - pwen final nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1011 - vigil nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1012 - vigil nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1013 - vigil nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1014 - vigil nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1015 - vigil nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1016 - vigil nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1017 - vigil nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1018 - vigil nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1019 - vigil nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1020 - vigil nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1021 - mak kesyon nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1022 - mak kesyon nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1023 - mak kesyon nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1024 - mak kesyon nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1025 - mak kesyon nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1026 - mak kesyon nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1027 - mak kesyon nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1028 - mak kesyon nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1029 - mak kesyon nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1030 - mak kesyon nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1031 - de pwen nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1032 - de pwen nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1033 - de pwen nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1034 - de pwen nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1035 - de pwen nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1036 - de pwen nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1037 - de pwen nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1038 - de pwen nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1039 - de pwen nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1040 - de pwen nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1041 - sitasyon kout nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1042 - sitasyon kout nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1043 - sitasyon kout nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1044 - sitasyon kout nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1045 - sitasyon kout nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1046 - sitasyon kout nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1047 - sitasyon kout nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1048 - sitasyon kout nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1049 - sitasyon kout nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1050 - sitasyon kout nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1051 - paragraf nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1052 - paragraf nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1053 - paragraf nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1054 - paragraf nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1055 - paragraf nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1056 - paragraf nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1057 - paragraf nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1058 - paragraf nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1059 - paragraf nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1060 - paragraf nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1061 - relire nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1062 - relire nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1063 - relire nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1064 - relire nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1065 - relire nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1066 - relire nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1067 - relire nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1068 - relire nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1069 - relire nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1070 - relire nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1071 - dikte nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1072 - dikte nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1073 - dikte nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1074 - dikte nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1075 - dikte nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1076 - dikte nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1077 - dikte nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1078 - dikte nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1079 - dikte nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1080 - dikte nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1081 - koreksyon dous nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1082 - koreksyon dous nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1083 - koreksyon dous nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1084 - koreksyon dous nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1085 - koreksyon dous nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1086 - koreksyon dous nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1087 - koreksyon dous nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1088 - koreksyon dous nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1089 - koreksyon dous nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1090 - koreksyon dous nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1091 - vèsyon final nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1092 - vèsyon final nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1093 - vèsyon final nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1094 - vèsyon final nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1095 - vèsyon final nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1096 - vèsyon final nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1097 - vèsyon final nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1098 - vèsyon final nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1099 - vèsyon final nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1100 - vèsyon final nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1101 - ribrik fraz nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1102 - ribrik fraz nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1103 - ribrik fraz nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1104 - ribrik fraz nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1105 - ribrik fraz nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1106 - ribrik fraz nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1107 - ribrik fraz nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1108 - ribrik fraz nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1109 - ribrik fraz nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1110 - ribrik fraz nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1111 - ribrik pale nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1112 - ribrik pale nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1113 - ribrik pale nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1114 - ribrik pale nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1115 - ribrik pale nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1116 - ribrik pale nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1117 - ribrik pale nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1118 - ribrik pale nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1119 - ribrik pale nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1120 - ribrik pale nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1121 - ribrik ekriti nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1122 - ribrik ekriti nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1123 - ribrik ekriti nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1124 - ribrik ekriti nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1125 - ribrik ekriti nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1126 - ribrik ekriti nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1127 - ribrik ekriti nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1128 - ribrik ekriti nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1129 - ribrik ekriti nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1130 - ribrik ekriti nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1131 - tès plasman nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1132 - tès plasman nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1133 - tès plasman nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1134 - tès plasman nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1135 - tès plasman nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1136 - tès plasman nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1137 - tès plasman nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1138 - tès plasman nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1139 - tès plasman nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1140 - tès plasman nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1141 - kaye erè nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1142 - kaye erè nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1143 - kaye erè nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1144 - kaye erè nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1145 - kaye erè nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1146 - kaye erè nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1147 - kaye erè nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1148 - kaye erè nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1149 - kaye erè nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1150 - kaye erè nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1151 - objektif semèn nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1152 - objektif semèn nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1153 - objektif semèn nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1154 - objektif semèn nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1155 - objektif semèn nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1156 - objektif semèn nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1157 - objektif semèn nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1158 - objektif semèn nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1159 - objektif semèn nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1160 - objektif semèn nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1161 - fidbak pwofesè nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1162 - fidbak pwofesè nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1163 - fidbak pwofesè nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1164 - fidbak pwofesè nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1165 - fidbak pwofesè nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1166 - fidbak pwofesè nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1167 - fidbak pwofesè nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1168 - fidbak pwofesè nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1169 - fidbak pwofesè nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1170 - fidbak pwofesè nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1171 - otoevalyasyon nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1172 - otoevalyasyon nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1173 - otoevalyasyon nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1174 - otoevalyasyon nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1175 - otoevalyasyon nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1176 - otoevalyasyon nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1177 - otoevalyasyon nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1178 - otoevalyasyon nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1179 - otoevalyasyon nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1180 - otoevalyasyon nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1181 - analiz fraz nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1182 - analiz fraz nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1183 - analiz fraz nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1184 - analiz fraz nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1185 - analiz fraz nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1186 - analiz fraz nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1187 - analiz fraz nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1188 - analiz fraz nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1189 - analiz fraz nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1190 - analiz fraz nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1191 - egzamen entegre nan kontèks lakay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1192 - egzamen entegre nan kontèks lekòl - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1193 - egzamen entegre nan kontèks mache - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1194 - egzamen entegre nan kontèks travay - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1195 - egzamen entegre nan kontèks lopital - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1196 - egzamen entegre nan kontèks biwo leta - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1197 - egzamen entegre nan kontèks jaden - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1198 - egzamen entegre nan kontèks telefòn - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1199 - egzamen entegre nan kontèks reyinyon - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+- GR-1200 - egzamen entegre nan kontèks dyaspora - sous baz: AKA-ORTO, AKA-GRAFEM, MIT-GRAM, MIT-AYITI, WIK-GRAM
+
+Total paj gramè: 1200

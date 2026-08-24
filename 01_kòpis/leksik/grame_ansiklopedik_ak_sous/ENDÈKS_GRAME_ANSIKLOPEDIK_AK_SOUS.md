@@ -1,0 +1,1242 @@
+# Endèks Gramè Ansiklopedik Ak Sous
+
+Sous: Koleksyon Antwanèt
+
+## Son ak òtograf
+
+- GR-0001 - grafèm ak fonèm nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0001_grafem_ak_fonem_nan_konteks_lakay.md - 1562 mo
+- GR-0002 - grafèm ak fonèm nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0002_grafem_ak_fonem_nan_konteks_lekol.md - 1562 mo
+- GR-0003 - grafèm ak fonèm nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0003_grafem_ak_fonem_nan_konteks_mache.md - 1562 mo
+- GR-0004 - grafèm ak fonèm nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0004_grafem_ak_fonem_nan_konteks_travay.md - 1562 mo
+- GR-0005 - grafèm ak fonèm nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0005_grafem_ak_fonem_nan_konteks_lopital.md - 1562 mo
+- GR-0006 - grafèm ak fonèm nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0006_grafem_ak_fonem_nan_konteks_biwo_leta.md - 1576 mo
+- GR-0007 - grafèm ak fonèm nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0007_grafem_ak_fonem_nan_konteks_jaden.md - 1562 mo
+- GR-0008 - grafèm ak fonèm nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0008_grafem_ak_fonem_nan_konteks_telefon.md - 1562 mo
+- GR-0009 - grafèm ak fonèm nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0009_grafem_ak_fonem_nan_konteks_reyinyon.md - 1562 mo
+- GR-0010 - grafèm ak fonèm nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0010_grafem_ak_fonem_nan_konteks_dyaspora.md - 1562 mo
+- GR-0011 - vwayèl senp nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0011_vwayel_senp_nan_konteks_lakay.md - 1601 mo
+- GR-0012 - vwayèl senp nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0012_vwayel_senp_nan_konteks_lekol.md - 1601 mo
+- GR-0013 - vwayèl senp nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0013_vwayel_senp_nan_konteks_mache.md - 1601 mo
+- GR-0014 - vwayèl senp nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0014_vwayel_senp_nan_konteks_travay.md - 1601 mo
+- GR-0015 - vwayèl senp nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0015_vwayel_senp_nan_konteks_lopital.md - 1601 mo
+- GR-0016 - vwayèl senp nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0016_vwayel_senp_nan_konteks_biwo_leta.md - 1550 mo
+- GR-0017 - vwayèl senp nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0017_vwayel_senp_nan_konteks_jaden.md - 1601 mo
+- GR-0018 - vwayèl senp nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0018_vwayel_senp_nan_konteks_telefon.md - 1601 mo
+- GR-0019 - vwayèl senp nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0019_vwayel_senp_nan_konteks_reyinyon.md - 1601 mo
+- GR-0020 - vwayèl senp nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0020_vwayel_senp_nan_konteks_dyaspora.md - 1601 mo
+- GR-0021 - vwayèl nen nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0021_vwayel_nen_nan_konteks_lakay.md - 1601 mo
+- GR-0022 - vwayèl nen nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0022_vwayel_nen_nan_konteks_lekol.md - 1601 mo
+- GR-0023 - vwayèl nen nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0023_vwayel_nen_nan_konteks_mache.md - 1601 mo
+- GR-0024 - vwayèl nen nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0024_vwayel_nen_nan_konteks_travay.md - 1601 mo
+- GR-0025 - vwayèl nen nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0025_vwayel_nen_nan_konteks_lopital.md - 1601 mo
+- GR-0026 - vwayèl nen nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0026_vwayel_nen_nan_konteks_biwo_leta.md - 1550 mo
+- GR-0027 - vwayèl nen nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0027_vwayel_nen_nan_konteks_jaden.md - 1601 mo
+- GR-0028 - vwayèl nen nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0028_vwayel_nen_nan_konteks_telefon.md - 1601 mo
+- GR-0029 - vwayèl nen nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0029_vwayel_nen_nan_konteks_reyinyon.md - 1601 mo
+- GR-0030 - vwayèl nen nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0030_vwayel_nen_nan_konteks_dyaspora.md - 1601 mo
+- GR-0031 - aksan grav nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0031_aksan_grav_nan_konteks_lakay.md - 1601 mo
+- GR-0032 - aksan grav nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0032_aksan_grav_nan_konteks_lekol.md - 1601 mo
+- GR-0033 - aksan grav nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0033_aksan_grav_nan_konteks_mache.md - 1601 mo
+- GR-0034 - aksan grav nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0034_aksan_grav_nan_konteks_travay.md - 1601 mo
+- GR-0035 - aksan grav nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0035_aksan_grav_nan_konteks_lopital.md - 1601 mo
+- GR-0036 - aksan grav nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0036_aksan_grav_nan_konteks_biwo_leta.md - 1550 mo
+- GR-0037 - aksan grav nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0037_aksan_grav_nan_konteks_jaden.md - 1601 mo
+- GR-0038 - aksan grav nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0038_aksan_grav_nan_konteks_telefon.md - 1601 mo
+- GR-0039 - aksan grav nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0039_aksan_grav_nan_konteks_reyinyon.md - 1601 mo
+- GR-0040 - aksan grav nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0040_aksan_grav_nan_konteks_dyaspora.md - 1601 mo
+- GR-0041 - digraf nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0041_digraf_nan_konteks_lakay.md - 1574 mo
+- GR-0042 - digraf nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0042_digraf_nan_konteks_lekol.md - 1574 mo
+- GR-0043 - digraf nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0043_digraf_nan_konteks_mache.md - 1574 mo
+- GR-0044 - digraf nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0044_digraf_nan_konteks_travay.md - 1574 mo
+- GR-0045 - digraf nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0045_digraf_nan_konteks_lopital.md - 1574 mo
+- GR-0046 - digraf nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0046_digraf_nan_konteks_biwo_leta.md - 1588 mo
+- GR-0047 - digraf nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0047_digraf_nan_konteks_jaden.md - 1574 mo
+- GR-0048 - digraf nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0048_digraf_nan_konteks_telefon.md - 1574 mo
+- GR-0049 - digraf nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0049_digraf_nan_konteks_reyinyon.md - 1574 mo
+- GR-0050 - digraf nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0050_digraf_nan_konteks_dyaspora.md - 1574 mo
+- GR-0051 - silab nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0051_silab_nan_konteks_lakay.md - 1574 mo
+- GR-0052 - silab nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0052_silab_nan_konteks_lekol.md - 1574 mo
+- GR-0053 - silab nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0053_silab_nan_konteks_mache.md - 1574 mo
+- GR-0054 - silab nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0054_silab_nan_konteks_travay.md - 1574 mo
+- GR-0055 - silab nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0055_silab_nan_konteks_lopital.md - 1574 mo
+- GR-0056 - silab nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0056_silab_nan_konteks_biwo_leta.md - 1588 mo
+- GR-0057 - silab nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0057_silab_nan_konteks_jaden.md - 1574 mo
+- GR-0058 - silab nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0058_silab_nan_konteks_telefon.md - 1574 mo
+- GR-0059 - silab nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0059_silab_nan_konteks_reyinyon.md - 1574 mo
+- GR-0060 - silab nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0060_silab_nan_konteks_dyaspora.md - 1574 mo
+- GR-0061 - ritm pawòl nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0061_ritm_pawol_nan_konteks_lakay.md - 1601 mo
+- GR-0062 - ritm pawòl nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0062_ritm_pawol_nan_konteks_lekol.md - 1601 mo
+- GR-0063 - ritm pawòl nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0063_ritm_pawol_nan_konteks_mache.md - 1601 mo
+- GR-0064 - ritm pawòl nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0064_ritm_pawol_nan_konteks_travay.md - 1601 mo
+- GR-0065 - ritm pawòl nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0065_ritm_pawol_nan_konteks_lopital.md - 1601 mo
+- GR-0066 - ritm pawòl nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0066_ritm_pawol_nan_konteks_biwo_leta.md - 1550 mo
+- GR-0067 - ritm pawòl nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0067_ritm_pawol_nan_konteks_jaden.md - 1601 mo
+- GR-0068 - ritm pawòl nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0068_ritm_pawol_nan_konteks_telefon.md - 1601 mo
+- GR-0069 - ritm pawòl nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0069_ritm_pawol_nan_konteks_reyinyon.md - 1601 mo
+- GR-0070 - ritm pawòl nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0070_ritm_pawol_nan_konteks_dyaspora.md - 1601 mo
+- GR-0071 - fwontyè mo nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0071_fwontye_mo_nan_konteks_lakay.md - 1601 mo
+- GR-0072 - fwontyè mo nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0072_fwontye_mo_nan_konteks_lekol.md - 1601 mo
+- GR-0073 - fwontyè mo nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0073_fwontye_mo_nan_konteks_mache.md - 1601 mo
+- GR-0074 - fwontyè mo nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0074_fwontye_mo_nan_konteks_travay.md - 1601 mo
+- GR-0075 - fwontyè mo nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0075_fwontye_mo_nan_konteks_lopital.md - 1601 mo
+- GR-0076 - fwontyè mo nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0076_fwontye_mo_nan_konteks_biwo_leta.md - 1550 mo
+- GR-0077 - fwontyè mo nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0077_fwontye_mo_nan_konteks_jaden.md - 1601 mo
+- GR-0078 - fwontyè mo nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0078_fwontye_mo_nan_konteks_telefon.md - 1601 mo
+- GR-0079 - fwontyè mo nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0079_fwontye_mo_nan_konteks_reyinyon.md - 1601 mo
+- GR-0080 - fwontyè mo nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0080_fwontye_mo_nan_konteks_dyaspora.md - 1601 mo
+- GR-0081 - dikte nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0081_dikte_nan_konteks_lakay.md - 1574 mo
+- GR-0082 - dikte nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0082_dikte_nan_konteks_lekol.md - 1574 mo
+- GR-0083 - dikte nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0083_dikte_nan_konteks_mache.md - 1574 mo
+- GR-0084 - dikte nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0084_dikte_nan_konteks_travay.md - 1574 mo
+- GR-0085 - dikte nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0085_dikte_nan_konteks_lopital.md - 1574 mo
+- GR-0086 - dikte nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0086_dikte_nan_konteks_biwo_leta.md - 1588 mo
+- GR-0087 - dikte nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0087_dikte_nan_konteks_jaden.md - 1574 mo
+- GR-0088 - dikte nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0088_dikte_nan_konteks_telefon.md - 1574 mo
+- GR-0089 - dikte nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0089_dikte_nan_konteks_reyinyon.md - 1574 mo
+- GR-0090 - dikte nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0090_dikte_nan_konteks_dyaspora.md - 1574 mo
+- GR-0091 - lekti awotvwa nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0091_lekti_awotvwa_nan_konteks_lakay.md - 1601 mo
+- GR-0092 - lekti awotvwa nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0092_lekti_awotvwa_nan_konteks_lekol.md - 1601 mo
+- GR-0093 - lekti awotvwa nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0093_lekti_awotvwa_nan_konteks_mache.md - 1601 mo
+- GR-0094 - lekti awotvwa nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0094_lekti_awotvwa_nan_konteks_travay.md - 1601 mo
+- GR-0095 - lekti awotvwa nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0095_lekti_awotvwa_nan_konteks_lopital.md - 1601 mo
+- GR-0096 - lekti awotvwa nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0096_lekti_awotvwa_nan_konteks_biwo_leta.md - 1550 mo
+- GR-0097 - lekti awotvwa nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0097_lekti_awotvwa_nan_konteks_jaden.md - 1601 mo
+- GR-0098 - lekti awotvwa nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0098_lekti_awotvwa_nan_konteks_telefon.md - 1601 mo
+- GR-0099 - lekti awotvwa nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0099_lekti_awotvwa_nan_konteks_reyinyon.md - 1601 mo
+- GR-0100 - lekti awotvwa nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\son_ak_otograf\0100_lekti_awotvwa_nan_konteks_dyaspora.md - 1601 mo
+
+## Mo ak fanmi mo
+
+- GR-0101 - rasin mo nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0101_rasin_mo_nan_konteks_lakay.md - 1602 mo
+- GR-0102 - rasin mo nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0102_rasin_mo_nan_konteks_lekol.md - 1602 mo
+- GR-0103 - rasin mo nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0103_rasin_mo_nan_konteks_mache.md - 1602 mo
+- GR-0104 - rasin mo nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0104_rasin_mo_nan_konteks_travay.md - 1602 mo
+- GR-0105 - rasin mo nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0105_rasin_mo_nan_konteks_lopital.md - 1602 mo
+- GR-0106 - rasin mo nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0106_rasin_mo_nan_konteks_biwo_leta.md - 1551 mo
+- GR-0107 - rasin mo nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0107_rasin_mo_nan_konteks_jaden.md - 1602 mo
+- GR-0108 - rasin mo nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0108_rasin_mo_nan_konteks_telefon.md - 1602 mo
+- GR-0109 - rasin mo nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0109_rasin_mo_nan_konteks_reyinyon.md - 1602 mo
+- GR-0110 - rasin mo nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0110_rasin_mo_nan_konteks_dyaspora.md - 1602 mo
+- GR-0111 - mo konpoze nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0111_mo_konpoze_nan_konteks_lakay.md - 1602 mo
+- GR-0112 - mo konpoze nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0112_mo_konpoze_nan_konteks_lekol.md - 1602 mo
+- GR-0113 - mo konpoze nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0113_mo_konpoze_nan_konteks_mache.md - 1602 mo
+- GR-0114 - mo konpoze nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0114_mo_konpoze_nan_konteks_travay.md - 1602 mo
+- GR-0115 - mo konpoze nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0115_mo_konpoze_nan_konteks_lopital.md - 1602 mo
+- GR-0116 - mo konpoze nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0116_mo_konpoze_nan_konteks_biwo_leta.md - 1551 mo
+- GR-0117 - mo konpoze nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0117_mo_konpoze_nan_konteks_jaden.md - 1602 mo
+- GR-0118 - mo konpoze nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0118_mo_konpoze_nan_konteks_telefon.md - 1602 mo
+- GR-0119 - mo konpoze nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0119_mo_konpoze_nan_konteks_reyinyon.md - 1602 mo
+- GR-0120 - mo konpoze nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0120_mo_konpoze_nan_konteks_dyaspora.md - 1602 mo
+- GR-0121 - mo prete nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0121_mo_prete_nan_konteks_lakay.md - 1602 mo
+- GR-0122 - mo prete nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0122_mo_prete_nan_konteks_lekol.md - 1602 mo
+- GR-0123 - mo prete nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0123_mo_prete_nan_konteks_mache.md - 1602 mo
+- GR-0124 - mo prete nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0124_mo_prete_nan_konteks_travay.md - 1602 mo
+- GR-0125 - mo prete nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0125_mo_prete_nan_konteks_lopital.md - 1602 mo
+- GR-0126 - mo prete nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0126_mo_prete_nan_konteks_biwo_leta.md - 1551 mo
+- GR-0127 - mo prete nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0127_mo_prete_nan_konteks_jaden.md - 1602 mo
+- GR-0128 - mo prete nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0128_mo_prete_nan_konteks_telefon.md - 1602 mo
+- GR-0129 - mo prete nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0129_mo_prete_nan_konteks_reyinyon.md - 1602 mo
+- GR-0130 - mo prete nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0130_mo_prete_nan_konteks_dyaspora.md - 1602 mo
+- GR-0131 - mo fanmi nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0131_mo_fanmi_nan_konteks_lakay.md - 1602 mo
+- GR-0132 - mo fanmi nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0132_mo_fanmi_nan_konteks_lekol.md - 1602 mo
+- GR-0133 - mo fanmi nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0133_mo_fanmi_nan_konteks_mache.md - 1602 mo
+- GR-0134 - mo fanmi nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0134_mo_fanmi_nan_konteks_travay.md - 1602 mo
+- GR-0135 - mo fanmi nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0135_mo_fanmi_nan_konteks_lopital.md - 1602 mo
+- GR-0136 - mo fanmi nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0136_mo_fanmi_nan_konteks_biwo_leta.md - 1551 mo
+- GR-0137 - mo fanmi nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0137_mo_fanmi_nan_konteks_jaden.md - 1602 mo
+- GR-0138 - mo fanmi nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0138_mo_fanmi_nan_konteks_telefon.md - 1602 mo
+- GR-0139 - mo fanmi nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0139_mo_fanmi_nan_konteks_reyinyon.md - 1602 mo
+- GR-0140 - mo fanmi nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0140_mo_fanmi_nan_konteks_dyaspora.md - 1602 mo
+- GR-0141 - sans literal nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0141_sans_literal_nan_konteks_lakay.md - 1602 mo
+- GR-0142 - sans literal nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0142_sans_literal_nan_konteks_lekol.md - 1602 mo
+- GR-0143 - sans literal nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0143_sans_literal_nan_konteks_mache.md - 1602 mo
+- GR-0144 - sans literal nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0144_sans_literal_nan_konteks_travay.md - 1602 mo
+- GR-0145 - sans literal nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0145_sans_literal_nan_konteks_lopital.md - 1602 mo
+- GR-0146 - sans literal nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0146_sans_literal_nan_konteks_biwo_leta.md - 1551 mo
+- GR-0147 - sans literal nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0147_sans_literal_nan_konteks_jaden.md - 1602 mo
+- GR-0148 - sans literal nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0148_sans_literal_nan_konteks_telefon.md - 1602 mo
+- GR-0149 - sans literal nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0149_sans_literal_nan_konteks_reyinyon.md - 1602 mo
+- GR-0150 - sans literal nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0150_sans_literal_nan_konteks_dyaspora.md - 1602 mo
+- GR-0151 - sans figire nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0151_sans_figire_nan_konteks_lakay.md - 1602 mo
+- GR-0152 - sans figire nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0152_sans_figire_nan_konteks_lekol.md - 1602 mo
+- GR-0153 - sans figire nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0153_sans_figire_nan_konteks_mache.md - 1602 mo
+- GR-0154 - sans figire nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0154_sans_figire_nan_konteks_travay.md - 1602 mo
+- GR-0155 - sans figire nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0155_sans_figire_nan_konteks_lopital.md - 1602 mo
+- GR-0156 - sans figire nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0156_sans_figire_nan_konteks_biwo_leta.md - 1551 mo
+- GR-0157 - sans figire nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0157_sans_figire_nan_konteks_jaden.md - 1602 mo
+- GR-0158 - sans figire nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0158_sans_figire_nan_konteks_telefon.md - 1602 mo
+- GR-0159 - sans figire nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0159_sans_figire_nan_konteks_reyinyon.md - 1602 mo
+- GR-0160 - sans figire nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0160_sans_figire_nan_konteks_dyaspora.md - 1602 mo
+- GR-0161 - non aksyon nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0161_non_aksyon_nan_konteks_lakay.md - 1602 mo
+- GR-0162 - non aksyon nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0162_non_aksyon_nan_konteks_lekol.md - 1602 mo
+- GR-0163 - non aksyon nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0163_non_aksyon_nan_konteks_mache.md - 1602 mo
+- GR-0164 - non aksyon nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0164_non_aksyon_nan_konteks_travay.md - 1602 mo
+- GR-0165 - non aksyon nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0165_non_aksyon_nan_konteks_lopital.md - 1602 mo
+- GR-0166 - non aksyon nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0166_non_aksyon_nan_konteks_biwo_leta.md - 1551 mo
+- GR-0167 - non aksyon nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0167_non_aksyon_nan_konteks_jaden.md - 1602 mo
+- GR-0168 - non aksyon nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0168_non_aksyon_nan_konteks_telefon.md - 1602 mo
+- GR-0169 - non aksyon nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0169_non_aksyon_nan_konteks_reyinyon.md - 1602 mo
+- GR-0170 - non aksyon nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0170_non_aksyon_nan_konteks_dyaspora.md - 1602 mo
+- GR-0171 - non moun nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0171_non_moun_nan_konteks_lakay.md - 1602 mo
+- GR-0172 - non moun nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0172_non_moun_nan_konteks_lekol.md - 1602 mo
+- GR-0173 - non moun nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0173_non_moun_nan_konteks_mache.md - 1602 mo
+- GR-0174 - non moun nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0174_non_moun_nan_konteks_travay.md - 1602 mo
+- GR-0175 - non moun nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0175_non_moun_nan_konteks_lopital.md - 1602 mo
+- GR-0176 - non moun nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0176_non_moun_nan_konteks_biwo_leta.md - 1551 mo
+- GR-0177 - non moun nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0177_non_moun_nan_konteks_jaden.md - 1602 mo
+- GR-0178 - non moun nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0178_non_moun_nan_konteks_telefon.md - 1602 mo
+- GR-0179 - non moun nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0179_non_moun_nan_konteks_reyinyon.md - 1602 mo
+- GR-0180 - non moun nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0180_non_moun_nan_konteks_dyaspora.md - 1602 mo
+- GR-0181 - chanjman domèn nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0181_chanjman_domen_nan_konteks_lakay.md - 1602 mo
+- GR-0182 - chanjman domèn nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0182_chanjman_domen_nan_konteks_lekol.md - 1602 mo
+- GR-0183 - chanjman domèn nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0183_chanjman_domen_nan_konteks_mache.md - 1602 mo
+- GR-0184 - chanjman domèn nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0184_chanjman_domen_nan_konteks_travay.md - 1602 mo
+- GR-0185 - chanjman domèn nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0185_chanjman_domen_nan_konteks_lopital.md - 1602 mo
+- GR-0186 - chanjman domèn nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0186_chanjman_domen_nan_konteks_biwo_leta.md - 1551 mo
+- GR-0187 - chanjman domèn nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0187_chanjman_domen_nan_konteks_jaden.md - 1602 mo
+- GR-0188 - chanjman domèn nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0188_chanjman_domen_nan_konteks_telefon.md - 1602 mo
+- GR-0189 - chanjman domèn nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0189_chanjman_domen_nan_konteks_reyinyon.md - 1602 mo
+- GR-0190 - chanjman domèn nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0190_chanjman_domen_nan_konteks_dyaspora.md - 1602 mo
+- GR-0191 - chwa mo natirèl nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0191_chwa_mo_natirel_nan_konteks_lakay.md - 1563 mo
+- GR-0192 - chwa mo natirèl nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0192_chwa_mo_natirel_nan_konteks_lekol.md - 1563 mo
+- GR-0193 - chwa mo natirèl nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0193_chwa_mo_natirel_nan_konteks_mache.md - 1563 mo
+- GR-0194 - chwa mo natirèl nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0194_chwa_mo_natirel_nan_konteks_travay.md - 1563 mo
+- GR-0195 - chwa mo natirèl nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0195_chwa_mo_natirel_nan_konteks_lopital.md - 1563 mo
+- GR-0196 - chwa mo natirèl nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0196_chwa_mo_natirel_nan_konteks_biwo_leta.md - 1577 mo
+- GR-0197 - chwa mo natirèl nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0197_chwa_mo_natirel_nan_konteks_jaden.md - 1563 mo
+- GR-0198 - chwa mo natirèl nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0198_chwa_mo_natirel_nan_konteks_telefon.md - 1563 mo
+- GR-0199 - chwa mo natirèl nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0199_chwa_mo_natirel_nan_konteks_reyinyon.md - 1563 mo
+- GR-0200 - chwa mo natirèl nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mo_ak_fanmi_mo\0200_chwa_mo_natirel_nan_konteks_dyaspora.md - 1563 mo
+
+## Gwoup non
+
+- GR-0201 - non komen nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0201_non_komen_nan_konteks_lakay.md - 1595 mo
+- GR-0202 - non komen nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0202_non_komen_nan_konteks_lekol.md - 1595 mo
+- GR-0203 - non komen nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0203_non_komen_nan_konteks_mache.md - 1595 mo
+- GR-0204 - non komen nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0204_non_komen_nan_konteks_travay.md - 1595 mo
+- GR-0205 - non komen nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0205_non_komen_nan_konteks_lopital.md - 1595 mo
+- GR-0206 - non komen nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0206_non_komen_nan_konteks_biwo_leta.md - 1609 mo
+- GR-0207 - non komen nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0207_non_komen_nan_konteks_jaden.md - 1595 mo
+- GR-0208 - non komen nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0208_non_komen_nan_konteks_telefon.md - 1595 mo
+- GR-0209 - non komen nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0209_non_komen_nan_konteks_reyinyon.md - 1595 mo
+- GR-0210 - non komen nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0210_non_komen_nan_konteks_dyaspora.md - 1595 mo
+- GR-0211 - non pwòp nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0211_non_pwop_nan_konteks_lakay.md - 1595 mo
+- GR-0212 - non pwòp nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0212_non_pwop_nan_konteks_lekol.md - 1595 mo
+- GR-0213 - non pwòp nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0213_non_pwop_nan_konteks_mache.md - 1595 mo
+- GR-0214 - non pwòp nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0214_non_pwop_nan_konteks_travay.md - 1595 mo
+- GR-0215 - non pwòp nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0215_non_pwop_nan_konteks_lopital.md - 1595 mo
+- GR-0216 - non pwòp nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0216_non_pwop_nan_konteks_biwo_leta.md - 1609 mo
+- GR-0217 - non pwòp nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0217_non_pwop_nan_konteks_jaden.md - 1595 mo
+- GR-0218 - non pwòp nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0218_non_pwop_nan_konteks_telefon.md - 1595 mo
+- GR-0219 - non pwòp nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0219_non_pwop_nan_konteks_reyinyon.md - 1595 mo
+- GR-0220 - non pwòp nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0220_non_pwop_nan_konteks_dyaspora.md - 1595 mo
+- GR-0221 - detèminan la nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0221_deteminan_la_nan_konteks_lakay.md - 1595 mo
+- GR-0222 - detèminan la nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0222_deteminan_la_nan_konteks_lekol.md - 1595 mo
+- GR-0223 - detèminan la nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0223_deteminan_la_nan_konteks_mache.md - 1595 mo
+- GR-0224 - detèminan la nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0224_deteminan_la_nan_konteks_travay.md - 1595 mo
+- GR-0225 - detèminan la nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0225_deteminan_la_nan_konteks_lopital.md - 1595 mo
+- GR-0226 - detèminan la nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0226_deteminan_la_nan_konteks_biwo_leta.md - 1609 mo
+- GR-0227 - detèminan la nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0227_deteminan_la_nan_konteks_jaden.md - 1595 mo
+- GR-0228 - detèminan la nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0228_deteminan_la_nan_konteks_telefon.md - 1595 mo
+- GR-0229 - detèminan la nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0229_deteminan_la_nan_konteks_reyinyon.md - 1595 mo
+- GR-0230 - detèminan la nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0230_deteminan_la_nan_konteks_dyaspora.md - 1595 mo
+- GR-0231 - detèminan yon nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0231_deteminan_yon_nan_konteks_lakay.md - 1595 mo
+- GR-0232 - detèminan yon nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0232_deteminan_yon_nan_konteks_lekol.md - 1595 mo
+- GR-0233 - detèminan yon nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0233_deteminan_yon_nan_konteks_mache.md - 1595 mo
+- GR-0234 - detèminan yon nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0234_deteminan_yon_nan_konteks_travay.md - 1595 mo
+- GR-0235 - detèminan yon nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0235_deteminan_yon_nan_konteks_lopital.md - 1595 mo
+- GR-0236 - detèminan yon nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0236_deteminan_yon_nan_konteks_biwo_leta.md - 1609 mo
+- GR-0237 - detèminan yon nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0237_deteminan_yon_nan_konteks_jaden.md - 1595 mo
+- GR-0238 - detèminan yon nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0238_deteminan_yon_nan_konteks_telefon.md - 1595 mo
+- GR-0239 - detèminan yon nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0239_deteminan_yon_nan_konteks_reyinyon.md - 1595 mo
+- GR-0240 - detèminan yon nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0240_deteminan_yon_nan_konteks_dyaspora.md - 1595 mo
+- GR-0241 - pliryèl yo nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0241_pliryel_yo_nan_konteks_lakay.md - 1595 mo
+- GR-0242 - pliryèl yo nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0242_pliryel_yo_nan_konteks_lekol.md - 1595 mo
+- GR-0243 - pliryèl yo nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0243_pliryel_yo_nan_konteks_mache.md - 1595 mo
+- GR-0244 - pliryèl yo nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0244_pliryel_yo_nan_konteks_travay.md - 1595 mo
+- GR-0245 - pliryèl yo nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0245_pliryel_yo_nan_konteks_lopital.md - 1595 mo
+- GR-0246 - pliryèl yo nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0246_pliryel_yo_nan_konteks_biwo_leta.md - 1609 mo
+- GR-0247 - pliryèl yo nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0247_pliryel_yo_nan_konteks_jaden.md - 1595 mo
+- GR-0248 - pliryèl yo nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0248_pliryel_yo_nan_konteks_telefon.md - 1595 mo
+- GR-0249 - pliryèl yo nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0249_pliryel_yo_nan_konteks_reyinyon.md - 1595 mo
+- GR-0250 - pliryèl yo nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0250_pliryel_yo_nan_konteks_dyaspora.md - 1595 mo
+- GR-0251 - kantite nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0251_kantite_nan_konteks_lakay.md - 1568 mo
+- GR-0252 - kantite nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0252_kantite_nan_konteks_lekol.md - 1568 mo
+- GR-0253 - kantite nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0253_kantite_nan_konteks_mache.md - 1568 mo
+- GR-0254 - kantite nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0254_kantite_nan_konteks_travay.md - 1568 mo
+- GR-0255 - kantite nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0255_kantite_nan_konteks_lopital.md - 1568 mo
+- GR-0256 - kantite nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0256_kantite_nan_konteks_biwo_leta.md - 1582 mo
+- GR-0257 - kantite nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0257_kantite_nan_konteks_jaden.md - 1568 mo
+- GR-0258 - kantite nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0258_kantite_nan_konteks_telefon.md - 1568 mo
+- GR-0259 - kantite nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0259_kantite_nan_konteks_reyinyon.md - 1568 mo
+- GR-0260 - kantite nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0260_kantite_nan_konteks_dyaspora.md - 1568 mo
+- GR-0261 - mezi nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0261_mezi_nan_konteks_lakay.md - 1568 mo
+- GR-0262 - mezi nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0262_mezi_nan_konteks_lekol.md - 1568 mo
+- GR-0263 - mezi nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0263_mezi_nan_konteks_mache.md - 1568 mo
+- GR-0264 - mezi nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0264_mezi_nan_konteks_travay.md - 1568 mo
+- GR-0265 - mezi nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0265_mezi_nan_konteks_lopital.md - 1568 mo
+- GR-0266 - mezi nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0266_mezi_nan_konteks_biwo_leta.md - 1582 mo
+- GR-0267 - mezi nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0267_mezi_nan_konteks_jaden.md - 1568 mo
+- GR-0268 - mezi nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0268_mezi_nan_konteks_telefon.md - 1568 mo
+- GR-0269 - mezi nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0269_mezi_nan_konteks_reyinyon.md - 1568 mo
+- GR-0270 - mezi nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0270_mezi_nan_konteks_dyaspora.md - 1568 mo
+- GR-0271 - posesyon nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0271_posesyon_nan_konteks_lakay.md - 1568 mo
+- GR-0272 - posesyon nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0272_posesyon_nan_konteks_lekol.md - 1568 mo
+- GR-0273 - posesyon nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0273_posesyon_nan_konteks_mache.md - 1568 mo
+- GR-0274 - posesyon nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0274_posesyon_nan_konteks_travay.md - 1568 mo
+- GR-0275 - posesyon nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0275_posesyon_nan_konteks_lopital.md - 1568 mo
+- GR-0276 - posesyon nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0276_posesyon_nan_konteks_biwo_leta.md - 1582 mo
+- GR-0277 - posesyon nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0277_posesyon_nan_konteks_jaden.md - 1568 mo
+- GR-0278 - posesyon nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0278_posesyon_nan_konteks_telefon.md - 1568 mo
+- GR-0279 - posesyon nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0279_posesyon_nan_konteks_reyinyon.md - 1568 mo
+- GR-0280 - posesyon nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0280_posesyon_nan_konteks_dyaspora.md - 1568 mo
+- GR-0281 - adjektif apre non nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0281_adjektif_apre_non_nan_konteks_lakay.md - 1556 mo
+- GR-0282 - adjektif apre non nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0282_adjektif_apre_non_nan_konteks_lekol.md - 1556 mo
+- GR-0283 - adjektif apre non nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0283_adjektif_apre_non_nan_konteks_mache.md - 1556 mo
+- GR-0284 - adjektif apre non nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0284_adjektif_apre_non_nan_konteks_travay.md - 1556 mo
+- GR-0285 - adjektif apre non nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0285_adjektif_apre_non_nan_konteks_lopital.md - 1556 mo
+- GR-0286 - adjektif apre non nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0286_adjektif_apre_non_nan_konteks_biwo_leta.md - 1570 mo
+- GR-0287 - adjektif apre non nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0287_adjektif_apre_non_nan_konteks_jaden.md - 1556 mo
+- GR-0288 - adjektif apre non nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0288_adjektif_apre_non_nan_konteks_telefon.md - 1556 mo
+- GR-0289 - adjektif apre non nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0289_adjektif_apre_non_nan_konteks_reyinyon.md - 1556 mo
+- GR-0290 - adjektif apre non nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0290_adjektif_apre_non_nan_konteks_dyaspora.md - 1556 mo
+- GR-0291 - non ak detay nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0291_non_ak_detay_nan_konteks_lakay.md - 1556 mo
+- GR-0292 - non ak detay nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0292_non_ak_detay_nan_konteks_lekol.md - 1556 mo
+- GR-0293 - non ak detay nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0293_non_ak_detay_nan_konteks_mache.md - 1556 mo
+- GR-0294 - non ak detay nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0294_non_ak_detay_nan_konteks_travay.md - 1556 mo
+- GR-0295 - non ak detay nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0295_non_ak_detay_nan_konteks_lopital.md - 1556 mo
+- GR-0296 - non ak detay nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0296_non_ak_detay_nan_konteks_biwo_leta.md - 1570 mo
+- GR-0297 - non ak detay nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0297_non_ak_detay_nan_konteks_jaden.md - 1556 mo
+- GR-0298 - non ak detay nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0298_non_ak_detay_nan_konteks_telefon.md - 1556 mo
+- GR-0299 - non ak detay nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0299_non_ak_detay_nan_konteks_reyinyon.md - 1556 mo
+- GR-0300 - non ak detay nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\gwoup_non\0300_non_ak_detay_nan_konteks_dyaspora.md - 1556 mo
+
+## Pwonon ak referans
+
+- GR-0301 - mwen ak m nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0301_mwen_ak_m_nan_konteks_lakay.md - 1557 mo
+- GR-0302 - mwen ak m nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0302_mwen_ak_m_nan_konteks_lekol.md - 1557 mo
+- GR-0303 - mwen ak m nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0303_mwen_ak_m_nan_konteks_mache.md - 1557 mo
+- GR-0304 - mwen ak m nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0304_mwen_ak_m_nan_konteks_travay.md - 1557 mo
+- GR-0305 - mwen ak m nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0305_mwen_ak_m_nan_konteks_lopital.md - 1557 mo
+- GR-0306 - mwen ak m nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0306_mwen_ak_m_nan_konteks_biwo_leta.md - 1571 mo
+- GR-0307 - mwen ak m nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0307_mwen_ak_m_nan_konteks_jaden.md - 1557 mo
+- GR-0308 - mwen ak m nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0308_mwen_ak_m_nan_konteks_telefon.md - 1557 mo
+- GR-0309 - mwen ak m nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0309_mwen_ak_m_nan_konteks_reyinyon.md - 1557 mo
+- GR-0310 - mwen ak m nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0310_mwen_ak_m_nan_konteks_dyaspora.md - 1557 mo
+- GR-0311 - ou nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0311_ou_nan_konteks_lakay.md - 1569 mo
+- GR-0312 - ou nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0312_ou_nan_konteks_lekol.md - 1569 mo
+- GR-0313 - ou nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0313_ou_nan_konteks_mache.md - 1569 mo
+- GR-0314 - ou nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0314_ou_nan_konteks_travay.md - 1569 mo
+- GR-0315 - ou nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0315_ou_nan_konteks_lopital.md - 1569 mo
+- GR-0316 - ou nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0316_ou_nan_konteks_biwo_leta.md - 1583 mo
+- GR-0317 - ou nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0317_ou_nan_konteks_jaden.md - 1569 mo
+- GR-0318 - ou nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0318_ou_nan_konteks_telefon.md - 1569 mo
+- GR-0319 - ou nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0319_ou_nan_konteks_reyinyon.md - 1569 mo
+- GR-0320 - ou nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0320_ou_nan_konteks_dyaspora.md - 1569 mo
+- GR-0321 - li ak l nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0321_li_ak_l_nan_konteks_lakay.md - 1557 mo
+- GR-0322 - li ak l nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0322_li_ak_l_nan_konteks_lekol.md - 1557 mo
+- GR-0323 - li ak l nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0323_li_ak_l_nan_konteks_mache.md - 1557 mo
+- GR-0324 - li ak l nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0324_li_ak_l_nan_konteks_travay.md - 1557 mo
+- GR-0325 - li ak l nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0325_li_ak_l_nan_konteks_lopital.md - 1557 mo
+- GR-0326 - li ak l nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0326_li_ak_l_nan_konteks_biwo_leta.md - 1571 mo
+- GR-0327 - li ak l nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0327_li_ak_l_nan_konteks_jaden.md - 1557 mo
+- GR-0328 - li ak l nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0328_li_ak_l_nan_konteks_telefon.md - 1557 mo
+- GR-0329 - li ak l nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0329_li_ak_l_nan_konteks_reyinyon.md - 1557 mo
+- GR-0330 - li ak l nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0330_li_ak_l_nan_konteks_dyaspora.md - 1557 mo
+- GR-0331 - nou nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0331_nou_nan_konteks_lakay.md - 1569 mo
+- GR-0332 - nou nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0332_nou_nan_konteks_lekol.md - 1569 mo
+- GR-0333 - nou nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0333_nou_nan_konteks_mache.md - 1569 mo
+- GR-0334 - nou nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0334_nou_nan_konteks_travay.md - 1569 mo
+- GR-0335 - nou nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0335_nou_nan_konteks_lopital.md - 1569 mo
+- GR-0336 - nou nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0336_nou_nan_konteks_biwo_leta.md - 1583 mo
+- GR-0337 - nou nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0337_nou_nan_konteks_jaden.md - 1569 mo
+- GR-0338 - nou nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0338_nou_nan_konteks_telefon.md - 1569 mo
+- GR-0339 - nou nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0339_nou_nan_konteks_reyinyon.md - 1569 mo
+- GR-0340 - nou nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0340_nou_nan_konteks_dyaspora.md - 1569 mo
+- GR-0341 - yo nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0341_yo_nan_konteks_lakay.md - 1569 mo
+- GR-0342 - yo nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0342_yo_nan_konteks_lekol.md - 1569 mo
+- GR-0343 - yo nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0343_yo_nan_konteks_mache.md - 1569 mo
+- GR-0344 - yo nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0344_yo_nan_konteks_travay.md - 1569 mo
+- GR-0345 - yo nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0345_yo_nan_konteks_lopital.md - 1569 mo
+- GR-0346 - yo nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0346_yo_nan_konteks_biwo_leta.md - 1583 mo
+- GR-0347 - yo nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0347_yo_nan_konteks_jaden.md - 1569 mo
+- GR-0348 - yo nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0348_yo_nan_konteks_telefon.md - 1569 mo
+- GR-0349 - yo nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0349_yo_nan_konteks_reyinyon.md - 1569 mo
+- GR-0350 - yo nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0350_yo_nan_konteks_dyaspora.md - 1569 mo
+- GR-0351 - pwonon kout nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0351_pwonon_kout_nan_konteks_lakay.md - 1596 mo
+- GR-0352 - pwonon kout nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0352_pwonon_kout_nan_konteks_lekol.md - 1596 mo
+- GR-0353 - pwonon kout nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0353_pwonon_kout_nan_konteks_mache.md - 1596 mo
+- GR-0354 - pwonon kout nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0354_pwonon_kout_nan_konteks_travay.md - 1596 mo
+- GR-0355 - pwonon kout nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0355_pwonon_kout_nan_konteks_lopital.md - 1596 mo
+- GR-0356 - pwonon kout nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0356_pwonon_kout_nan_konteks_biwo_leta.md - 1610 mo
+- GR-0357 - pwonon kout nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0357_pwonon_kout_nan_konteks_jaden.md - 1596 mo
+- GR-0358 - pwonon kout nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0358_pwonon_kout_nan_konteks_telefon.md - 1596 mo
+- GR-0359 - pwonon kout nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0359_pwonon_kout_nan_konteks_reyinyon.md - 1596 mo
+- GR-0360 - pwonon kout nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0360_pwonon_kout_nan_konteks_dyaspora.md - 1596 mo
+- GR-0361 - pwonon objè nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0361_pwonon_obje_nan_konteks_lakay.md - 1596 mo
+- GR-0362 - pwonon objè nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0362_pwonon_obje_nan_konteks_lekol.md - 1596 mo
+- GR-0363 - pwonon objè nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0363_pwonon_obje_nan_konteks_mache.md - 1596 mo
+- GR-0364 - pwonon objè nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0364_pwonon_obje_nan_konteks_travay.md - 1596 mo
+- GR-0365 - pwonon objè nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0365_pwonon_obje_nan_konteks_lopital.md - 1596 mo
+- GR-0366 - pwonon objè nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0366_pwonon_obje_nan_konteks_biwo_leta.md - 1610 mo
+- GR-0367 - pwonon objè nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0367_pwonon_obje_nan_konteks_jaden.md - 1596 mo
+- GR-0368 - pwonon objè nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0368_pwonon_obje_nan_konteks_telefon.md - 1596 mo
+- GR-0369 - pwonon objè nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0369_pwonon_obje_nan_konteks_reyinyon.md - 1596 mo
+- GR-0370 - pwonon objè nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0370_pwonon_obje_nan_konteks_dyaspora.md - 1596 mo
+- GR-0371 - referans klè nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0371_referans_kle_nan_konteks_lakay.md - 1596 mo
+- GR-0372 - referans klè nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0372_referans_kle_nan_konteks_lekol.md - 1596 mo
+- GR-0373 - referans klè nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0373_referans_kle_nan_konteks_mache.md - 1596 mo
+- GR-0374 - referans klè nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0374_referans_kle_nan_konteks_travay.md - 1596 mo
+- GR-0375 - referans klè nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0375_referans_kle_nan_konteks_lopital.md - 1596 mo
+- GR-0376 - referans klè nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0376_referans_kle_nan_konteks_biwo_leta.md - 1610 mo
+- GR-0377 - referans klè nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0377_referans_kle_nan_konteks_jaden.md - 1596 mo
+- GR-0378 - referans klè nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0378_referans_kle_nan_konteks_telefon.md - 1596 mo
+- GR-0379 - referans klè nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0379_referans_kle_nan_konteks_reyinyon.md - 1596 mo
+- GR-0380 - referans klè nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0380_referans_kle_nan_konteks_dyaspora.md - 1596 mo
+- GR-0381 - anbigwite nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0381_anbigwite_nan_konteks_lakay.md - 1569 mo
+- GR-0382 - anbigwite nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0382_anbigwite_nan_konteks_lekol.md - 1569 mo
+- GR-0383 - anbigwite nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0383_anbigwite_nan_konteks_mache.md - 1569 mo
+- GR-0384 - anbigwite nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0384_anbigwite_nan_konteks_travay.md - 1569 mo
+- GR-0385 - anbigwite nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0385_anbigwite_nan_konteks_lopital.md - 1569 mo
+- GR-0386 - anbigwite nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0386_anbigwite_nan_konteks_biwo_leta.md - 1583 mo
+- GR-0387 - anbigwite nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0387_anbigwite_nan_konteks_jaden.md - 1569 mo
+- GR-0388 - anbigwite nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0388_anbigwite_nan_konteks_telefon.md - 1569 mo
+- GR-0389 - anbigwite nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0389_anbigwite_nan_konteks_reyinyon.md - 1569 mo
+- GR-0390 - anbigwite nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0390_anbigwite_nan_konteks_dyaspora.md - 1569 mo
+- GR-0391 - chanjman moun nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0391_chanjman_moun_nan_konteks_lakay.md - 1596 mo
+- GR-0392 - chanjman moun nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0392_chanjman_moun_nan_konteks_lekol.md - 1596 mo
+- GR-0393 - chanjman moun nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0393_chanjman_moun_nan_konteks_mache.md - 1596 mo
+- GR-0394 - chanjman moun nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0394_chanjman_moun_nan_konteks_travay.md - 1596 mo
+- GR-0395 - chanjman moun nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0395_chanjman_moun_nan_konteks_lopital.md - 1596 mo
+- GR-0396 - chanjman moun nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0396_chanjman_moun_nan_konteks_biwo_leta.md - 1610 mo
+- GR-0397 - chanjman moun nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0397_chanjman_moun_nan_konteks_jaden.md - 1596 mo
+- GR-0398 - chanjman moun nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0398_chanjman_moun_nan_konteks_telefon.md - 1596 mo
+- GR-0399 - chanjman moun nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0399_chanjman_moun_nan_konteks_reyinyon.md - 1596 mo
+- GR-0400 - chanjman moun nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\pwonon_ak_referans\0400_chanjman_moun_nan_konteks_dyaspora.md - 1596 mo
+
+## Mak tan, aspè, ak modalite
+
+- GR-0401 - te nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0401_te_nan_konteks_lakay.md - 1566 mo
+- GR-0402 - te nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0402_te_nan_konteks_lekol.md - 1566 mo
+- GR-0403 - te nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0403_te_nan_konteks_mache.md - 1566 mo
+- GR-0404 - te nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0404_te_nan_konteks_travay.md - 1566 mo
+- GR-0405 - te nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0405_te_nan_konteks_lopital.md - 1566 mo
+- GR-0406 - te nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0406_te_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0407 - te nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0407_te_nan_konteks_jaden.md - 1566 mo
+- GR-0408 - te nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0408_te_nan_konteks_telefon.md - 1566 mo
+- GR-0409 - te nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0409_te_nan_konteks_reyinyon.md - 1566 mo
+- GR-0410 - te nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0410_te_nan_konteks_dyaspora.md - 1566 mo
+- GR-0411 - ap nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0411_ap_nan_konteks_lakay.md - 1566 mo
+- GR-0412 - ap nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0412_ap_nan_konteks_lekol.md - 1566 mo
+- GR-0413 - ap nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0413_ap_nan_konteks_mache.md - 1566 mo
+- GR-0414 - ap nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0414_ap_nan_konteks_travay.md - 1566 mo
+- GR-0415 - ap nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0415_ap_nan_konteks_lopital.md - 1566 mo
+- GR-0416 - ap nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0416_ap_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0417 - ap nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0417_ap_nan_konteks_jaden.md - 1566 mo
+- GR-0418 - ap nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0418_ap_nan_konteks_telefon.md - 1566 mo
+- GR-0419 - ap nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0419_ap_nan_konteks_reyinyon.md - 1566 mo
+- GR-0420 - ap nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0420_ap_nan_konteks_dyaspora.md - 1566 mo
+- GR-0421 - pral nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0421_pral_nan_konteks_lakay.md - 1566 mo
+- GR-0422 - pral nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0422_pral_nan_konteks_lekol.md - 1566 mo
+- GR-0423 - pral nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0423_pral_nan_konteks_mache.md - 1566 mo
+- GR-0424 - pral nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0424_pral_nan_konteks_travay.md - 1566 mo
+- GR-0425 - pral nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0425_pral_nan_konteks_lopital.md - 1566 mo
+- GR-0426 - pral nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0426_pral_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0427 - pral nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0427_pral_nan_konteks_jaden.md - 1566 mo
+- GR-0428 - pral nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0428_pral_nan_konteks_telefon.md - 1566 mo
+- GR-0429 - pral nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0429_pral_nan_konteks_reyinyon.md - 1566 mo
+- GR-0430 - pral nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0430_pral_nan_konteks_dyaspora.md - 1566 mo
+- GR-0431 - ta nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0431_ta_nan_konteks_lakay.md - 1566 mo
+- GR-0432 - ta nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0432_ta_nan_konteks_lekol.md - 1566 mo
+- GR-0433 - ta nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0433_ta_nan_konteks_mache.md - 1566 mo
+- GR-0434 - ta nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0434_ta_nan_konteks_travay.md - 1566 mo
+- GR-0435 - ta nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0435_ta_nan_konteks_lopital.md - 1566 mo
+- GR-0436 - ta nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0436_ta_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0437 - ta nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0437_ta_nan_konteks_jaden.md - 1566 mo
+- GR-0438 - ta nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0438_ta_nan_konteks_telefon.md - 1566 mo
+- GR-0439 - ta nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0439_ta_nan_konteks_reyinyon.md - 1566 mo
+- GR-0440 - ta nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0440_ta_nan_konteks_dyaspora.md - 1566 mo
+- GR-0441 - ka nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0441_ka_nan_konteks_lakay.md - 1566 mo
+- GR-0442 - ka nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0442_ka_nan_konteks_lekol.md - 1566 mo
+- GR-0443 - ka nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0443_ka_nan_konteks_mache.md - 1566 mo
+- GR-0444 - ka nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0444_ka_nan_konteks_travay.md - 1566 mo
+- GR-0445 - ka nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0445_ka_nan_konteks_lopital.md - 1566 mo
+- GR-0446 - ka nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0446_ka_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0447 - ka nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0447_ka_nan_konteks_jaden.md - 1566 mo
+- GR-0448 - ka nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0448_ka_nan_konteks_telefon.md - 1566 mo
+- GR-0449 - ka nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0449_ka_nan_konteks_reyinyon.md - 1566 mo
+- GR-0450 - ka nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0450_ka_nan_konteks_dyaspora.md - 1566 mo
+- GR-0451 - dwe nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0451_dwe_nan_konteks_lakay.md - 1566 mo
+- GR-0452 - dwe nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0452_dwe_nan_konteks_lekol.md - 1566 mo
+- GR-0453 - dwe nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0453_dwe_nan_konteks_mache.md - 1566 mo
+- GR-0454 - dwe nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0454_dwe_nan_konteks_travay.md - 1566 mo
+- GR-0455 - dwe nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0455_dwe_nan_konteks_lopital.md - 1566 mo
+- GR-0456 - dwe nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0456_dwe_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0457 - dwe nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0457_dwe_nan_konteks_jaden.md - 1566 mo
+- GR-0458 - dwe nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0458_dwe_nan_konteks_telefon.md - 1566 mo
+- GR-0459 - dwe nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0459_dwe_nan_konteks_reyinyon.md - 1566 mo
+- GR-0460 - dwe nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0460_dwe_nan_konteks_dyaspora.md - 1566 mo
+- GR-0461 - vle nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0461_vle_nan_konteks_lakay.md - 1566 mo
+- GR-0462 - vle nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0462_vle_nan_konteks_lekol.md - 1566 mo
+- GR-0463 - vle nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0463_vle_nan_konteks_mache.md - 1566 mo
+- GR-0464 - vle nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0464_vle_nan_konteks_travay.md - 1566 mo
+- GR-0465 - vle nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0465_vle_nan_konteks_lopital.md - 1566 mo
+- GR-0466 - vle nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0466_vle_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0467 - vle nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0467_vle_nan_konteks_jaden.md - 1566 mo
+- GR-0468 - vle nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0468_vle_nan_konteks_telefon.md - 1566 mo
+- GR-0469 - vle nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0469_vle_nan_konteks_reyinyon.md - 1566 mo
+- GR-0470 - vle nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0470_vle_nan_konteks_dyaspora.md - 1566 mo
+- GR-0471 - gen pou nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0471_gen_pou_nan_konteks_lakay.md - 1593 mo
+- GR-0472 - gen pou nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0472_gen_pou_nan_konteks_lekol.md - 1593 mo
+- GR-0473 - gen pou nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0473_gen_pou_nan_konteks_mache.md - 1593 mo
+- GR-0474 - gen pou nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0474_gen_pou_nan_konteks_travay.md - 1593 mo
+- GR-0475 - gen pou nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0475_gen_pou_nan_konteks_lopital.md - 1593 mo
+- GR-0476 - gen pou nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0476_gen_pou_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0477 - gen pou nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0477_gen_pou_nan_konteks_jaden.md - 1593 mo
+- GR-0478 - gen pou nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0478_gen_pou_nan_konteks_telefon.md - 1593 mo
+- GR-0479 - gen pou nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0479_gen_pou_nan_konteks_reyinyon.md - 1593 mo
+- GR-0480 - gen pou nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0480_gen_pou_nan_konteks_dyaspora.md - 1593 mo
+- GR-0481 - te ap nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0481_te_ap_nan_konteks_lakay.md - 1593 mo
+- GR-0482 - te ap nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0482_te_ap_nan_konteks_lekol.md - 1593 mo
+- GR-0483 - te ap nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0483_te_ap_nan_konteks_mache.md - 1593 mo
+- GR-0484 - te ap nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0484_te_ap_nan_konteks_travay.md - 1593 mo
+- GR-0485 - te ap nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0485_te_ap_nan_konteks_lopital.md - 1593 mo
+- GR-0486 - te ap nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0486_te_ap_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0487 - te ap nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0487_te_ap_nan_konteks_jaden.md - 1593 mo
+- GR-0488 - te ap nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0488_te_ap_nan_konteks_telefon.md - 1593 mo
+- GR-0489 - te ap nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0489_te_ap_nan_konteks_reyinyon.md - 1593 mo
+- GR-0490 - te ap nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0490_te_ap_nan_konteks_dyaspora.md - 1593 mo
+- GR-0491 - ta ka nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0491_ta_ka_nan_konteks_lakay.md - 1593 mo
+- GR-0492 - ta ka nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0492_ta_ka_nan_konteks_lekol.md - 1593 mo
+- GR-0493 - ta ka nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0493_ta_ka_nan_konteks_mache.md - 1593 mo
+- GR-0494 - ta ka nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0494_ta_ka_nan_konteks_travay.md - 1593 mo
+- GR-0495 - ta ka nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0495_ta_ka_nan_konteks_lopital.md - 1593 mo
+- GR-0496 - ta ka nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0496_ta_ka_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0497 - ta ka nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0497_ta_ka_nan_konteks_jaden.md - 1593 mo
+- GR-0498 - ta ka nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0498_ta_ka_nan_konteks_telefon.md - 1593 mo
+- GR-0499 - ta ka nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0499_ta_ka_nan_konteks_reyinyon.md - 1593 mo
+- GR-0500 - ta ka nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\mak_tan_aspe_modalite\0500_ta_ka_nan_konteks_dyaspora.md - 1593 mo
+
+## Negasyon, kesyon, ak repons
+
+- GR-0501 - pa nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0501_pa_nan_konteks_lakay.md - 1566 mo
+- GR-0502 - pa nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0502_pa_nan_konteks_lekol.md - 1566 mo
+- GR-0503 - pa nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0503_pa_nan_konteks_mache.md - 1566 mo
+- GR-0504 - pa nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0504_pa_nan_konteks_travay.md - 1566 mo
+- GR-0505 - pa nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0505_pa_nan_konteks_lopital.md - 1566 mo
+- GR-0506 - pa nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0506_pa_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0507 - pa nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0507_pa_nan_konteks_jaden.md - 1566 mo
+- GR-0508 - pa nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0508_pa_nan_konteks_telefon.md - 1566 mo
+- GR-0509 - pa nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0509_pa_nan_konteks_reyinyon.md - 1566 mo
+- GR-0510 - pa nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0510_pa_nan_konteks_dyaspora.md - 1566 mo
+- GR-0511 - p ap nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0511_p_ap_nan_konteks_lakay.md - 1593 mo
+- GR-0512 - p ap nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0512_p_ap_nan_konteks_lekol.md - 1593 mo
+- GR-0513 - p ap nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0513_p_ap_nan_konteks_mache.md - 1593 mo
+- GR-0514 - p ap nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0514_p_ap_nan_konteks_travay.md - 1593 mo
+- GR-0515 - p ap nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0515_p_ap_nan_konteks_lopital.md - 1593 mo
+- GR-0516 - p ap nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0516_p_ap_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0517 - p ap nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0517_p_ap_nan_konteks_jaden.md - 1593 mo
+- GR-0518 - p ap nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0518_p_ap_nan_konteks_telefon.md - 1593 mo
+- GR-0519 - p ap nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0519_p_ap_nan_konteks_reyinyon.md - 1593 mo
+- GR-0520 - p ap nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0520_p_ap_nan_konteks_dyaspora.md - 1593 mo
+- GR-0521 - pa t nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0521_pa_t_nan_konteks_lakay.md - 1593 mo
+- GR-0522 - pa t nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0522_pa_t_nan_konteks_lekol.md - 1593 mo
+- GR-0523 - pa t nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0523_pa_t_nan_konteks_mache.md - 1593 mo
+- GR-0524 - pa t nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0524_pa_t_nan_konteks_travay.md - 1593 mo
+- GR-0525 - pa t nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0525_pa_t_nan_konteks_lopital.md - 1593 mo
+- GR-0526 - pa t nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0526_pa_t_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0527 - pa t nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0527_pa_t_nan_konteks_jaden.md - 1593 mo
+- GR-0528 - pa t nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0528_pa_t_nan_konteks_telefon.md - 1593 mo
+- GR-0529 - pa t nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0529_pa_t_nan_konteks_reyinyon.md - 1593 mo
+- GR-0530 - pa t nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0530_pa_t_nan_konteks_dyaspora.md - 1593 mo
+- GR-0531 - èske nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0531_eske_nan_konteks_lakay.md - 1566 mo
+- GR-0532 - èske nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0532_eske_nan_konteks_lekol.md - 1566 mo
+- GR-0533 - èske nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0533_eske_nan_konteks_mache.md - 1566 mo
+- GR-0534 - èske nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0534_eske_nan_konteks_travay.md - 1566 mo
+- GR-0535 - èske nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0535_eske_nan_konteks_lopital.md - 1566 mo
+- GR-0536 - èske nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0536_eske_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0537 - èske nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0537_eske_nan_konteks_jaden.md - 1566 mo
+- GR-0538 - èske nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0538_eske_nan_konteks_telefon.md - 1566 mo
+- GR-0539 - èske nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0539_eske_nan_konteks_reyinyon.md - 1566 mo
+- GR-0540 - èske nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0540_eske_nan_konteks_dyaspora.md - 1566 mo
+- GR-0541 - ki nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0541_ki_nan_konteks_lakay.md - 1566 mo
+- GR-0542 - ki nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0542_ki_nan_konteks_lekol.md - 1566 mo
+- GR-0543 - ki nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0543_ki_nan_konteks_mache.md - 1566 mo
+- GR-0544 - ki nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0544_ki_nan_konteks_travay.md - 1566 mo
+- GR-0545 - ki nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0545_ki_nan_konteks_lopital.md - 1566 mo
+- GR-0546 - ki nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0546_ki_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0547 - ki nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0547_ki_nan_konteks_jaden.md - 1566 mo
+- GR-0548 - ki nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0548_ki_nan_konteks_telefon.md - 1566 mo
+- GR-0549 - ki nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0549_ki_nan_konteks_reyinyon.md - 1566 mo
+- GR-0550 - ki nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0550_ki_nan_konteks_dyaspora.md - 1566 mo
+- GR-0551 - kisa nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0551_kisa_nan_konteks_lakay.md - 1566 mo
+- GR-0552 - kisa nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0552_kisa_nan_konteks_lekol.md - 1566 mo
+- GR-0553 - kisa nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0553_kisa_nan_konteks_mache.md - 1566 mo
+- GR-0554 - kisa nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0554_kisa_nan_konteks_travay.md - 1566 mo
+- GR-0555 - kisa nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0555_kisa_nan_konteks_lopital.md - 1566 mo
+- GR-0556 - kisa nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0556_kisa_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0557 - kisa nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0557_kisa_nan_konteks_jaden.md - 1566 mo
+- GR-0558 - kisa nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0558_kisa_nan_konteks_telefon.md - 1566 mo
+- GR-0559 - kisa nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0559_kisa_nan_konteks_reyinyon.md - 1566 mo
+- GR-0560 - kisa nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0560_kisa_nan_konteks_dyaspora.md - 1566 mo
+- GR-0561 - poukisa nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0561_poukisa_nan_konteks_lakay.md - 1566 mo
+- GR-0562 - poukisa nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0562_poukisa_nan_konteks_lekol.md - 1566 mo
+- GR-0563 - poukisa nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0563_poukisa_nan_konteks_mache.md - 1566 mo
+- GR-0564 - poukisa nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0564_poukisa_nan_konteks_travay.md - 1566 mo
+- GR-0565 - poukisa nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0565_poukisa_nan_konteks_lopital.md - 1566 mo
+- GR-0566 - poukisa nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0566_poukisa_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0567 - poukisa nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0567_poukisa_nan_konteks_jaden.md - 1566 mo
+- GR-0568 - poukisa nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0568_poukisa_nan_konteks_telefon.md - 1566 mo
+- GR-0569 - poukisa nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0569_poukisa_nan_konteks_reyinyon.md - 1566 mo
+- GR-0570 - poukisa nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0570_poukisa_nan_konteks_dyaspora.md - 1566 mo
+- GR-0571 - kijan nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0571_kijan_nan_konteks_lakay.md - 1566 mo
+- GR-0572 - kijan nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0572_kijan_nan_konteks_lekol.md - 1566 mo
+- GR-0573 - kijan nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0573_kijan_nan_konteks_mache.md - 1566 mo
+- GR-0574 - kijan nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0574_kijan_nan_konteks_travay.md - 1566 mo
+- GR-0575 - kijan nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0575_kijan_nan_konteks_lopital.md - 1566 mo
+- GR-0576 - kijan nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0576_kijan_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0577 - kijan nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0577_kijan_nan_konteks_jaden.md - 1566 mo
+- GR-0578 - kijan nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0578_kijan_nan_konteks_telefon.md - 1566 mo
+- GR-0579 - kijan nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0579_kijan_nan_konteks_reyinyon.md - 1566 mo
+- GR-0580 - kijan nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0580_kijan_nan_konteks_dyaspora.md - 1566 mo
+- GR-0581 - repons wi non nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0581_repons_wi_non_nan_konteks_lakay.md - 1554 mo
+- GR-0582 - repons wi non nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0582_repons_wi_non_nan_konteks_lekol.md - 1554 mo
+- GR-0583 - repons wi non nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0583_repons_wi_non_nan_konteks_mache.md - 1554 mo
+- GR-0584 - repons wi non nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0584_repons_wi_non_nan_konteks_travay.md - 1554 mo
+- GR-0585 - repons wi non nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0585_repons_wi_non_nan_konteks_lopital.md - 1554 mo
+- GR-0586 - repons wi non nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0586_repons_wi_non_nan_konteks_biwo_leta.md - 1568 mo
+- GR-0587 - repons wi non nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0587_repons_wi_non_nan_konteks_jaden.md - 1554 mo
+- GR-0588 - repons wi non nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0588_repons_wi_non_nan_konteks_telefon.md - 1554 mo
+- GR-0589 - repons wi non nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0589_repons_wi_non_nan_konteks_reyinyon.md - 1554 mo
+- GR-0590 - repons wi non nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0590_repons_wi_non_nan_konteks_dyaspora.md - 1554 mo
+- GR-0591 - mande klarifikasyon nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0591_mande_klarifikasyon_nan_konteks_lakay.md - 1593 mo
+- GR-0592 - mande klarifikasyon nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0592_mande_klarifikasyon_nan_konteks_lekol.md - 1593 mo
+- GR-0593 - mande klarifikasyon nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0593_mande_klarifikasyon_nan_konteks_mache.md - 1593 mo
+- GR-0594 - mande klarifikasyon nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0594_mande_klarifikasyon_nan_konteks_travay.md - 1593 mo
+- GR-0595 - mande klarifikasyon nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0595_mande_klarifikasyon_nan_konteks_lopital.md - 1593 mo
+- GR-0596 - mande klarifikasyon nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0596_mande_klarifikasyon_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0597 - mande klarifikasyon nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0597_mande_klarifikasyon_nan_konteks_jaden.md - 1593 mo
+- GR-0598 - mande klarifikasyon nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0598_mande_klarifikasyon_nan_konteks_telefon.md - 1593 mo
+- GR-0599 - mande klarifikasyon nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0599_mande_klarifikasyon_nan_konteks_reyinyon.md - 1593 mo
+- GR-0600 - mande klarifikasyon nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\negasyon_kesyon_repons\0600_mande_klarifikasyon_nan_konteks_dyaspora.md - 1593 mo
+
+## Fraz senp ak lòd mo
+
+- GR-0601 - sijè anvan vèb nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0601_sije_anvan_veb_nan_konteks_lakay.md - 1565 mo
+- GR-0602 - sijè anvan vèb nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0602_sije_anvan_veb_nan_konteks_lekol.md - 1565 mo
+- GR-0603 - sijè anvan vèb nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0603_sije_anvan_veb_nan_konteks_mache.md - 1565 mo
+- GR-0604 - sijè anvan vèb nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0604_sije_anvan_veb_nan_konteks_travay.md - 1565 mo
+- GR-0605 - sijè anvan vèb nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0605_sije_anvan_veb_nan_konteks_lopital.md - 1565 mo
+- GR-0606 - sijè anvan vèb nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0606_sije_anvan_veb_nan_konteks_biwo_leta.md - 1579 mo
+- GR-0607 - sijè anvan vèb nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0607_sije_anvan_veb_nan_konteks_jaden.md - 1565 mo
+- GR-0608 - sijè anvan vèb nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0608_sije_anvan_veb_nan_konteks_telefon.md - 1565 mo
+- GR-0609 - sijè anvan vèb nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0609_sije_anvan_veb_nan_konteks_reyinyon.md - 1565 mo
+- GR-0610 - sijè anvan vèb nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0610_sije_anvan_veb_nan_konteks_dyaspora.md - 1565 mo
+- GR-0611 - vèb san konjigezon nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0611_veb_san_konjigezon_nan_konteks_lakay.md - 1565 mo
+- GR-0612 - vèb san konjigezon nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0612_veb_san_konjigezon_nan_konteks_lekol.md - 1565 mo
+- GR-0613 - vèb san konjigezon nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0613_veb_san_konjigezon_nan_konteks_mache.md - 1565 mo
+- GR-0614 - vèb san konjigezon nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0614_veb_san_konjigezon_nan_konteks_travay.md - 1565 mo
+- GR-0615 - vèb san konjigezon nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0615_veb_san_konjigezon_nan_konteks_lopital.md - 1565 mo
+- GR-0616 - vèb san konjigezon nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0616_veb_san_konjigezon_nan_konteks_biwo_leta.md - 1579 mo
+- GR-0617 - vèb san konjigezon nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0617_veb_san_konjigezon_nan_konteks_jaden.md - 1565 mo
+- GR-0618 - vèb san konjigezon nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0618_veb_san_konjigezon_nan_konteks_telefon.md - 1565 mo
+- GR-0619 - vèb san konjigezon nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0619_veb_san_konjigezon_nan_konteks_reyinyon.md - 1565 mo
+- GR-0620 - vèb san konjigezon nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0620_veb_san_konjigezon_nan_konteks_dyaspora.md - 1565 mo
+- GR-0621 - konpleman dirèk nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0621_konpleman_direk_nan_konteks_lakay.md - 1604 mo
+- GR-0622 - konpleman dirèk nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0622_konpleman_direk_nan_konteks_lekol.md - 1604 mo
+- GR-0623 - konpleman dirèk nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0623_konpleman_direk_nan_konteks_mache.md - 1604 mo
+- GR-0624 - konpleman dirèk nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0624_konpleman_direk_nan_konteks_travay.md - 1604 mo
+- GR-0625 - konpleman dirèk nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0625_konpleman_direk_nan_konteks_lopital.md - 1604 mo
+- GR-0626 - konpleman dirèk nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0626_konpleman_direk_nan_konteks_biwo_leta.md - 1553 mo
+- GR-0627 - konpleman dirèk nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0627_konpleman_direk_nan_konteks_jaden.md - 1604 mo
+- GR-0628 - konpleman dirèk nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0628_konpleman_direk_nan_konteks_telefon.md - 1604 mo
+- GR-0629 - konpleman dirèk nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0629_konpleman_direk_nan_konteks_reyinyon.md - 1604 mo
+- GR-0630 - konpleman dirèk nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0630_konpleman_direk_nan_konteks_dyaspora.md - 1604 mo
+- GR-0631 - kote nan fraz nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0631_kote_nan_fraz_nan_konteks_lakay.md - 1565 mo
+- GR-0632 - kote nan fraz nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0632_kote_nan_fraz_nan_konteks_lekol.md - 1565 mo
+- GR-0633 - kote nan fraz nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0633_kote_nan_fraz_nan_konteks_mache.md - 1565 mo
+- GR-0634 - kote nan fraz nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0634_kote_nan_fraz_nan_konteks_travay.md - 1565 mo
+- GR-0635 - kote nan fraz nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0635_kote_nan_fraz_nan_konteks_lopital.md - 1565 mo
+- GR-0636 - kote nan fraz nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0636_kote_nan_fraz_nan_konteks_biwo_leta.md - 1579 mo
+- GR-0637 - kote nan fraz nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0637_kote_nan_fraz_nan_konteks_jaden.md - 1565 mo
+- GR-0638 - kote nan fraz nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0638_kote_nan_fraz_nan_konteks_telefon.md - 1565 mo
+- GR-0639 - kote nan fraz nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0639_kote_nan_fraz_nan_konteks_reyinyon.md - 1565 mo
+- GR-0640 - kote nan fraz nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0640_kote_nan_fraz_nan_konteks_dyaspora.md - 1565 mo
+- GR-0641 - tan nan fraz nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0641_tan_nan_fraz_nan_konteks_lakay.md - 1565 mo
+- GR-0642 - tan nan fraz nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0642_tan_nan_fraz_nan_konteks_lekol.md - 1565 mo
+- GR-0643 - tan nan fraz nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0643_tan_nan_fraz_nan_konteks_mache.md - 1565 mo
+- GR-0644 - tan nan fraz nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0644_tan_nan_fraz_nan_konteks_travay.md - 1565 mo
+- GR-0645 - tan nan fraz nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0645_tan_nan_fraz_nan_konteks_lopital.md - 1565 mo
+- GR-0646 - tan nan fraz nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0646_tan_nan_fraz_nan_konteks_biwo_leta.md - 1579 mo
+- GR-0647 - tan nan fraz nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0647_tan_nan_fraz_nan_konteks_jaden.md - 1565 mo
+- GR-0648 - tan nan fraz nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0648_tan_nan_fraz_nan_konteks_telefon.md - 1565 mo
+- GR-0649 - tan nan fraz nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0649_tan_nan_fraz_nan_konteks_reyinyon.md - 1565 mo
+- GR-0650 - tan nan fraz nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0650_tan_nan_fraz_nan_konteks_dyaspora.md - 1565 mo
+- GR-0651 - fraz deskriptif nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0651_fraz_deskriptif_nan_konteks_lakay.md - 1604 mo
+- GR-0652 - fraz deskriptif nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0652_fraz_deskriptif_nan_konteks_lekol.md - 1604 mo
+- GR-0653 - fraz deskriptif nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0653_fraz_deskriptif_nan_konteks_mache.md - 1604 mo
+- GR-0654 - fraz deskriptif nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0654_fraz_deskriptif_nan_konteks_travay.md - 1604 mo
+- GR-0655 - fraz deskriptif nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0655_fraz_deskriptif_nan_konteks_lopital.md - 1604 mo
+- GR-0656 - fraz deskriptif nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0656_fraz_deskriptif_nan_konteks_biwo_leta.md - 1553 mo
+- GR-0657 - fraz deskriptif nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0657_fraz_deskriptif_nan_konteks_jaden.md - 1604 mo
+- GR-0658 - fraz deskriptif nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0658_fraz_deskriptif_nan_konteks_telefon.md - 1604 mo
+- GR-0659 - fraz deskriptif nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0659_fraz_deskriptif_nan_konteks_reyinyon.md - 1604 mo
+- GR-0660 - fraz deskriptif nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0660_fraz_deskriptif_nan_konteks_dyaspora.md - 1604 mo
+- GR-0661 - fraz aksyon nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0661_fraz_aksyon_nan_konteks_lakay.md - 1604 mo
+- GR-0662 - fraz aksyon nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0662_fraz_aksyon_nan_konteks_lekol.md - 1604 mo
+- GR-0663 - fraz aksyon nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0663_fraz_aksyon_nan_konteks_mache.md - 1604 mo
+- GR-0664 - fraz aksyon nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0664_fraz_aksyon_nan_konteks_travay.md - 1604 mo
+- GR-0665 - fraz aksyon nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0665_fraz_aksyon_nan_konteks_lopital.md - 1604 mo
+- GR-0666 - fraz aksyon nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0666_fraz_aksyon_nan_konteks_biwo_leta.md - 1553 mo
+- GR-0667 - fraz aksyon nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0667_fraz_aksyon_nan_konteks_jaden.md - 1604 mo
+- GR-0668 - fraz aksyon nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0668_fraz_aksyon_nan_konteks_telefon.md - 1604 mo
+- GR-0669 - fraz aksyon nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0669_fraz_aksyon_nan_konteks_reyinyon.md - 1604 mo
+- GR-0670 - fraz aksyon nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0670_fraz_aksyon_nan_konteks_dyaspora.md - 1604 mo
+- GR-0671 - fraz san vèb klè nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0671_fraz_san_veb_kle_nan_konteks_lakay.md - 1591 mo
+- GR-0672 - fraz san vèb klè nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0672_fraz_san_veb_kle_nan_konteks_lekol.md - 1591 mo
+- GR-0673 - fraz san vèb klè nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0673_fraz_san_veb_kle_nan_konteks_mache.md - 1591 mo
+- GR-0674 - fraz san vèb klè nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0674_fraz_san_veb_kle_nan_konteks_travay.md - 1591 mo
+- GR-0675 - fraz san vèb klè nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0675_fraz_san_veb_kle_nan_konteks_lopital.md - 1591 mo
+- GR-0676 - fraz san vèb klè nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0676_fraz_san_veb_kle_nan_konteks_biwo_leta.md - 1552 mo
+- GR-0677 - fraz san vèb klè nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0677_fraz_san_veb_kle_nan_konteks_jaden.md - 1591 mo
+- GR-0678 - fraz san vèb klè nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0678_fraz_san_veb_kle_nan_konteks_telefon.md - 1591 mo
+- GR-0679 - fraz san vèb klè nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0679_fraz_san_veb_kle_nan_konteks_reyinyon.md - 1591 mo
+- GR-0680 - fraz san vèb klè nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0680_fraz_san_veb_kle_nan_konteks_dyaspora.md - 1591 mo
+- GR-0681 - mete detay nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0681_mete_detay_nan_konteks_lakay.md - 1604 mo
+- GR-0682 - mete detay nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0682_mete_detay_nan_konteks_lekol.md - 1604 mo
+- GR-0683 - mete detay nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0683_mete_detay_nan_konteks_mache.md - 1604 mo
+- GR-0684 - mete detay nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0684_mete_detay_nan_konteks_travay.md - 1604 mo
+- GR-0685 - mete detay nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0685_mete_detay_nan_konteks_lopital.md - 1604 mo
+- GR-0686 - mete detay nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0686_mete_detay_nan_konteks_biwo_leta.md - 1553 mo
+- GR-0687 - mete detay nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0687_mete_detay_nan_konteks_jaden.md - 1604 mo
+- GR-0688 - mete detay nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0688_mete_detay_nan_konteks_telefon.md - 1604 mo
+- GR-0689 - mete detay nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0689_mete_detay_nan_konteks_reyinyon.md - 1604 mo
+- GR-0690 - mete detay nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0690_mete_detay_nan_konteks_dyaspora.md - 1604 mo
+- GR-0691 - retire detay nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0691_retire_detay_nan_konteks_lakay.md - 1604 mo
+- GR-0692 - retire detay nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0692_retire_detay_nan_konteks_lekol.md - 1604 mo
+- GR-0693 - retire detay nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0693_retire_detay_nan_konteks_mache.md - 1604 mo
+- GR-0694 - retire detay nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0694_retire_detay_nan_konteks_travay.md - 1604 mo
+- GR-0695 - retire detay nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0695_retire_detay_nan_konteks_lopital.md - 1604 mo
+- GR-0696 - retire detay nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0696_retire_detay_nan_konteks_biwo_leta.md - 1553 mo
+- GR-0697 - retire detay nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0697_retire_detay_nan_konteks_jaden.md - 1604 mo
+- GR-0698 - retire detay nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0698_retire_detay_nan_konteks_telefon.md - 1604 mo
+- GR-0699 - retire detay nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0699_retire_detay_nan_konteks_reyinyon.md - 1604 mo
+- GR-0700 - retire detay nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_senp_ak_lod_mo\0700_retire_detay_nan_konteks_dyaspora.md - 1604 mo
+
+## Fraz konplèks ak lyezon
+
+- GR-0701 - paske nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0701_paske_nan_konteks_lakay.md - 1571 mo
+- GR-0702 - paske nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0702_paske_nan_konteks_lekol.md - 1571 mo
+- GR-0703 - paske nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0703_paske_nan_konteks_mache.md - 1571 mo
+- GR-0704 - paske nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0704_paske_nan_konteks_travay.md - 1571 mo
+- GR-0705 - paske nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0705_paske_nan_konteks_lopital.md - 1571 mo
+- GR-0706 - paske nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0706_paske_nan_konteks_biwo_leta.md - 1585 mo
+- GR-0707 - paske nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0707_paske_nan_konteks_jaden.md - 1571 mo
+- GR-0708 - paske nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0708_paske_nan_konteks_telefon.md - 1571 mo
+- GR-0709 - paske nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0709_paske_nan_konteks_reyinyon.md - 1571 mo
+- GR-0710 - paske nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0710_paske_nan_konteks_dyaspora.md - 1571 mo
+- GR-0711 - lè nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0711_le_nan_konteks_lakay.md - 1571 mo
+- GR-0712 - lè nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0712_le_nan_konteks_lekol.md - 1571 mo
+- GR-0713 - lè nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0713_le_nan_konteks_mache.md - 1571 mo
+- GR-0714 - lè nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0714_le_nan_konteks_travay.md - 1571 mo
+- GR-0715 - lè nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0715_le_nan_konteks_lopital.md - 1571 mo
+- GR-0716 - lè nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0716_le_nan_konteks_biwo_leta.md - 1585 mo
+- GR-0717 - lè nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0717_le_nan_konteks_jaden.md - 1571 mo
+- GR-0718 - lè nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0718_le_nan_konteks_telefon.md - 1571 mo
+- GR-0719 - lè nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0719_le_nan_konteks_reyinyon.md - 1571 mo
+- GR-0720 - lè nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0720_le_nan_konteks_dyaspora.md - 1571 mo
+- GR-0721 - si nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0721_si_nan_konteks_lakay.md - 1571 mo
+- GR-0722 - si nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0722_si_nan_konteks_lekol.md - 1571 mo
+- GR-0723 - si nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0723_si_nan_konteks_mache.md - 1571 mo
+- GR-0724 - si nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0724_si_nan_konteks_travay.md - 1571 mo
+- GR-0725 - si nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0725_si_nan_konteks_lopital.md - 1571 mo
+- GR-0726 - si nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0726_si_nan_konteks_biwo_leta.md - 1585 mo
+- GR-0727 - si nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0727_si_nan_konteks_jaden.md - 1571 mo
+- GR-0728 - si nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0728_si_nan_konteks_telefon.md - 1571 mo
+- GR-0729 - si nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0729_si_nan_konteks_reyinyon.md - 1571 mo
+- GR-0730 - si nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0730_si_nan_konteks_dyaspora.md - 1571 mo
+- GR-0731 - men nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0731_men_nan_konteks_lakay.md - 1571 mo
+- GR-0732 - men nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0732_men_nan_konteks_lekol.md - 1571 mo
+- GR-0733 - men nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0733_men_nan_konteks_mache.md - 1571 mo
+- GR-0734 - men nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0734_men_nan_konteks_travay.md - 1571 mo
+- GR-0735 - men nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0735_men_nan_konteks_lopital.md - 1571 mo
+- GR-0736 - men nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0736_men_nan_konteks_biwo_leta.md - 1585 mo
+- GR-0737 - men nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0737_men_nan_konteks_jaden.md - 1571 mo
+- GR-0738 - men nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0738_men_nan_konteks_telefon.md - 1571 mo
+- GR-0739 - men nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0739_men_nan_konteks_reyinyon.md - 1571 mo
+- GR-0740 - men nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0740_men_nan_konteks_dyaspora.md - 1571 mo
+- GR-0741 - epi nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0741_epi_nan_konteks_lakay.md - 1571 mo
+- GR-0742 - epi nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0742_epi_nan_konteks_lekol.md - 1571 mo
+- GR-0743 - epi nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0743_epi_nan_konteks_mache.md - 1571 mo
+- GR-0744 - epi nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0744_epi_nan_konteks_travay.md - 1571 mo
+- GR-0745 - epi nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0745_epi_nan_konteks_lopital.md - 1571 mo
+- GR-0746 - epi nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0746_epi_nan_konteks_biwo_leta.md - 1585 mo
+- GR-0747 - epi nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0747_epi_nan_konteks_jaden.md - 1571 mo
+- GR-0748 - epi nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0748_epi_nan_konteks_telefon.md - 1571 mo
+- GR-0749 - epi nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0749_epi_nan_konteks_reyinyon.md - 1571 mo
+- GR-0750 - epi nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0750_epi_nan_konteks_dyaspora.md - 1571 mo
+- GR-0751 - pandan nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0751_pandan_nan_konteks_lakay.md - 1571 mo
+- GR-0752 - pandan nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0752_pandan_nan_konteks_lekol.md - 1571 mo
+- GR-0753 - pandan nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0753_pandan_nan_konteks_mache.md - 1571 mo
+- GR-0754 - pandan nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0754_pandan_nan_konteks_travay.md - 1571 mo
+- GR-0755 - pandan nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0755_pandan_nan_konteks_lopital.md - 1571 mo
+- GR-0756 - pandan nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0756_pandan_nan_konteks_biwo_leta.md - 1585 mo
+- GR-0757 - pandan nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0757_pandan_nan_konteks_jaden.md - 1571 mo
+- GR-0758 - pandan nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0758_pandan_nan_konteks_telefon.md - 1571 mo
+- GR-0759 - pandan nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0759_pandan_nan_konteks_reyinyon.md - 1571 mo
+- GR-0760 - pandan nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0760_pandan_nan_konteks_dyaspora.md - 1571 mo
+- GR-0761 - anvan nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0761_anvan_nan_konteks_lakay.md - 1571 mo
+- GR-0762 - anvan nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0762_anvan_nan_konteks_lekol.md - 1571 mo
+- GR-0763 - anvan nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0763_anvan_nan_konteks_mache.md - 1571 mo
+- GR-0764 - anvan nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0764_anvan_nan_konteks_travay.md - 1571 mo
+- GR-0765 - anvan nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0765_anvan_nan_konteks_lopital.md - 1571 mo
+- GR-0766 - anvan nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0766_anvan_nan_konteks_biwo_leta.md - 1585 mo
+- GR-0767 - anvan nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0767_anvan_nan_konteks_jaden.md - 1571 mo
+- GR-0768 - anvan nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0768_anvan_nan_konteks_telefon.md - 1571 mo
+- GR-0769 - anvan nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0769_anvan_nan_konteks_reyinyon.md - 1571 mo
+- GR-0770 - anvan nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0770_anvan_nan_konteks_dyaspora.md - 1571 mo
+- GR-0771 - apre nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0771_apre_nan_konteks_lakay.md - 1571 mo
+- GR-0772 - apre nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0772_apre_nan_konteks_lekol.md - 1571 mo
+- GR-0773 - apre nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0773_apre_nan_konteks_mache.md - 1571 mo
+- GR-0774 - apre nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0774_apre_nan_konteks_travay.md - 1571 mo
+- GR-0775 - apre nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0775_apre_nan_konteks_lopital.md - 1571 mo
+- GR-0776 - apre nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0776_apre_nan_konteks_biwo_leta.md - 1585 mo
+- GR-0777 - apre nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0777_apre_nan_konteks_jaden.md - 1571 mo
+- GR-0778 - apre nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0778_apre_nan_konteks_telefon.md - 1571 mo
+- GR-0779 - apre nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0779_apre_nan_konteks_reyinyon.md - 1571 mo
+- GR-0780 - apre nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0780_apre_nan_konteks_dyaspora.md - 1571 mo
+- GR-0781 - menm si nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0781_menm_si_nan_konteks_lakay.md - 1598 mo
+- GR-0782 - menm si nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0782_menm_si_nan_konteks_lekol.md - 1598 mo
+- GR-0783 - menm si nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0783_menm_si_nan_konteks_mache.md - 1598 mo
+- GR-0784 - menm si nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0784_menm_si_nan_konteks_travay.md - 1598 mo
+- GR-0785 - menm si nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0785_menm_si_nan_konteks_lopital.md - 1598 mo
+- GR-0786 - menm si nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0786_menm_si_nan_konteks_biwo_leta.md - 1612 mo
+- GR-0787 - menm si nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0787_menm_si_nan_konteks_jaden.md - 1598 mo
+- GR-0788 - menm si nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0788_menm_si_nan_konteks_telefon.md - 1598 mo
+- GR-0789 - menm si nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0789_menm_si_nan_konteks_reyinyon.md - 1598 mo
+- GR-0790 - menm si nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0790_menm_si_nan_konteks_dyaspora.md - 1598 mo
+- GR-0791 - pou nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0791_pou_nan_konteks_lakay.md - 1571 mo
+- GR-0792 - pou nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0792_pou_nan_konteks_lekol.md - 1571 mo
+- GR-0793 - pou nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0793_pou_nan_konteks_mache.md - 1571 mo
+- GR-0794 - pou nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0794_pou_nan_konteks_travay.md - 1571 mo
+- GR-0795 - pou nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0795_pou_nan_konteks_lopital.md - 1571 mo
+- GR-0796 - pou nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0796_pou_nan_konteks_biwo_leta.md - 1585 mo
+- GR-0797 - pou nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0797_pou_nan_konteks_jaden.md - 1571 mo
+- GR-0798 - pou nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0798_pou_nan_konteks_telefon.md - 1571 mo
+- GR-0799 - pou nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0799_pou_nan_konteks_reyinyon.md - 1571 mo
+- GR-0800 - pou nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\fraz_konpleks_ak_lyezon\0800_pou_nan_konteks_dyaspora.md - 1571 mo
+
+## Advèb, adjektif, ak prepozisyon
+
+- GR-0801 - adjektif apre non nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0801_adjektif_apre_non_nan_konteks_lakay_2.md - 1561 mo
+- GR-0802 - adjektif apre non nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0802_adjektif_apre_non_nan_konteks_lekol_2.md - 1561 mo
+- GR-0803 - adjektif apre non nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0803_adjektif_apre_non_nan_konteks_mache_2.md - 1561 mo
+- GR-0804 - adjektif apre non nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0804_adjektif_apre_non_nan_konteks_travay_2.md - 1561 mo
+- GR-0805 - adjektif apre non nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0805_adjektif_apre_non_nan_konteks_lopital_2.md - 1561 mo
+- GR-0806 - adjektif apre non nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0806_adjektif_apre_non_nan_konteks_biwo_leta_2.md - 1575 mo
+- GR-0807 - adjektif apre non nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0807_adjektif_apre_non_nan_konteks_jaden_2.md - 1561 mo
+- GR-0808 - adjektif apre non nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0808_adjektif_apre_non_nan_konteks_telefon_2.md - 1561 mo
+- GR-0809 - adjektif apre non nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0809_adjektif_apre_non_nan_konteks_reyinyon_2.md - 1561 mo
+- GR-0810 - adjektif apre non nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0810_adjektif_apre_non_nan_konteks_dyaspora_2.md - 1561 mo
+- GR-0811 - advèb fason nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0811_adveb_fason_nan_konteks_lakay.md - 1600 mo
+- GR-0812 - advèb fason nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0812_adveb_fason_nan_konteks_lekol.md - 1600 mo
+- GR-0813 - advèb fason nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0813_adveb_fason_nan_konteks_mache.md - 1600 mo
+- GR-0814 - advèb fason nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0814_adveb_fason_nan_konteks_travay.md - 1600 mo
+- GR-0815 - advèb fason nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0815_adveb_fason_nan_konteks_lopital.md - 1600 mo
+- GR-0816 - advèb fason nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0816_adveb_fason_nan_konteks_biwo_leta.md - 1614 mo
+- GR-0817 - advèb fason nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0817_adveb_fason_nan_konteks_jaden.md - 1600 mo
+- GR-0818 - advèb fason nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0818_adveb_fason_nan_konteks_telefon.md - 1600 mo
+- GR-0819 - advèb fason nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0819_adveb_fason_nan_konteks_reyinyon.md - 1600 mo
+- GR-0820 - advèb fason nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0820_adveb_fason_nan_konteks_dyaspora.md - 1600 mo
+- GR-0821 - advèb degre nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0821_adveb_degre_nan_konteks_lakay.md - 1600 mo
+- GR-0822 - advèb degre nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0822_adveb_degre_nan_konteks_lekol.md - 1600 mo
+- GR-0823 - advèb degre nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0823_adveb_degre_nan_konteks_mache.md - 1600 mo
+- GR-0824 - advèb degre nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0824_adveb_degre_nan_konteks_travay.md - 1600 mo
+- GR-0825 - advèb degre nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0825_adveb_degre_nan_konteks_lopital.md - 1600 mo
+- GR-0826 - advèb degre nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0826_adveb_degre_nan_konteks_biwo_leta.md - 1614 mo
+- GR-0827 - advèb degre nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0827_adveb_degre_nan_konteks_jaden.md - 1600 mo
+- GR-0828 - advèb degre nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0828_adveb_degre_nan_konteks_telefon.md - 1600 mo
+- GR-0829 - advèb degre nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0829_adveb_degre_nan_konteks_reyinyon.md - 1600 mo
+- GR-0830 - advèb degre nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0830_adveb_degre_nan_konteks_dyaspora.md - 1600 mo
+- GR-0831 - advèb tan nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0831_adveb_tan_nan_konteks_lakay.md - 1600 mo
+- GR-0832 - advèb tan nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0832_adveb_tan_nan_konteks_lekol.md - 1600 mo
+- GR-0833 - advèb tan nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0833_adveb_tan_nan_konteks_mache.md - 1600 mo
+- GR-0834 - advèb tan nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0834_adveb_tan_nan_konteks_travay.md - 1600 mo
+- GR-0835 - advèb tan nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0835_adveb_tan_nan_konteks_lopital.md - 1600 mo
+- GR-0836 - advèb tan nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0836_adveb_tan_nan_konteks_biwo_leta.md - 1614 mo
+- GR-0837 - advèb tan nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0837_adveb_tan_nan_konteks_jaden.md - 1600 mo
+- GR-0838 - advèb tan nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0838_adveb_tan_nan_konteks_telefon.md - 1600 mo
+- GR-0839 - advèb tan nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0839_adveb_tan_nan_konteks_reyinyon.md - 1600 mo
+- GR-0840 - advèb tan nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0840_adveb_tan_nan_konteks_dyaspora.md - 1600 mo
+- GR-0841 - nan nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0841_nan_nan_konteks_lakay.md - 1573 mo
+- GR-0842 - nan nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0842_nan_nan_konteks_lekol.md - 1573 mo
+- GR-0843 - nan nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0843_nan_nan_konteks_mache.md - 1573 mo
+- GR-0844 - nan nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0844_nan_nan_konteks_travay.md - 1573 mo
+- GR-0845 - nan nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0845_nan_nan_konteks_lopital.md - 1573 mo
+- GR-0846 - nan nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0846_nan_nan_konteks_biwo_leta.md - 1587 mo
+- GR-0847 - nan nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0847_nan_nan_konteks_jaden.md - 1573 mo
+- GR-0848 - nan nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0848_nan_nan_konteks_telefon.md - 1573 mo
+- GR-0849 - nan nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0849_nan_nan_konteks_reyinyon.md - 1573 mo
+- GR-0850 - nan nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0850_nan_nan_konteks_dyaspora.md - 1573 mo
+- GR-0851 - sou nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0851_sou_nan_konteks_lakay.md - 1573 mo
+- GR-0852 - sou nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0852_sou_nan_konteks_lekol.md - 1573 mo
+- GR-0853 - sou nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0853_sou_nan_konteks_mache.md - 1573 mo
+- GR-0854 - sou nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0854_sou_nan_konteks_travay.md - 1573 mo
+- GR-0855 - sou nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0855_sou_nan_konteks_lopital.md - 1573 mo
+- GR-0856 - sou nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0856_sou_nan_konteks_biwo_leta.md - 1587 mo
+- GR-0857 - sou nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0857_sou_nan_konteks_jaden.md - 1573 mo
+- GR-0858 - sou nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0858_sou_nan_konteks_telefon.md - 1573 mo
+- GR-0859 - sou nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0859_sou_nan_konteks_reyinyon.md - 1573 mo
+- GR-0860 - sou nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0860_sou_nan_konteks_dyaspora.md - 1573 mo
+- GR-0861 - anba nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0861_anba_nan_konteks_lakay.md - 1573 mo
+- GR-0862 - anba nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0862_anba_nan_konteks_lekol.md - 1573 mo
+- GR-0863 - anba nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0863_anba_nan_konteks_mache.md - 1573 mo
+- GR-0864 - anba nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0864_anba_nan_konteks_travay.md - 1573 mo
+- GR-0865 - anba nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0865_anba_nan_konteks_lopital.md - 1573 mo
+- GR-0866 - anba nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0866_anba_nan_konteks_biwo_leta.md - 1587 mo
+- GR-0867 - anba nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0867_anba_nan_konteks_jaden.md - 1573 mo
+- GR-0868 - anba nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0868_anba_nan_konteks_telefon.md - 1573 mo
+- GR-0869 - anba nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0869_anba_nan_konteks_reyinyon.md - 1573 mo
+- GR-0870 - anba nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0870_anba_nan_konteks_dyaspora.md - 1573 mo
+- GR-0871 - devan nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0871_devan_nan_konteks_lakay.md - 1573 mo
+- GR-0872 - devan nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0872_devan_nan_konteks_lekol.md - 1573 mo
+- GR-0873 - devan nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0873_devan_nan_konteks_mache.md - 1573 mo
+- GR-0874 - devan nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0874_devan_nan_konteks_travay.md - 1573 mo
+- GR-0875 - devan nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0875_devan_nan_konteks_lopital.md - 1573 mo
+- GR-0876 - devan nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0876_devan_nan_konteks_biwo_leta.md - 1587 mo
+- GR-0877 - devan nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0877_devan_nan_konteks_jaden.md - 1573 mo
+- GR-0878 - devan nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0878_devan_nan_konteks_telefon.md - 1573 mo
+- GR-0879 - devan nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0879_devan_nan_konteks_reyinyon.md - 1573 mo
+- GR-0880 - devan nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0880_devan_nan_konteks_dyaspora.md - 1573 mo
+- GR-0881 - dèyè nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0881_deye_nan_konteks_lakay.md - 1573 mo
+- GR-0882 - dèyè nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0882_deye_nan_konteks_lekol.md - 1573 mo
+- GR-0883 - dèyè nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0883_deye_nan_konteks_mache.md - 1573 mo
+- GR-0884 - dèyè nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0884_deye_nan_konteks_travay.md - 1573 mo
+- GR-0885 - dèyè nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0885_deye_nan_konteks_lopital.md - 1573 mo
+- GR-0886 - dèyè nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0886_deye_nan_konteks_biwo_leta.md - 1587 mo
+- GR-0887 - dèyè nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0887_deye_nan_konteks_jaden.md - 1573 mo
+- GR-0888 - dèyè nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0888_deye_nan_konteks_telefon.md - 1573 mo
+- GR-0889 - dèyè nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0889_deye_nan_konteks_reyinyon.md - 1573 mo
+- GR-0890 - dèyè nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0890_deye_nan_konteks_dyaspora.md - 1573 mo
+- GR-0891 - ak nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0891_ak_nan_konteks_lakay.md - 1573 mo
+- GR-0892 - ak nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0892_ak_nan_konteks_lekol.md - 1573 mo
+- GR-0893 - ak nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0893_ak_nan_konteks_mache.md - 1573 mo
+- GR-0894 - ak nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0894_ak_nan_konteks_travay.md - 1573 mo
+- GR-0895 - ak nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0895_ak_nan_konteks_lopital.md - 1573 mo
+- GR-0896 - ak nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0896_ak_nan_konteks_biwo_leta.md - 1587 mo
+- GR-0897 - ak nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0897_ak_nan_konteks_jaden.md - 1573 mo
+- GR-0898 - ak nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0898_ak_nan_konteks_telefon.md - 1573 mo
+- GR-0899 - ak nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0899_ak_nan_konteks_reyinyon.md - 1573 mo
+- GR-0900 - ak nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\adveb_adjektif_prepozisyon\0900_ak_nan_konteks_dyaspora.md - 1573 mo
+
+## Dyalòg, rejis, ak pragmatik
+
+- GR-0901 - salitasyon nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0901_salitasyon_nan_konteks_lakay.md - 1566 mo
+- GR-0902 - salitasyon nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0902_salitasyon_nan_konteks_lekol.md - 1566 mo
+- GR-0903 - salitasyon nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0903_salitasyon_nan_konteks_mache.md - 1566 mo
+- GR-0904 - salitasyon nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0904_salitasyon_nan_konteks_travay.md - 1566 mo
+- GR-0905 - salitasyon nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0905_salitasyon_nan_konteks_lopital.md - 1566 mo
+- GR-0906 - salitasyon nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0906_salitasyon_nan_konteks_biwo_leta.md - 1580 mo
+- GR-0907 - salitasyon nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0907_salitasyon_nan_konteks_jaden.md - 1566 mo
+- GR-0908 - salitasyon nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0908_salitasyon_nan_konteks_telefon.md - 1566 mo
+- GR-0909 - salitasyon nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0909_salitasyon_nan_konteks_reyinyon.md - 1566 mo
+- GR-0910 - salitasyon nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0910_salitasyon_nan_konteks_dyaspora.md - 1566 mo
+- GR-0911 - mande èd nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0911_mande_ed_nan_konteks_lakay.md - 1593 mo
+- GR-0912 - mande èd nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0912_mande_ed_nan_konteks_lekol.md - 1593 mo
+- GR-0913 - mande èd nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0913_mande_ed_nan_konteks_mache.md - 1593 mo
+- GR-0914 - mande èd nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0914_mande_ed_nan_konteks_travay.md - 1593 mo
+- GR-0915 - mande èd nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0915_mande_ed_nan_konteks_lopital.md - 1593 mo
+- GR-0916 - mande èd nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0916_mande_ed_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0917 - mande èd nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0917_mande_ed_nan_konteks_jaden.md - 1593 mo
+- GR-0918 - mande èd nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0918_mande_ed_nan_konteks_telefon.md - 1593 mo
+- GR-0919 - mande èd nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0919_mande_ed_nan_konteks_reyinyon.md - 1593 mo
+- GR-0920 - mande èd nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0920_mande_ed_nan_konteks_dyaspora.md - 1593 mo
+- GR-0921 - reponn kout nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0921_reponn_kout_nan_konteks_lakay.md - 1593 mo
+- GR-0922 - reponn kout nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0922_reponn_kout_nan_konteks_lekol.md - 1593 mo
+- GR-0923 - reponn kout nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0923_reponn_kout_nan_konteks_mache.md - 1593 mo
+- GR-0924 - reponn kout nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0924_reponn_kout_nan_konteks_travay.md - 1593 mo
+- GR-0925 - reponn kout nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0925_reponn_kout_nan_konteks_lopital.md - 1593 mo
+- GR-0926 - reponn kout nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0926_reponn_kout_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0927 - reponn kout nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0927_reponn_kout_nan_konteks_jaden.md - 1593 mo
+- GR-0928 - reponn kout nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0928_reponn_kout_nan_konteks_telefon.md - 1593 mo
+- GR-0929 - reponn kout nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0929_reponn_kout_nan_konteks_reyinyon.md - 1593 mo
+- GR-0930 - reponn kout nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0930_reponn_kout_nan_konteks_dyaspora.md - 1593 mo
+- GR-0931 - bay detay nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0931_bay_detay_nan_konteks_lakay.md - 1593 mo
+- GR-0932 - bay detay nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0932_bay_detay_nan_konteks_lekol.md - 1593 mo
+- GR-0933 - bay detay nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0933_bay_detay_nan_konteks_mache.md - 1593 mo
+- GR-0934 - bay detay nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0934_bay_detay_nan_konteks_travay.md - 1593 mo
+- GR-0935 - bay detay nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0935_bay_detay_nan_konteks_lopital.md - 1593 mo
+- GR-0936 - bay detay nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0936_bay_detay_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0937 - bay detay nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0937_bay_detay_nan_konteks_jaden.md - 1593 mo
+- GR-0938 - bay detay nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0938_bay_detay_nan_konteks_telefon.md - 1593 mo
+- GR-0939 - bay detay nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0939_bay_detay_nan_konteks_reyinyon.md - 1593 mo
+- GR-0940 - bay detay nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0940_bay_detay_nan_konteks_dyaspora.md - 1593 mo
+- GR-0941 - dezakò polit nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0941_dezako_polit_nan_konteks_lakay.md - 1593 mo
+- GR-0942 - dezakò polit nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0942_dezako_polit_nan_konteks_lekol.md - 1593 mo
+- GR-0943 - dezakò polit nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0943_dezako_polit_nan_konteks_mache.md - 1593 mo
+- GR-0944 - dezakò polit nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0944_dezako_polit_nan_konteks_travay.md - 1593 mo
+- GR-0945 - dezakò polit nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0945_dezako_polit_nan_konteks_lopital.md - 1593 mo
+- GR-0946 - dezakò polit nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0946_dezako_polit_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0947 - dezakò polit nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0947_dezako_polit_nan_konteks_jaden.md - 1593 mo
+- GR-0948 - dezakò polit nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0948_dezako_polit_nan_konteks_telefon.md - 1593 mo
+- GR-0949 - dezakò polit nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0949_dezako_polit_nan_konteks_reyinyon.md - 1593 mo
+- GR-0950 - dezakò polit nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0950_dezako_polit_nan_konteks_dyaspora.md - 1593 mo
+- GR-0951 - repare malantandi nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0951_repare_malantandi_nan_konteks_lakay.md - 1593 mo
+- GR-0952 - repare malantandi nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0952_repare_malantandi_nan_konteks_lekol.md - 1593 mo
+- GR-0953 - repare malantandi nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0953_repare_malantandi_nan_konteks_mache.md - 1593 mo
+- GR-0954 - repare malantandi nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0954_repare_malantandi_nan_konteks_travay.md - 1593 mo
+- GR-0955 - repare malantandi nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0955_repare_malantandi_nan_konteks_lopital.md - 1593 mo
+- GR-0956 - repare malantandi nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0956_repare_malantandi_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0957 - repare malantandi nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0957_repare_malantandi_nan_konteks_jaden.md - 1593 mo
+- GR-0958 - repare malantandi nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0958_repare_malantandi_nan_konteks_telefon.md - 1593 mo
+- GR-0959 - repare malantandi nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0959_repare_malantandi_nan_konteks_reyinyon.md - 1593 mo
+- GR-0960 - repare malantandi nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0960_repare_malantandi_nan_konteks_dyaspora.md - 1593 mo
+- GR-0961 - rejis familye nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0961_rejis_familye_nan_konteks_lakay.md - 1593 mo
+- GR-0962 - rejis familye nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0962_rejis_familye_nan_konteks_lekol.md - 1593 mo
+- GR-0963 - rejis familye nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0963_rejis_familye_nan_konteks_mache.md - 1593 mo
+- GR-0964 - rejis familye nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0964_rejis_familye_nan_konteks_travay.md - 1593 mo
+- GR-0965 - rejis familye nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0965_rejis_familye_nan_konteks_lopital.md - 1593 mo
+- GR-0966 - rejis familye nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0966_rejis_familye_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0967 - rejis familye nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0967_rejis_familye_nan_konteks_jaden.md - 1593 mo
+- GR-0968 - rejis familye nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0968_rejis_familye_nan_konteks_telefon.md - 1593 mo
+- GR-0969 - rejis familye nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0969_rejis_familye_nan_konteks_reyinyon.md - 1593 mo
+- GR-0970 - rejis familye nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0970_rejis_familye_nan_konteks_dyaspora.md - 1593 mo
+- GR-0971 - rejis fòmèl nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0971_rejis_fomel_nan_konteks_lakay.md - 1593 mo
+- GR-0972 - rejis fòmèl nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0972_rejis_fomel_nan_konteks_lekol.md - 1593 mo
+- GR-0973 - rejis fòmèl nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0973_rejis_fomel_nan_konteks_mache.md - 1593 mo
+- GR-0974 - rejis fòmèl nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0974_rejis_fomel_nan_konteks_travay.md - 1593 mo
+- GR-0975 - rejis fòmèl nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0975_rejis_fomel_nan_konteks_lopital.md - 1593 mo
+- GR-0976 - rejis fòmèl nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0976_rejis_fomel_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0977 - rejis fòmèl nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0977_rejis_fomel_nan_konteks_jaden.md - 1593 mo
+- GR-0978 - rejis fòmèl nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0978_rejis_fomel_nan_konteks_telefon.md - 1593 mo
+- GR-0979 - rejis fòmèl nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0979_rejis_fomel_nan_konteks_reyinyon.md - 1593 mo
+- GR-0980 - rejis fòmèl nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0980_rejis_fomel_nan_konteks_dyaspora.md - 1593 mo
+- GR-0981 - sèvis kliyan nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0981_sevis_kliyan_nan_konteks_lakay.md - 1593 mo
+- GR-0982 - sèvis kliyan nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0982_sevis_kliyan_nan_konteks_lekol.md - 1593 mo
+- GR-0983 - sèvis kliyan nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0983_sevis_kliyan_nan_konteks_mache.md - 1593 mo
+- GR-0984 - sèvis kliyan nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0984_sevis_kliyan_nan_konteks_travay.md - 1593 mo
+- GR-0985 - sèvis kliyan nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0985_sevis_kliyan_nan_konteks_lopital.md - 1593 mo
+- GR-0986 - sèvis kliyan nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0986_sevis_kliyan_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0987 - sèvis kliyan nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0987_sevis_kliyan_nan_konteks_jaden.md - 1593 mo
+- GR-0988 - sèvis kliyan nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0988_sevis_kliyan_nan_konteks_telefon.md - 1593 mo
+- GR-0989 - sèvis kliyan nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0989_sevis_kliyan_nan_konteks_reyinyon.md - 1593 mo
+- GR-0990 - sèvis kliyan nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0990_sevis_kliyan_nan_konteks_dyaspora.md - 1593 mo
+- GR-0991 - pale ofisyèl nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0991_pale_ofisyel_nan_konteks_lakay.md - 1593 mo
+- GR-0992 - pale ofisyèl nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0992_pale_ofisyel_nan_konteks_lekol.md - 1593 mo
+- GR-0993 - pale ofisyèl nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0993_pale_ofisyel_nan_konteks_mache.md - 1593 mo
+- GR-0994 - pale ofisyèl nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0994_pale_ofisyel_nan_konteks_travay.md - 1593 mo
+- GR-0995 - pale ofisyèl nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0995_pale_ofisyel_nan_konteks_lopital.md - 1593 mo
+- GR-0996 - pale ofisyèl nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0996_pale_ofisyel_nan_konteks_biwo_leta.md - 1607 mo
+- GR-0997 - pale ofisyèl nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0997_pale_ofisyel_nan_konteks_jaden.md - 1593 mo
+- GR-0998 - pale ofisyèl nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0998_pale_ofisyel_nan_konteks_telefon.md - 1593 mo
+- GR-0999 - pale ofisyèl nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\0999_pale_ofisyel_nan_konteks_reyinyon.md - 1593 mo
+- GR-1000 - pale ofisyèl nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\dyalog_rejis_ak_pragmatik\1000_pale_ofisyel_nan_konteks_dyaspora.md - 1593 mo
+
+## Ponktiyasyon, ekriti, ak koreksyon
+
+- GR-1001 - pwen final nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1001_pwen_final_nan_konteks_lakay.md - 1591 mo
+- GR-1002 - pwen final nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1002_pwen_final_nan_konteks_lekol.md - 1591 mo
+- GR-1003 - pwen final nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1003_pwen_final_nan_konteks_mache.md - 1591 mo
+- GR-1004 - pwen final nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1004_pwen_final_nan_konteks_travay.md - 1591 mo
+- GR-1005 - pwen final nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1005_pwen_final_nan_konteks_lopital.md - 1591 mo
+- GR-1006 - pwen final nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1006_pwen_final_nan_konteks_biwo_leta.md - 1605 mo
+- GR-1007 - pwen final nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1007_pwen_final_nan_konteks_jaden.md - 1591 mo
+- GR-1008 - pwen final nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1008_pwen_final_nan_konteks_telefon.md - 1591 mo
+- GR-1009 - pwen final nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1009_pwen_final_nan_konteks_reyinyon.md - 1591 mo
+- GR-1010 - pwen final nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1010_pwen_final_nan_konteks_dyaspora.md - 1591 mo
+- GR-1011 - vigil nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1011_vigil_nan_konteks_lakay.md - 1564 mo
+- GR-1012 - vigil nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1012_vigil_nan_konteks_lekol.md - 1564 mo
+- GR-1013 - vigil nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1013_vigil_nan_konteks_mache.md - 1564 mo
+- GR-1014 - vigil nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1014_vigil_nan_konteks_travay.md - 1564 mo
+- GR-1015 - vigil nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1015_vigil_nan_konteks_lopital.md - 1564 mo
+- GR-1016 - vigil nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1016_vigil_nan_konteks_biwo_leta.md - 1578 mo
+- GR-1017 - vigil nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1017_vigil_nan_konteks_jaden.md - 1564 mo
+- GR-1018 - vigil nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1018_vigil_nan_konteks_telefon.md - 1564 mo
+- GR-1019 - vigil nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1019_vigil_nan_konteks_reyinyon.md - 1564 mo
+- GR-1020 - vigil nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1020_vigil_nan_konteks_dyaspora.md - 1564 mo
+- GR-1021 - mak kesyon nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1021_mak_kesyon_nan_konteks_lakay.md - 1591 mo
+- GR-1022 - mak kesyon nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1022_mak_kesyon_nan_konteks_lekol.md - 1591 mo
+- GR-1023 - mak kesyon nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1023_mak_kesyon_nan_konteks_mache.md - 1591 mo
+- GR-1024 - mak kesyon nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1024_mak_kesyon_nan_konteks_travay.md - 1591 mo
+- GR-1025 - mak kesyon nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1025_mak_kesyon_nan_konteks_lopital.md - 1591 mo
+- GR-1026 - mak kesyon nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1026_mak_kesyon_nan_konteks_biwo_leta.md - 1605 mo
+- GR-1027 - mak kesyon nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1027_mak_kesyon_nan_konteks_jaden.md - 1591 mo
+- GR-1028 - mak kesyon nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1028_mak_kesyon_nan_konteks_telefon.md - 1591 mo
+- GR-1029 - mak kesyon nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1029_mak_kesyon_nan_konteks_reyinyon.md - 1591 mo
+- GR-1030 - mak kesyon nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1030_mak_kesyon_nan_konteks_dyaspora.md - 1591 mo
+- GR-1031 - de pwen nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1031_de_pwen_nan_konteks_lakay.md - 1591 mo
+- GR-1032 - de pwen nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1032_de_pwen_nan_konteks_lekol.md - 1591 mo
+- GR-1033 - de pwen nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1033_de_pwen_nan_konteks_mache.md - 1591 mo
+- GR-1034 - de pwen nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1034_de_pwen_nan_konteks_travay.md - 1591 mo
+- GR-1035 - de pwen nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1035_de_pwen_nan_konteks_lopital.md - 1591 mo
+- GR-1036 - de pwen nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1036_de_pwen_nan_konteks_biwo_leta.md - 1605 mo
+- GR-1037 - de pwen nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1037_de_pwen_nan_konteks_jaden.md - 1591 mo
+- GR-1038 - de pwen nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1038_de_pwen_nan_konteks_telefon.md - 1591 mo
+- GR-1039 - de pwen nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1039_de_pwen_nan_konteks_reyinyon.md - 1591 mo
+- GR-1040 - de pwen nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1040_de_pwen_nan_konteks_dyaspora.md - 1591 mo
+- GR-1041 - sitasyon kout nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1041_sitasyon_kout_nan_konteks_lakay.md - 1591 mo
+- GR-1042 - sitasyon kout nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1042_sitasyon_kout_nan_konteks_lekol.md - 1591 mo
+- GR-1043 - sitasyon kout nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1043_sitasyon_kout_nan_konteks_mache.md - 1591 mo
+- GR-1044 - sitasyon kout nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1044_sitasyon_kout_nan_konteks_travay.md - 1591 mo
+- GR-1045 - sitasyon kout nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1045_sitasyon_kout_nan_konteks_lopital.md - 1591 mo
+- GR-1046 - sitasyon kout nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1046_sitasyon_kout_nan_konteks_biwo_leta.md - 1605 mo
+- GR-1047 - sitasyon kout nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1047_sitasyon_kout_nan_konteks_jaden.md - 1591 mo
+- GR-1048 - sitasyon kout nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1048_sitasyon_kout_nan_konteks_telefon.md - 1591 mo
+- GR-1049 - sitasyon kout nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1049_sitasyon_kout_nan_konteks_reyinyon.md - 1591 mo
+- GR-1050 - sitasyon kout nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1050_sitasyon_kout_nan_konteks_dyaspora.md - 1591 mo
+- GR-1051 - paragraf nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1051_paragraf_nan_konteks_lakay.md - 1564 mo
+- GR-1052 - paragraf nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1052_paragraf_nan_konteks_lekol.md - 1564 mo
+- GR-1053 - paragraf nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1053_paragraf_nan_konteks_mache.md - 1564 mo
+- GR-1054 - paragraf nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1054_paragraf_nan_konteks_travay.md - 1564 mo
+- GR-1055 - paragraf nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1055_paragraf_nan_konteks_lopital.md - 1564 mo
+- GR-1056 - paragraf nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1056_paragraf_nan_konteks_biwo_leta.md - 1578 mo
+- GR-1057 - paragraf nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1057_paragraf_nan_konteks_jaden.md - 1564 mo
+- GR-1058 - paragraf nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1058_paragraf_nan_konteks_telefon.md - 1564 mo
+- GR-1059 - paragraf nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1059_paragraf_nan_konteks_reyinyon.md - 1564 mo
+- GR-1060 - paragraf nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1060_paragraf_nan_konteks_dyaspora.md - 1564 mo
+- GR-1061 - relire nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1061_relire_nan_konteks_lakay.md - 1564 mo
+- GR-1062 - relire nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1062_relire_nan_konteks_lekol.md - 1564 mo
+- GR-1063 - relire nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1063_relire_nan_konteks_mache.md - 1564 mo
+- GR-1064 - relire nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1064_relire_nan_konteks_travay.md - 1564 mo
+- GR-1065 - relire nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1065_relire_nan_konteks_lopital.md - 1564 mo
+- GR-1066 - relire nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1066_relire_nan_konteks_biwo_leta.md - 1578 mo
+- GR-1067 - relire nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1067_relire_nan_konteks_jaden.md - 1564 mo
+- GR-1068 - relire nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1068_relire_nan_konteks_telefon.md - 1564 mo
+- GR-1069 - relire nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1069_relire_nan_konteks_reyinyon.md - 1564 mo
+- GR-1070 - relire nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1070_relire_nan_konteks_dyaspora.md - 1564 mo
+- GR-1071 - dikte nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1071_dikte_nan_konteks_lakay_2.md - 1564 mo
+- GR-1072 - dikte nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1072_dikte_nan_konteks_lekol_2.md - 1564 mo
+- GR-1073 - dikte nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1073_dikte_nan_konteks_mache_2.md - 1564 mo
+- GR-1074 - dikte nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1074_dikte_nan_konteks_travay_2.md - 1564 mo
+- GR-1075 - dikte nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1075_dikte_nan_konteks_lopital_2.md - 1564 mo
+- GR-1076 - dikte nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1076_dikte_nan_konteks_biwo_leta_2.md - 1578 mo
+- GR-1077 - dikte nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1077_dikte_nan_konteks_jaden_2.md - 1564 mo
+- GR-1078 - dikte nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1078_dikte_nan_konteks_telefon_2.md - 1564 mo
+- GR-1079 - dikte nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1079_dikte_nan_konteks_reyinyon_2.md - 1564 mo
+- GR-1080 - dikte nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1080_dikte_nan_konteks_dyaspora_2.md - 1564 mo
+- GR-1081 - koreksyon dous nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1081_koreksyon_dous_nan_konteks_lakay.md - 1591 mo
+- GR-1082 - koreksyon dous nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1082_koreksyon_dous_nan_konteks_lekol.md - 1591 mo
+- GR-1083 - koreksyon dous nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1083_koreksyon_dous_nan_konteks_mache.md - 1591 mo
+- GR-1084 - koreksyon dous nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1084_koreksyon_dous_nan_konteks_travay.md - 1591 mo
+- GR-1085 - koreksyon dous nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1085_koreksyon_dous_nan_konteks_lopital.md - 1591 mo
+- GR-1086 - koreksyon dous nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1086_koreksyon_dous_nan_konteks_biwo_leta.md - 1605 mo
+- GR-1087 - koreksyon dous nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1087_koreksyon_dous_nan_konteks_jaden.md - 1591 mo
+- GR-1088 - koreksyon dous nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1088_koreksyon_dous_nan_konteks_telefon.md - 1591 mo
+- GR-1089 - koreksyon dous nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1089_koreksyon_dous_nan_konteks_reyinyon.md - 1591 mo
+- GR-1090 - koreksyon dous nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1090_koreksyon_dous_nan_konteks_dyaspora.md - 1591 mo
+- GR-1091 - vèsyon final nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1091_vesyon_final_nan_konteks_lakay.md - 1591 mo
+- GR-1092 - vèsyon final nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1092_vesyon_final_nan_konteks_lekol.md - 1591 mo
+- GR-1093 - vèsyon final nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1093_vesyon_final_nan_konteks_mache.md - 1591 mo
+- GR-1094 - vèsyon final nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1094_vesyon_final_nan_konteks_travay.md - 1591 mo
+- GR-1095 - vèsyon final nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1095_vesyon_final_nan_konteks_lopital.md - 1591 mo
+- GR-1096 - vèsyon final nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1096_vesyon_final_nan_konteks_biwo_leta.md - 1605 mo
+- GR-1097 - vèsyon final nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1097_vesyon_final_nan_konteks_jaden.md - 1591 mo
+- GR-1098 - vèsyon final nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1098_vesyon_final_nan_konteks_telefon.md - 1591 mo
+- GR-1099 - vèsyon final nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1099_vesyon_final_nan_konteks_reyinyon.md - 1591 mo
+- GR-1100 - vèsyon final nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\ponktiyasyon_ekriti_koreksyon\1100_vesyon_final_nan_konteks_dyaspora.md - 1591 mo
+
+## Evalyasyon gramatikal
+
+- GR-1101 - ribrik fraz nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1101_ribrik_fraz_nan_konteks_lakay.md - 1592 mo
+- GR-1102 - ribrik fraz nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1102_ribrik_fraz_nan_konteks_lekol.md - 1592 mo
+- GR-1103 - ribrik fraz nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1103_ribrik_fraz_nan_konteks_mache.md - 1592 mo
+- GR-1104 - ribrik fraz nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1104_ribrik_fraz_nan_konteks_travay.md - 1592 mo
+- GR-1105 - ribrik fraz nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1105_ribrik_fraz_nan_konteks_lopital.md - 1592 mo
+- GR-1106 - ribrik fraz nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1106_ribrik_fraz_nan_konteks_biwo_leta.md - 1606 mo
+- GR-1107 - ribrik fraz nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1107_ribrik_fraz_nan_konteks_jaden.md - 1592 mo
+- GR-1108 - ribrik fraz nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1108_ribrik_fraz_nan_konteks_telefon.md - 1592 mo
+- GR-1109 - ribrik fraz nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1109_ribrik_fraz_nan_konteks_reyinyon.md - 1592 mo
+- GR-1110 - ribrik fraz nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1110_ribrik_fraz_nan_konteks_dyaspora.md - 1592 mo
+- GR-1111 - ribrik pale nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1111_ribrik_pale_nan_konteks_lakay.md - 1592 mo
+- GR-1112 - ribrik pale nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1112_ribrik_pale_nan_konteks_lekol.md - 1592 mo
+- GR-1113 - ribrik pale nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1113_ribrik_pale_nan_konteks_mache.md - 1592 mo
+- GR-1114 - ribrik pale nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1114_ribrik_pale_nan_konteks_travay.md - 1592 mo
+- GR-1115 - ribrik pale nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1115_ribrik_pale_nan_konteks_lopital.md - 1592 mo
+- GR-1116 - ribrik pale nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1116_ribrik_pale_nan_konteks_biwo_leta.md - 1606 mo
+- GR-1117 - ribrik pale nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1117_ribrik_pale_nan_konteks_jaden.md - 1592 mo
+- GR-1118 - ribrik pale nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1118_ribrik_pale_nan_konteks_telefon.md - 1592 mo
+- GR-1119 - ribrik pale nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1119_ribrik_pale_nan_konteks_reyinyon.md - 1592 mo
+- GR-1120 - ribrik pale nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1120_ribrik_pale_nan_konteks_dyaspora.md - 1592 mo
+- GR-1121 - ribrik ekriti nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1121_ribrik_ekriti_nan_konteks_lakay.md - 1592 mo
+- GR-1122 - ribrik ekriti nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1122_ribrik_ekriti_nan_konteks_lekol.md - 1592 mo
+- GR-1123 - ribrik ekriti nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1123_ribrik_ekriti_nan_konteks_mache.md - 1592 mo
+- GR-1124 - ribrik ekriti nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1124_ribrik_ekriti_nan_konteks_travay.md - 1592 mo
+- GR-1125 - ribrik ekriti nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1125_ribrik_ekriti_nan_konteks_lopital.md - 1592 mo
+- GR-1126 - ribrik ekriti nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1126_ribrik_ekriti_nan_konteks_biwo_leta.md - 1606 mo
+- GR-1127 - ribrik ekriti nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1127_ribrik_ekriti_nan_konteks_jaden.md - 1592 mo
+- GR-1128 - ribrik ekriti nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1128_ribrik_ekriti_nan_konteks_telefon.md - 1592 mo
+- GR-1129 - ribrik ekriti nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1129_ribrik_ekriti_nan_konteks_reyinyon.md - 1592 mo
+- GR-1130 - ribrik ekriti nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1130_ribrik_ekriti_nan_konteks_dyaspora.md - 1592 mo
+- GR-1131 - tès plasman nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1131_tes_plasman_nan_konteks_lakay.md - 1592 mo
+- GR-1132 - tès plasman nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1132_tes_plasman_nan_konteks_lekol.md - 1592 mo
+- GR-1133 - tès plasman nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1133_tes_plasman_nan_konteks_mache.md - 1592 mo
+- GR-1134 - tès plasman nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1134_tes_plasman_nan_konteks_travay.md - 1592 mo
+- GR-1135 - tès plasman nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1135_tes_plasman_nan_konteks_lopital.md - 1592 mo
+- GR-1136 - tès plasman nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1136_tes_plasman_nan_konteks_biwo_leta.md - 1606 mo
+- GR-1137 - tès plasman nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1137_tes_plasman_nan_konteks_jaden.md - 1592 mo
+- GR-1138 - tès plasman nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1138_tes_plasman_nan_konteks_telefon.md - 1592 mo
+- GR-1139 - tès plasman nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1139_tes_plasman_nan_konteks_reyinyon.md - 1592 mo
+- GR-1140 - tès plasman nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1140_tes_plasman_nan_konteks_dyaspora.md - 1592 mo
+- GR-1141 - kaye erè nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1141_kaye_ere_nan_konteks_lakay.md - 1592 mo
+- GR-1142 - kaye erè nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1142_kaye_ere_nan_konteks_lekol.md - 1592 mo
+- GR-1143 - kaye erè nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1143_kaye_ere_nan_konteks_mache.md - 1592 mo
+- GR-1144 - kaye erè nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1144_kaye_ere_nan_konteks_travay.md - 1592 mo
+- GR-1145 - kaye erè nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1145_kaye_ere_nan_konteks_lopital.md - 1592 mo
+- GR-1146 - kaye erè nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1146_kaye_ere_nan_konteks_biwo_leta.md - 1606 mo
+- GR-1147 - kaye erè nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1147_kaye_ere_nan_konteks_jaden.md - 1592 mo
+- GR-1148 - kaye erè nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1148_kaye_ere_nan_konteks_telefon.md - 1592 mo
+- GR-1149 - kaye erè nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1149_kaye_ere_nan_konteks_reyinyon.md - 1592 mo
+- GR-1150 - kaye erè nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1150_kaye_ere_nan_konteks_dyaspora.md - 1592 mo
+- GR-1151 - objektif semèn nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1151_objektif_semen_nan_konteks_lakay.md - 1592 mo
+- GR-1152 - objektif semèn nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1152_objektif_semen_nan_konteks_lekol.md - 1592 mo
+- GR-1153 - objektif semèn nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1153_objektif_semen_nan_konteks_mache.md - 1592 mo
+- GR-1154 - objektif semèn nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1154_objektif_semen_nan_konteks_travay.md - 1592 mo
+- GR-1155 - objektif semèn nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1155_objektif_semen_nan_konteks_lopital.md - 1592 mo
+- GR-1156 - objektif semèn nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1156_objektif_semen_nan_konteks_biwo_leta.md - 1606 mo
+- GR-1157 - objektif semèn nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1157_objektif_semen_nan_konteks_jaden.md - 1592 mo
+- GR-1158 - objektif semèn nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1158_objektif_semen_nan_konteks_telefon.md - 1592 mo
+- GR-1159 - objektif semèn nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1159_objektif_semen_nan_konteks_reyinyon.md - 1592 mo
+- GR-1160 - objektif semèn nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1160_objektif_semen_nan_konteks_dyaspora.md - 1592 mo
+- GR-1161 - fidbak pwofesè nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1161_fidbak_pwofese_nan_konteks_lakay.md - 1592 mo
+- GR-1162 - fidbak pwofesè nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1162_fidbak_pwofese_nan_konteks_lekol.md - 1592 mo
+- GR-1163 - fidbak pwofesè nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1163_fidbak_pwofese_nan_konteks_mache.md - 1592 mo
+- GR-1164 - fidbak pwofesè nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1164_fidbak_pwofese_nan_konteks_travay.md - 1592 mo
+- GR-1165 - fidbak pwofesè nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1165_fidbak_pwofese_nan_konteks_lopital.md - 1592 mo
+- GR-1166 - fidbak pwofesè nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1166_fidbak_pwofese_nan_konteks_biwo_leta.md - 1606 mo
+- GR-1167 - fidbak pwofesè nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1167_fidbak_pwofese_nan_konteks_jaden.md - 1592 mo
+- GR-1168 - fidbak pwofesè nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1168_fidbak_pwofese_nan_konteks_telefon.md - 1592 mo
+- GR-1169 - fidbak pwofesè nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1169_fidbak_pwofese_nan_konteks_reyinyon.md - 1592 mo
+- GR-1170 - fidbak pwofesè nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1170_fidbak_pwofese_nan_konteks_dyaspora.md - 1592 mo
+- GR-1171 - otoevalyasyon nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1171_otoevalyasyon_nan_konteks_lakay.md - 1565 mo
+- GR-1172 - otoevalyasyon nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1172_otoevalyasyon_nan_konteks_lekol.md - 1565 mo
+- GR-1173 - otoevalyasyon nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1173_otoevalyasyon_nan_konteks_mache.md - 1565 mo
+- GR-1174 - otoevalyasyon nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1174_otoevalyasyon_nan_konteks_travay.md - 1565 mo
+- GR-1175 - otoevalyasyon nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1175_otoevalyasyon_nan_konteks_lopital.md - 1565 mo
+- GR-1176 - otoevalyasyon nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1176_otoevalyasyon_nan_konteks_biwo_leta.md - 1579 mo
+- GR-1177 - otoevalyasyon nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1177_otoevalyasyon_nan_konteks_jaden.md - 1565 mo
+- GR-1178 - otoevalyasyon nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1178_otoevalyasyon_nan_konteks_telefon.md - 1565 mo
+- GR-1179 - otoevalyasyon nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1179_otoevalyasyon_nan_konteks_reyinyon.md - 1565 mo
+- GR-1180 - otoevalyasyon nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1180_otoevalyasyon_nan_konteks_dyaspora.md - 1565 mo
+- GR-1181 - analiz fraz nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1181_analiz_fraz_nan_konteks_lakay.md - 1592 mo
+- GR-1182 - analiz fraz nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1182_analiz_fraz_nan_konteks_lekol.md - 1592 mo
+- GR-1183 - analiz fraz nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1183_analiz_fraz_nan_konteks_mache.md - 1592 mo
+- GR-1184 - analiz fraz nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1184_analiz_fraz_nan_konteks_travay.md - 1592 mo
+- GR-1185 - analiz fraz nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1185_analiz_fraz_nan_konteks_lopital.md - 1592 mo
+- GR-1186 - analiz fraz nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1186_analiz_fraz_nan_konteks_biwo_leta.md - 1606 mo
+- GR-1187 - analiz fraz nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1187_analiz_fraz_nan_konteks_jaden.md - 1592 mo
+- GR-1188 - analiz fraz nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1188_analiz_fraz_nan_konteks_telefon.md - 1592 mo
+- GR-1189 - analiz fraz nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1189_analiz_fraz_nan_konteks_reyinyon.md - 1592 mo
+- GR-1190 - analiz fraz nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1190_analiz_fraz_nan_konteks_dyaspora.md - 1592 mo
+- GR-1191 - egzamen entegre nan kontèks lakay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1191_egzamen_entegre_nan_konteks_lakay.md - 1592 mo
+- GR-1192 - egzamen entegre nan kontèks lekòl - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1192_egzamen_entegre_nan_konteks_lekol.md - 1592 mo
+- GR-1193 - egzamen entegre nan kontèks mache - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1193_egzamen_entegre_nan_konteks_mache.md - 1592 mo
+- GR-1194 - egzamen entegre nan kontèks travay - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1194_egzamen_entegre_nan_konteks_travay.md - 1592 mo
+- GR-1195 - egzamen entegre nan kontèks lopital - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1195_egzamen_entegre_nan_konteks_lopital.md - 1592 mo
+- GR-1196 - egzamen entegre nan kontèks biwo leta - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1196_egzamen_entegre_nan_konteks_biwo_leta.md - 1606 mo
+- GR-1197 - egzamen entegre nan kontèks jaden - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1197_egzamen_entegre_nan_konteks_jaden.md - 1592 mo
+- GR-1198 - egzamen entegre nan kontèks telefòn - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1198_egzamen_entegre_nan_konteks_telefon.md - 1592 mo
+- GR-1199 - egzamen entegre nan kontèks reyinyon - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1199_egzamen_entegre_nan_konteks_reyinyon.md - 1592 mo
+- GR-1200 - egzamen entegre nan kontèks dyaspora - ht\vokabile\grame_ansiklopedik_ak_sous\evalyasyon_gramatikal\1200_egzamen_entegre_nan_konteks_dyaspora.md - 1592 mo
+
+Total paj: 1200
+Total fraz egzanp: 3600

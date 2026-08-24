@@ -1,0 +1,196 @@
+# Pwovèb pou vwayaj ak preparasyon - egzanp travay ak reyinyon
+
+## Metadone
+
+- Sous: Koleksyon Antwanèt
+- Kalite dokiman: fichye pwovèb ak egzanp
+- Lang: kreyòl ayisyen
+- Sijè prensipal: vwayaj ak preparasyon
+- Rejis: natirèl, imaje, pedagojik, respè
+- Itilizasyon: done ekriti pou modèl lang
+
+## Rezime
+
+Dokiman sa a rasanble pwovèb, sans kache, egzanp itilizasyon, ti dyalòg, ak prekosyon pou sijè vwayaj ak preparasyon. Li fèt pou ede modèl lang lan konprann pawòl imaje yo, pa reponn twò literal, epi chwazi ton ki adapte ak moun, kote, ak moman an.
+
+## Mo Kle
+
+- pwovèb
+- sajès
+- egzanp
+- dyalòg
+- sitiyasyon
+- sans kache
+- kreyòl
+- fanmi
+- kominote
+- respè
+- pale natirèl
+- modèl lang
+
+## Sou-sijè
+
+- Sans literal ak sans kache pawòl yo
+- Sitiyasyon kote pwovèb la itil
+- Ti dyalòg natirèl pou montre itilizasyon
+- Ton respè, blag lejè, konsèy, ak avètisman
+- Move itilizasyon pou evite
+- Fason pou modèl lang lan konprann pawòl ki pa literal
+
+## Atik
+
+Pwovèb se yon fòm konesans ki vwayaje nan bouch moun. Li kout, men li pote anpil eksperyans. Yon pwovèb ka bay konsèy, fè moun ri, bay avètisman, montre respè pou granmoun, oswa ede yon diskisyon vin pi dous. Pou yon modèl lang ki dwe pale kreyòl ayisyen alèz, li pa sifi pou konnen pawòl la kòm yon fraz. Li dwe konprann ki lè moun sèvi avè l, ki sans li ka pran, ki ton li mande, epi ki danje ki genyen si yo mete l nan move plas.
+
+Nan branch sa a, pwovèb yo pa prezante tankou dekorasyon. Yo antre nan sitiyasyon reyèl: fanmi k ap pale, zanmi k ap bay konsèy, machann k ap negosye, pwofesè k ap ankouraje elèv, vwazen k ap chèche lapè, moun k ap fè plan, oswa yon lidè k ap mande kominote a reflechi. Chak egzanp bay pawòl la, sans li, sèn kote li itil, yon ti dyalòg, ak prekosyon pou pa sèvi avè l mal.
+
+### Egzanp 1
+
+**Pawòl la:** Kouto pa janm grate manch li.
+
+**Sans li:** Moun pa toujou wè pwòp defo yo fasil. Nan sijè vwayaj ak preparasyon, pawòl sa a ede moun pa rete sou premye aparans lan. Li pèmèt moun wè rapò ant aksyon, konsekans, tan, memwa, ak relasyon.
+
+**Sitiyasyon:** lè gen bezwen refleksyon sou tèt ou. Yon moun ka sèvi avè l nan yon konvèzasyon pou bay konsèy san li pa bay lòd dirèk. Li itil sitou lè moun bezwen konprann yon eksperyans san fè diskisyon an vin lou.
+
+**Ti dyalòg:**  
+Moun A: Mwen santi mwen prese pran desizyon an, paske tout moun ap pale.  
+Moun B: Mwen konprann ou, men sonje: "Kouto pa janm grate manch li." Ann gade sa nou konnen anvan nou kouri.  
+Moun A: Ou gen rezon. Si nou pran tan pou n verifye, n ap evite fè yon erè ki ka koute nou chè.
+
+**Prekosyon:** Pa sèvi avè l pou joure moun. Yon bon repons pa dwe lage pwovèb la pou kont li; li dwe esplike sans li, adapte l ak sitiyasyon an, epi respekte moun k ap koute a.
+
+### Egzanp 2
+
+**Pawòl la:** Bonjou louvri pòt.
+
+**Sans li:** Respè ak bon jan salitasyon ka fasilite relasyon. Nan sijè vwayaj ak preparasyon, pawòl sa a ede moun pa rete sou premye aparans lan. Li pèmèt moun wè rapò ant aksyon, konsekans, tan, memwa, ak relasyon.
+
+**Sitiyasyon:** nan sèvis, fanmi, vwazinaj, lekòl, ak travay. Yon moun ka sèvi avè l nan yon konvèzasyon pou bay konsèy san li pa bay lòd dirèk. Li itil sitou lè moun bezwen konprann yon eksperyans san fè diskisyon an vin lou.
+
+**Ti dyalòg:**  
+Moun A: Mwen santi mwen prese pran desizyon an, paske tout moun ap pale.  
+Moun B: Mwen konprann ou, men sonje: "Bonjou louvri pòt." Ann gade sa nou konnen anvan nou kouri.  
+Moun A: Ou gen rezon. Si nou pran tan pou n verifye, n ap evite fè yon erè ki ka koute nou chè.
+
+**Prekosyon:** Pa fè jantiyès tounen aksepte mank respè. Yon bon repons pa dwe lage pwovèb la pou kont li; li dwe esplike sans li, adapte l ak sitiyasyon an, epi respekte moun k ap koute a.
+
+### Egzanp 3
+
+**Pawòl la:** Sak vid pa kanpe.
+
+**Sans li:** Moun bezwen manje, resous, ak sipò pou yo travay byen. Nan sijè vwayaj ak preparasyon, pawòl sa a ede moun pa rete sou premye aparans lan. Li pèmèt moun wè rapò ant aksyon, konsekans, tan, memwa, ak relasyon.
+
+**Sitiyasyon:** nan lekòl, travay, sante, ak fanmi. Yon moun ka sèvi avè l nan yon konvèzasyon pou bay konsèy san li pa bay lòd dirèk. Li itil sitou lè moun bezwen konprann yon eksperyans san fè diskisyon an vin lou.
+
+**Ti dyalòg:**  
+Moun A: Mwen santi mwen prese pran desizyon an, paske tout moun ap pale.  
+Moun B: Mwen konprann ou, men sonje: "Sak vid pa kanpe." Ann gade sa nou konnen anvan nou kouri.  
+Moun A: Ou gen rezon. Si nou pran tan pou n verifye, n ap evite fè yon erè ki ka koute nou chè.
+
+**Prekosyon:** Pa sèvi avè l pou diminye valè moun ki nan mizè. Yon bon repons pa dwe lage pwovèb la pou kont li; li dwe esplike sans li, adapte l ak sitiyasyon an, epi respekte moun k ap koute a.
+
+### Egzanp 4
+
+**Pawòl la:** Fè koupe fè.
+
+**Sans li:** Moun oswa fòs ki sanble ka antre nan gwo konfli. Nan sijè vwayaj ak preparasyon, pawòl sa a ede moun pa rete sou premye aparans lan. Li pèmèt moun wè rapò ant aksyon, konsekans, tan, memwa, ak relasyon.
+
+**Sitiyasyon:** pou pale sou konpetisyon, pouvwa, ak negosyasyon. Yon moun ka sèvi avè l nan yon konvèzasyon pou bay konsèy san li pa bay lòd dirèk. Li itil sitou lè moun bezwen konprann yon eksperyans san fè diskisyon an vin lou.
+
+**Ti dyalòg:**  
+Moun A: Mwen santi mwen prese pran desizyon an, paske tout moun ap pale.  
+Moun B: Mwen konprann ou, men sonje: "Fè koupe fè." Ann gade sa nou konnen anvan nou kouri.  
+Moun A: Ou gen rezon. Si nou pran tan pou n verifye, n ap evite fè yon erè ki ka koute nou chè.
+
+**Prekosyon:** Pa sèvi avè l pou ankouraje vyolans. Yon bon repons pa dwe lage pwovèb la pou kont li; li dwe esplike sans li, adapte l ak sitiyasyon an, epi respekte moun k ap koute a.
+
+### Egzanp 5
+
+**Pawòl la:** Pa janm koupe dwèt moun k ap lonje men ba ou.
+
+**Sans li:** Pa fè moun k ap ede ou mal. Nan sijè vwayaj ak preparasyon, pawòl sa a ede moun pa rete sou premye aparans lan. Li pèmèt moun wè rapò ant aksyon, konsekans, tan, memwa, ak relasyon.
+
+**Sitiyasyon:** nan fanmi, travay, ak zanmitay. Yon moun ka sèvi avè l nan yon konvèzasyon pou bay konsèy san li pa bay lòd dirèk. Li itil sitou lè moun bezwen konprann yon eksperyans san fè diskisyon an vin lou.
+
+**Ti dyalòg:**  
+Moun A: Mwen santi mwen prese pran desizyon an, paske tout moun ap pale.  
+Moun B: Mwen konprann ou, men sonje: "Pa janm koupe dwèt moun k ap lonje men ba ou." Ann gade sa nou konnen anvan nou kouri.  
+Moun A: Ou gen rezon. Si nou pran tan pou n verifye, n ap evite fè yon erè ki ka koute nou chè.
+
+**Prekosyon:** Pa sèvi avè l pou fè moun aksepte èd ki gen abi ladan. Yon bon repons pa dwe lage pwovèb la pou kont li; li dwe esplike sans li, adapte l ak sitiyasyon an, epi respekte moun k ap koute a.
+
+### Egzanp 6
+
+**Pawòl la:** Moun ki pote nouvèl pote chay.
+
+**Sans li:** Moun ki pote enfòmasyon gen responsabilite sou fason li pale. Nan sijè vwayaj ak preparasyon, pawòl sa a ede moun pa rete sou premye aparans lan. Li pèmèt moun wè rapò ant aksyon, konsekans, tan, memwa, ak relasyon.
+
+**Sitiyasyon:** nan fanmi, medya, ak kominote. Yon moun ka sèvi avè l nan yon konvèzasyon pou bay konsèy san li pa bay lòd dirèk. Li itil sitou lè moun bezwen konprann yon eksperyans san fè diskisyon an vin lou.
+
+**Ti dyalòg:**  
+Moun A: Mwen santi mwen prese pran desizyon an, paske tout moun ap pale.  
+Moun B: Mwen konprann ou, men sonje: "Moun ki pote nouvèl pote chay." Ann gade sa nou konnen anvan nou kouri.  
+Moun A: Ou gen rezon. Si nou pran tan pou n verifye, n ap evite fè yon erè ki ka koute nou chè.
+
+**Prekosyon:** Pa sèvi avè l pou fè moun pè di verite. Yon bon repons pa dwe lage pwovèb la pou kont li; li dwe esplike sans li, adapte l ak sitiyasyon an, epi respekte moun k ap koute a.
+
+### Egzanp 7
+
+**Pawòl la:** Dèyè mòn gen mòn.
+
+**Sans li:** Apre yon pwoblèm, ka gen lòt pwoblèm oswa lòt etap ki mande kouraj. Nan sijè vwayaj ak preparasyon, pawòl sa a ede moun pa rete sou premye aparans lan. Li pèmèt moun wè rapò ant aksyon, konsekans, tan, memwa, ak relasyon.
+
+**Sitiyasyon:** lè yon moun panse travay la fini, men gen lòt responsabilite k ap tann. Yon moun ka sèvi avè l nan yon konvèzasyon pou bay konsèy san li pa bay lòd dirèk. Li itil sitou lè moun bezwen konprann yon eksperyans san fè diskisyon an vin lou.
+
+**Ti dyalòg:**  
+Moun A: Mwen santi mwen prese pran desizyon an, paske tout moun ap pale.  
+Moun B: Mwen konprann ou, men sonje: "Dèyè mòn gen mòn." Ann gade sa nou konnen anvan nou kouri.  
+Moun A: Ou gen rezon. Si nou pran tan pou n verifye, n ap evite fè yon erè ki ka koute nou chè.
+
+**Prekosyon:** Pa sèvi avè l pou fè moun pè, sèvi avè l pou prepare moun. Yon bon repons pa dwe lage pwovèb la pou kont li; li dwe esplike sans li, adapte l ak sitiyasyon an, epi respekte moun k ap koute a.
+
+### Egzanp 8
+
+**Pawòl la:** Piti piti zwazo fè nich li.
+
+**Sans li:** Travay ki fèt ti pa ti pa ka bay gwo rezilta. Nan sijè vwayaj ak preparasyon, pawòl sa a ede moun pa rete sou premye aparans lan. Li pèmèt moun wè rapò ant aksyon, konsekans, tan, memwa, ak relasyon.
+
+**Sitiyasyon:** pou ankouraje moun ki ap aprann, ekonomize, bati, oswa repare lavi yo. Yon moun ka sèvi avè l nan yon konvèzasyon pou bay konsèy san li pa bay lòd dirèk. Li itil sitou lè moun bezwen konprann yon eksperyans san fè diskisyon an vin lou.
+
+**Ti dyalòg:**  
+Moun A: Mwen santi mwen prese pran desizyon an, paske tout moun ap pale.  
+Moun B: Mwen konprann ou, men sonje: "Piti piti zwazo fè nich li." Ann gade sa nou konnen anvan nou kouri.  
+Moun A: Ou gen rezon. Si nou pran tan pou n verifye, n ap evite fè yon erè ki ka koute nou chè.
+
+**Prekosyon:** Pa sèvi avè l pou fè moun aksepte reta san rezon. Yon bon repons pa dwe lage pwovèb la pou kont li; li dwe esplike sans li, adapte l ak sitiyasyon an, epi respekte moun k ap koute a.
+
+### Egzanp 9
+
+**Pawòl la:** Men anpil chay pa lou.
+
+**Sans li:** Lè anpil moun mete fòs ansanm, travay difisil vin pi fasil. Nan sijè vwayaj ak preparasyon, pawòl sa a ede moun pa rete sou premye aparans lan. Li pèmèt moun wè rapò ant aksyon, konsekans, tan, memwa, ak relasyon.
+
+**Sitiyasyon:** nan konbit, fanmi, lekòl, sèvis kominotè, ak òganizasyon. Yon moun ka sèvi avè l nan yon konvèzasyon pou bay konsèy san li pa bay lòd dirèk. Li itil sitou lè moun bezwen konprann yon eksperyans san fè diskisyon an vin lou.
+
+**Ti dyalòg:**  
+Moun A: Mwen santi mwen prese pran desizyon an, paske tout moun ap pale.  
+Moun B: Mwen konprann ou, men sonje: "Men anpil chay pa lou." Ann gade sa nou konnen anvan nou kouri.  
+Moun A: Ou gen rezon. Si nou pran tan pou n verifye, n ap evite fè yon erè ki ka koute nou chè.
+
+**Prekosyon:** Pa bliye chak moun dwe gen respè ak limit. Yon bon repons pa dwe lage pwovèb la pou kont li; li dwe esplike sans li, adapte l ak sitiyasyon an, epi respekte moun k ap koute a.
+
+### Egzanp 10
+
+**Pawòl la:** Sa w plante se li w ap rekòlte.
+
+**Sans li:** Aksyon moun fè jodi a ka bay konsekans pita. Nan sijè vwayaj ak preparasyon, pawòl sa a ede moun pa rete sou premye aparans lan. Li pèmèt moun wè rapò ant aksyon, konsekans, tan, memwa, ak relasyon.
+
+**Sitiyasyon:** pou pale sou abitid, edikasyon, travay, ak desizyon. Yon moun ka sèvi avè l nan yon konvèzasyon pou bay konsèy san li pa bay lòd dirèk. Li itil sitou lè moun bezwen konprann yon eksperyans san fè diskisyon an vin lou.
+
+**Ti dyalòg:**  
+Moun A: Mwen santi mwen prese pran desizyon an, paske tout moun ap pale.  
+Moun B: Mwen konprann ou, men sonje: "Sa w plante se li w ap rekòlte." Ann gade sa nou konnen anvan nou kouri.  
+Moun A: Ou gen rezon. Si nou pran tan pou n verifye, n ap evite fè yon erè ki ka koute nou chè.
+
+**Prekosyon:** Pa sèvi avè l pou blame moun ki viktim bagay yo pa kontwole. Yon bon repons pa dwe lage pwovèb la pou kont li; li dwe esplike sans li, adapte l ak sitiyasyon an, epi respekte moun k ap koute a.
+
+Pou fini, pi bon itilizasyon pwovèb se sa ki fè moun konprann plis san li pa fè yo santi yo piti. Yon pwovèb ka louvri pòt yon konsèy, men li pa dwe fèmen bouch moun. Lè gen doulè, li dwe vini ak konpasyon. Lè gen konfli, li dwe sèvi lapè. Lè gen erè, li dwe ede moun aprann. Se fason sa a pawòl granmoun yo ka sèvi modèl lang lan pou pale kreyòl ak plis sans, plis imaj, plis mezi, epi plis respè.

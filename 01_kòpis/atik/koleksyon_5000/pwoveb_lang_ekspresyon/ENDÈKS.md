@@ -1,0 +1,202 @@
+﻿# Endèks - pwovèb, lang jèn, ak ekspresyon
+
+- [atik_4801_4801_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4801_4801_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md) - pwovèb nan fanmi ki mande plis òganizasyon lakou a
+- [atik_4802_4802_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_4802_4802_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - lang jèn ki chanje lavi kominote a lekòl la
+- [atik_4803_4803_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4803_4803_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md) - blag nan katye ki bezwen plis swivi lakou a
+- [atik_4804_4804_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md](atik_4804_4804_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md) - ekspresyon travay ki bay fanmi yo plis defi lekòl la
+- [atik_4805_4805_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4805_4805_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pawòl mache ki ka vin yon opòtinite lakou a
+- [atik_4806_4806_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4806_4806_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md) - konsèy granmoun ki merite plis atansyon lekòl la
+- [atik_4807_4807_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4807_4807_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md) - lang rezo sosyal ki mande plis òganizasyon lakou a
+- [atik_4808_4808_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md](atik_4808_4808_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md) - fraz ki pa tradui fasil ki chanje lavi kominote a lekòl la
+- [atik_4809_4809_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4809_4809_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md) - pale respè ki bezwen plis swivi lakou a
+- [atik_4810_4810_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md](atik_4810_4810_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md) - rakonte istwa ki bay fanmi yo plis defi lekòl la
+- [atik_4811_4811_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4811_4811_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pwovèb nan fanmi ki ka vin yon opòtinite lakou a
+- [atik_4812_4812_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4812_4812_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md) - lang jèn ki merite plis atansyon lekòl la
+- [atik_4813_4813_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4813_4813_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md) - blag nan katye ki mande plis òganizasyon lakou a
+- [atik_4814_4814_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md](atik_4814_4814_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md) - ekspresyon travay ki chanje lavi kominote a lekòl la
+- [atik_4815_4815_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4815_4815_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md) - pawòl mache ki bezwen plis swivi lakou a
+- [atik_4816_4816_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md](atik_4816_4816_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md) - konsèy granmoun ki bay fanmi yo plis defi lekòl la
+- [atik_4817_4817_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4817_4817_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - lang rezo sosyal ki ka vin yon opòtinite lakou a
+- [atik_4818_4818_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md](atik_4818_4818_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md) - fraz ki pa tradui fasil ki merite plis atansyon lekòl la
+- [atik_4819_4819_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4819_4819_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md) - pale respè ki mande plis òganizasyon lakou a
+- [atik_4820_4820_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_4820_4820_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - rakonte istwa ki chanje lavi kominote a lekòl la
+- [atik_4821_4821_pwoveb_nan_fanmi_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4821_4821_pwoveb_nan_fanmi_nan_lakou_a_ki_bezwen_plis_swivi.md) - pwovèb nan fanmi ki bezwen plis swivi lakou a
+- [atik_4822_4822_lang_jen_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md](atik_4822_4822_lang_jen_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md) - lang jèn ki bay fanmi yo plis defi lekòl la
+- [atik_4823_4823_blag_nan_katye_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4823_4823_blag_nan_katye_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - blag nan katye ki ka vin yon opòtinite lakou a
+- [atik_4824_4824_ekspresyon_travay_nan_lekol_la_ki_merite_plis_atansyo.md](atik_4824_4824_ekspresyon_travay_nan_lekol_la_ki_merite_plis_atansyo.md) - ekspresyon travay ki merite plis atansyon lekòl la
+- [atik_4825_4825_pawol_mache_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4825_4825_pawol_mache_nan_lakou_a_ki_mande_plis_oganizasyon.md) - pawòl mache ki mande plis òganizasyon lakou a
+- [atik_4826_4826_konsey_granmoun_nan_lekol_la_ki_chanje_lavi_kominote.md](atik_4826_4826_konsey_granmoun_nan_lekol_la_ki_chanje_lavi_kominote.md) - konsèy granmoun ki chanje lavi kominote a lekòl la
+- [atik_4827_4827_lang_rezo_sosyal_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4827_4827_lang_rezo_sosyal_nan_lakou_a_ki_bezwen_plis_swivi.md) - lang rezo sosyal ki bezwen plis swivi lakou a
+- [atik_4828_4828_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_bay_fanmi_yo.md](atik_4828_4828_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_bay_fanmi_yo.md) - fraz ki pa tradui fasil ki bay fanmi yo plis defi lekòl la
+- [atik_4829_4829_pale_respe_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4829_4829_pale_respe_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pale respè ki ka vin yon opòtinite lakou a
+- [atik_4830_4830_rakonte_istwa_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4830_4830_rakonte_istwa_nan_lekol_la_ki_merite_plis_atansyon.md) - rakonte istwa ki merite plis atansyon lekòl la
+- [atik_4831_4831_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4831_4831_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md) - pwovèb nan fanmi ki mande plis òganizasyon lakou a
+- [atik_4832_4832_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_4832_4832_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - lang jèn ki chanje lavi kominote a lekòl la
+- [atik_4833_4833_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4833_4833_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md) - blag nan katye ki bezwen plis swivi lakou a
+- [atik_4834_4834_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md](atik_4834_4834_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md) - ekspresyon travay ki bay fanmi yo plis defi lekòl la
+- [atik_4835_4835_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4835_4835_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pawòl mache ki ka vin yon opòtinite lakou a
+- [atik_4836_4836_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4836_4836_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md) - konsèy granmoun ki merite plis atansyon lekòl la
+- [atik_4837_4837_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4837_4837_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md) - lang rezo sosyal ki mande plis òganizasyon lakou a
+- [atik_4838_4838_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md](atik_4838_4838_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md) - fraz ki pa tradui fasil ki chanje lavi kominote a lekòl la
+- [atik_4839_4839_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4839_4839_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md) - pale respè ki bezwen plis swivi lakou a
+- [atik_4840_4840_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md](atik_4840_4840_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md) - rakonte istwa ki bay fanmi yo plis defi lekòl la
+- [atik_4841_4841_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4841_4841_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pwovèb nan fanmi ki ka vin yon opòtinite lakou a
+- [atik_4842_4842_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4842_4842_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md) - lang jèn ki merite plis atansyon lekòl la
+- [atik_4843_4843_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4843_4843_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md) - blag nan katye ki mande plis òganizasyon lakou a
+- [atik_4844_4844_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md](atik_4844_4844_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md) - ekspresyon travay ki chanje lavi kominote a lekòl la
+- [atik_4845_4845_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4845_4845_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md) - pawòl mache ki bezwen plis swivi lakou a
+- [atik_4846_4846_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md](atik_4846_4846_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md) - konsèy granmoun ki bay fanmi yo plis defi lekòl la
+- [atik_4847_4847_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4847_4847_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - lang rezo sosyal ki ka vin yon opòtinite lakou a
+- [atik_4848_4848_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md](atik_4848_4848_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md) - fraz ki pa tradui fasil ki merite plis atansyon lekòl la
+- [atik_4849_4849_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4849_4849_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md) - pale respè ki mande plis òganizasyon lakou a
+- [atik_4850_4850_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_4850_4850_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - rakonte istwa ki chanje lavi kominote a lekòl la
+- [atik_4851_4851_pwoveb_nan_fanmi_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4851_4851_pwoveb_nan_fanmi_nan_lakou_a_ki_bezwen_plis_swivi.md) - pwovèb nan fanmi ki bezwen plis swivi lakou a
+- [atik_4852_4852_lang_jen_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md](atik_4852_4852_lang_jen_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md) - lang jèn ki bay fanmi yo plis defi lekòl la
+- [atik_4853_4853_blag_nan_katye_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4853_4853_blag_nan_katye_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - blag nan katye ki ka vin yon opòtinite lakou a
+- [atik_4854_4854_ekspresyon_travay_nan_lekol_la_ki_merite_plis_atansyo.md](atik_4854_4854_ekspresyon_travay_nan_lekol_la_ki_merite_plis_atansyo.md) - ekspresyon travay ki merite plis atansyon lekòl la
+- [atik_4855_4855_pawol_mache_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4855_4855_pawol_mache_nan_lakou_a_ki_mande_plis_oganizasyon.md) - pawòl mache ki mande plis òganizasyon lakou a
+- [atik_4856_4856_konsey_granmoun_nan_lekol_la_ki_chanje_lavi_kominote.md](atik_4856_4856_konsey_granmoun_nan_lekol_la_ki_chanje_lavi_kominote.md) - konsèy granmoun ki chanje lavi kominote a lekòl la
+- [atik_4857_4857_lang_rezo_sosyal_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4857_4857_lang_rezo_sosyal_nan_lakou_a_ki_bezwen_plis_swivi.md) - lang rezo sosyal ki bezwen plis swivi lakou a
+- [atik_4858_4858_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_bay_fanmi_yo.md](atik_4858_4858_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_bay_fanmi_yo.md) - fraz ki pa tradui fasil ki bay fanmi yo plis defi lekòl la
+- [atik_4859_4859_pale_respe_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4859_4859_pale_respe_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pale respè ki ka vin yon opòtinite lakou a
+- [atik_4860_4860_rakonte_istwa_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4860_4860_rakonte_istwa_nan_lekol_la_ki_merite_plis_atansyon.md) - rakonte istwa ki merite plis atansyon lekòl la
+- [atik_4861_4861_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4861_4861_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md) - pwovèb nan fanmi ki mande plis òganizasyon lakou a
+- [atik_4862_4862_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_4862_4862_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - lang jèn ki chanje lavi kominote a lekòl la
+- [atik_4863_4863_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4863_4863_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md) - blag nan katye ki bezwen plis swivi lakou a
+- [atik_4864_4864_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md](atik_4864_4864_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md) - ekspresyon travay ki bay fanmi yo plis defi lekòl la
+- [atik_4865_4865_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4865_4865_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pawòl mache ki ka vin yon opòtinite lakou a
+- [atik_4866_4866_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4866_4866_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md) - konsèy granmoun ki merite plis atansyon lekòl la
+- [atik_4867_4867_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4867_4867_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md) - lang rezo sosyal ki mande plis òganizasyon lakou a
+- [atik_4868_4868_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md](atik_4868_4868_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md) - fraz ki pa tradui fasil ki chanje lavi kominote a lekòl la
+- [atik_4869_4869_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4869_4869_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md) - pale respè ki bezwen plis swivi lakou a
+- [atik_4870_4870_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md](atik_4870_4870_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md) - rakonte istwa ki bay fanmi yo plis defi lekòl la
+- [atik_4871_4871_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4871_4871_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pwovèb nan fanmi ki ka vin yon opòtinite lakou a
+- [atik_4872_4872_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4872_4872_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md) - lang jèn ki merite plis atansyon lekòl la
+- [atik_4873_4873_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4873_4873_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md) - blag nan katye ki mande plis òganizasyon lakou a
+- [atik_4874_4874_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md](atik_4874_4874_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md) - ekspresyon travay ki chanje lavi kominote a lekòl la
+- [atik_4875_4875_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4875_4875_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md) - pawòl mache ki bezwen plis swivi lakou a
+- [atik_4876_4876_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md](atik_4876_4876_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md) - konsèy granmoun ki bay fanmi yo plis defi lekòl la
+- [atik_4877_4877_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4877_4877_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - lang rezo sosyal ki ka vin yon opòtinite lakou a
+- [atik_4878_4878_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md](atik_4878_4878_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md) - fraz ki pa tradui fasil ki merite plis atansyon lekòl la
+- [atik_4879_4879_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4879_4879_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md) - pale respè ki mande plis òganizasyon lakou a
+- [atik_4880_4880_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_4880_4880_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - rakonte istwa ki chanje lavi kominote a lekòl la
+- [atik_4881_4881_pwoveb_nan_fanmi_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4881_4881_pwoveb_nan_fanmi_nan_lakou_a_ki_bezwen_plis_swivi.md) - pwovèb nan fanmi ki bezwen plis swivi lakou a
+- [atik_4882_4882_lang_jen_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md](atik_4882_4882_lang_jen_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md) - lang jèn ki bay fanmi yo plis defi lekòl la
+- [atik_4883_4883_blag_nan_katye_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4883_4883_blag_nan_katye_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - blag nan katye ki ka vin yon opòtinite lakou a
+- [atik_4884_4884_ekspresyon_travay_nan_lekol_la_ki_merite_plis_atansyo.md](atik_4884_4884_ekspresyon_travay_nan_lekol_la_ki_merite_plis_atansyo.md) - ekspresyon travay ki merite plis atansyon lekòl la
+- [atik_4885_4885_pawol_mache_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4885_4885_pawol_mache_nan_lakou_a_ki_mande_plis_oganizasyon.md) - pawòl mache ki mande plis òganizasyon lakou a
+- [atik_4886_4886_konsey_granmoun_nan_lekol_la_ki_chanje_lavi_kominote.md](atik_4886_4886_konsey_granmoun_nan_lekol_la_ki_chanje_lavi_kominote.md) - konsèy granmoun ki chanje lavi kominote a lekòl la
+- [atik_4887_4887_lang_rezo_sosyal_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4887_4887_lang_rezo_sosyal_nan_lakou_a_ki_bezwen_plis_swivi.md) - lang rezo sosyal ki bezwen plis swivi lakou a
+- [atik_4888_4888_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_bay_fanmi_yo.md](atik_4888_4888_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_bay_fanmi_yo.md) - fraz ki pa tradui fasil ki bay fanmi yo plis defi lekòl la
+- [atik_4889_4889_pale_respe_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4889_4889_pale_respe_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pale respè ki ka vin yon opòtinite lakou a
+- [atik_4890_4890_rakonte_istwa_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4890_4890_rakonte_istwa_nan_lekol_la_ki_merite_plis_atansyon.md) - rakonte istwa ki merite plis atansyon lekòl la
+- [atik_4891_4891_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4891_4891_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md) - pwovèb nan fanmi ki mande plis òganizasyon lakou a
+- [atik_4892_4892_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_4892_4892_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - lang jèn ki chanje lavi kominote a lekòl la
+- [atik_4893_4893_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4893_4893_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md) - blag nan katye ki bezwen plis swivi lakou a
+- [atik_4894_4894_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md](atik_4894_4894_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md) - ekspresyon travay ki bay fanmi yo plis defi lekòl la
+- [atik_4895_4895_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4895_4895_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pawòl mache ki ka vin yon opòtinite lakou a
+- [atik_4896_4896_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4896_4896_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md) - konsèy granmoun ki merite plis atansyon lekòl la
+- [atik_4897_4897_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4897_4897_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md) - lang rezo sosyal ki mande plis òganizasyon lakou a
+- [atik_4898_4898_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md](atik_4898_4898_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md) - fraz ki pa tradui fasil ki chanje lavi kominote a lekòl la
+- [atik_4899_4899_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4899_4899_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md) - pale respè ki bezwen plis swivi lakou a
+- [atik_4900_4900_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md](atik_4900_4900_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md) - rakonte istwa ki bay fanmi yo plis defi lekòl la
+- [atik_4901_4901_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4901_4901_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pwovèb nan fanmi ki ka vin yon opòtinite lakou a
+- [atik_4902_4902_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4902_4902_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md) - lang jèn ki merite plis atansyon lekòl la
+- [atik_4903_4903_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4903_4903_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md) - blag nan katye ki mande plis òganizasyon lakou a
+- [atik_4904_4904_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md](atik_4904_4904_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md) - ekspresyon travay ki chanje lavi kominote a lekòl la
+- [atik_4905_4905_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4905_4905_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md) - pawòl mache ki bezwen plis swivi lakou a
+- [atik_4906_4906_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md](atik_4906_4906_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md) - konsèy granmoun ki bay fanmi yo plis defi lekòl la
+- [atik_4907_4907_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4907_4907_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - lang rezo sosyal ki ka vin yon opòtinite lakou a
+- [atik_4908_4908_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md](atik_4908_4908_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md) - fraz ki pa tradui fasil ki merite plis atansyon lekòl la
+- [atik_4909_4909_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4909_4909_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md) - pale respè ki mande plis òganizasyon lakou a
+- [atik_4910_4910_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_4910_4910_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - rakonte istwa ki chanje lavi kominote a lekòl la
+- [atik_4911_4911_pwoveb_nan_fanmi_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4911_4911_pwoveb_nan_fanmi_nan_lakou_a_ki_bezwen_plis_swivi.md) - pwovèb nan fanmi ki bezwen plis swivi lakou a
+- [atik_4912_4912_lang_jen_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md](atik_4912_4912_lang_jen_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md) - lang jèn ki bay fanmi yo plis defi lekòl la
+- [atik_4913_4913_blag_nan_katye_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4913_4913_blag_nan_katye_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - blag nan katye ki ka vin yon opòtinite lakou a
+- [atik_4914_4914_ekspresyon_travay_nan_lekol_la_ki_merite_plis_atansyo.md](atik_4914_4914_ekspresyon_travay_nan_lekol_la_ki_merite_plis_atansyo.md) - ekspresyon travay ki merite plis atansyon lekòl la
+- [atik_4915_4915_pawol_mache_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4915_4915_pawol_mache_nan_lakou_a_ki_mande_plis_oganizasyon.md) - pawòl mache ki mande plis òganizasyon lakou a
+- [atik_4916_4916_konsey_granmoun_nan_lekol_la_ki_chanje_lavi_kominote.md](atik_4916_4916_konsey_granmoun_nan_lekol_la_ki_chanje_lavi_kominote.md) - konsèy granmoun ki chanje lavi kominote a lekòl la
+- [atik_4917_4917_lang_rezo_sosyal_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4917_4917_lang_rezo_sosyal_nan_lakou_a_ki_bezwen_plis_swivi.md) - lang rezo sosyal ki bezwen plis swivi lakou a
+- [atik_4918_4918_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_bay_fanmi_yo.md](atik_4918_4918_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_bay_fanmi_yo.md) - fraz ki pa tradui fasil ki bay fanmi yo plis defi lekòl la
+- [atik_4919_4919_pale_respe_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4919_4919_pale_respe_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pale respè ki ka vin yon opòtinite lakou a
+- [atik_4920_4920_rakonte_istwa_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4920_4920_rakonte_istwa_nan_lekol_la_ki_merite_plis_atansyon.md) - rakonte istwa ki merite plis atansyon lekòl la
+- [atik_4921_4921_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4921_4921_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md) - pwovèb nan fanmi ki mande plis òganizasyon lakou a
+- [atik_4922_4922_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_4922_4922_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - lang jèn ki chanje lavi kominote a lekòl la
+- [atik_4923_4923_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4923_4923_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md) - blag nan katye ki bezwen plis swivi lakou a
+- [atik_4924_4924_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md](atik_4924_4924_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md) - ekspresyon travay ki bay fanmi yo plis defi lekòl la
+- [atik_4925_4925_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4925_4925_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pawòl mache ki ka vin yon opòtinite lakou a
+- [atik_4926_4926_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4926_4926_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md) - konsèy granmoun ki merite plis atansyon lekòl la
+- [atik_4927_4927_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4927_4927_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md) - lang rezo sosyal ki mande plis òganizasyon lakou a
+- [atik_4928_4928_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md](atik_4928_4928_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md) - fraz ki pa tradui fasil ki chanje lavi kominote a lekòl la
+- [atik_4929_4929_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4929_4929_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md) - pale respè ki bezwen plis swivi lakou a
+- [atik_4930_4930_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md](atik_4930_4930_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md) - rakonte istwa ki bay fanmi yo plis defi lekòl la
+- [atik_4931_4931_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4931_4931_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pwovèb nan fanmi ki ka vin yon opòtinite lakou a
+- [atik_4932_4932_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4932_4932_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md) - lang jèn ki merite plis atansyon lekòl la
+- [atik_4933_4933_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4933_4933_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md) - blag nan katye ki mande plis òganizasyon lakou a
+- [atik_4934_4934_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md](atik_4934_4934_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md) - ekspresyon travay ki chanje lavi kominote a lekòl la
+- [atik_4935_4935_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4935_4935_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md) - pawòl mache ki bezwen plis swivi lakou a
+- [atik_4936_4936_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md](atik_4936_4936_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md) - konsèy granmoun ki bay fanmi yo plis defi lekòl la
+- [atik_4937_4937_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4937_4937_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - lang rezo sosyal ki ka vin yon opòtinite lakou a
+- [atik_4938_4938_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md](atik_4938_4938_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md) - fraz ki pa tradui fasil ki merite plis atansyon lekòl la
+- [atik_4939_4939_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4939_4939_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md) - pale respè ki mande plis òganizasyon lakou a
+- [atik_4940_4940_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_4940_4940_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - rakonte istwa ki chanje lavi kominote a lekòl la
+- [atik_4941_4941_pwoveb_nan_fanmi_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4941_4941_pwoveb_nan_fanmi_nan_lakou_a_ki_bezwen_plis_swivi.md) - pwovèb nan fanmi ki bezwen plis swivi lakou a
+- [atik_4942_4942_lang_jen_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md](atik_4942_4942_lang_jen_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md) - lang jèn ki bay fanmi yo plis defi lekòl la
+- [atik_4943_4943_blag_nan_katye_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4943_4943_blag_nan_katye_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - blag nan katye ki ka vin yon opòtinite lakou a
+- [atik_4944_4944_ekspresyon_travay_nan_lekol_la_ki_merite_plis_atansyo.md](atik_4944_4944_ekspresyon_travay_nan_lekol_la_ki_merite_plis_atansyo.md) - ekspresyon travay ki merite plis atansyon lekòl la
+- [atik_4945_4945_pawol_mache_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4945_4945_pawol_mache_nan_lakou_a_ki_mande_plis_oganizasyon.md) - pawòl mache ki mande plis òganizasyon lakou a
+- [atik_4946_4946_konsey_granmoun_nan_lekol_la_ki_chanje_lavi_kominote.md](atik_4946_4946_konsey_granmoun_nan_lekol_la_ki_chanje_lavi_kominote.md) - konsèy granmoun ki chanje lavi kominote a lekòl la
+- [atik_4947_4947_lang_rezo_sosyal_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4947_4947_lang_rezo_sosyal_nan_lakou_a_ki_bezwen_plis_swivi.md) - lang rezo sosyal ki bezwen plis swivi lakou a
+- [atik_4948_4948_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_bay_fanmi_yo.md](atik_4948_4948_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_bay_fanmi_yo.md) - fraz ki pa tradui fasil ki bay fanmi yo plis defi lekòl la
+- [atik_4949_4949_pale_respe_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4949_4949_pale_respe_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pale respè ki ka vin yon opòtinite lakou a
+- [atik_4950_4950_rakonte_istwa_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4950_4950_rakonte_istwa_nan_lekol_la_ki_merite_plis_atansyon.md) - rakonte istwa ki merite plis atansyon lekòl la
+- [atik_4951_4951_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4951_4951_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md) - pwovèb nan fanmi ki mande plis òganizasyon lakou a
+- [atik_4952_4952_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_4952_4952_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - lang jèn ki chanje lavi kominote a lekòl la
+- [atik_4953_4953_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4953_4953_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md) - blag nan katye ki bezwen plis swivi lakou a
+- [atik_4954_4954_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md](atik_4954_4954_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md) - ekspresyon travay ki bay fanmi yo plis defi lekòl la
+- [atik_4955_4955_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4955_4955_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pawòl mache ki ka vin yon opòtinite lakou a
+- [atik_4956_4956_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4956_4956_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md) - konsèy granmoun ki merite plis atansyon lekòl la
+- [atik_4957_4957_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4957_4957_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md) - lang rezo sosyal ki mande plis òganizasyon lakou a
+- [atik_4958_4958_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md](atik_4958_4958_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md) - fraz ki pa tradui fasil ki chanje lavi kominote a lekòl la
+- [atik_4959_4959_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4959_4959_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md) - pale respè ki bezwen plis swivi lakou a
+- [atik_4960_4960_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md](atik_4960_4960_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md) - rakonte istwa ki bay fanmi yo plis defi lekòl la
+- [atik_4961_4961_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4961_4961_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pwovèb nan fanmi ki ka vin yon opòtinite lakou a
+- [atik_4962_4962_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4962_4962_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md) - lang jèn ki merite plis atansyon lekòl la
+- [atik_4963_4963_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4963_4963_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md) - blag nan katye ki mande plis òganizasyon lakou a
+- [atik_4964_4964_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md](atik_4964_4964_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md) - ekspresyon travay ki chanje lavi kominote a lekòl la
+- [atik_4965_4965_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4965_4965_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md) - pawòl mache ki bezwen plis swivi lakou a
+- [atik_4966_4966_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md](atik_4966_4966_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md) - konsèy granmoun ki bay fanmi yo plis defi lekòl la
+- [atik_4967_4967_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4967_4967_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - lang rezo sosyal ki ka vin yon opòtinite lakou a
+- [atik_4968_4968_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md](atik_4968_4968_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md) - fraz ki pa tradui fasil ki merite plis atansyon lekòl la
+- [atik_4969_4969_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4969_4969_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md) - pale respè ki mande plis òganizasyon lakou a
+- [atik_4970_4970_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_4970_4970_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - rakonte istwa ki chanje lavi kominote a lekòl la
+- [atik_4971_4971_pwoveb_nan_fanmi_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4971_4971_pwoveb_nan_fanmi_nan_lakou_a_ki_bezwen_plis_swivi.md) - pwovèb nan fanmi ki bezwen plis swivi lakou a
+- [atik_4972_4972_lang_jen_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md](atik_4972_4972_lang_jen_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md) - lang jèn ki bay fanmi yo plis defi lekòl la
+- [atik_4973_4973_blag_nan_katye_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4973_4973_blag_nan_katye_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - blag nan katye ki ka vin yon opòtinite lakou a
+- [atik_4974_4974_ekspresyon_travay_nan_lekol_la_ki_merite_plis_atansyo.md](atik_4974_4974_ekspresyon_travay_nan_lekol_la_ki_merite_plis_atansyo.md) - ekspresyon travay ki merite plis atansyon lekòl la
+- [atik_4975_4975_pawol_mache_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4975_4975_pawol_mache_nan_lakou_a_ki_mande_plis_oganizasyon.md) - pawòl mache ki mande plis òganizasyon lakou a
+- [atik_4976_4976_konsey_granmoun_nan_lekol_la_ki_chanje_lavi_kominote.md](atik_4976_4976_konsey_granmoun_nan_lekol_la_ki_chanje_lavi_kominote.md) - konsèy granmoun ki chanje lavi kominote a lekòl la
+- [atik_4977_4977_lang_rezo_sosyal_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4977_4977_lang_rezo_sosyal_nan_lakou_a_ki_bezwen_plis_swivi.md) - lang rezo sosyal ki bezwen plis swivi lakou a
+- [atik_4978_4978_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_bay_fanmi_yo.md](atik_4978_4978_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_bay_fanmi_yo.md) - fraz ki pa tradui fasil ki bay fanmi yo plis defi lekòl la
+- [atik_4979_4979_pale_respe_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4979_4979_pale_respe_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pale respè ki ka vin yon opòtinite lakou a
+- [atik_4980_4980_rakonte_istwa_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4980_4980_rakonte_istwa_nan_lekol_la_ki_merite_plis_atansyon.md) - rakonte istwa ki merite plis atansyon lekòl la
+- [atik_4981_4981_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4981_4981_pwoveb_nan_fanmi_nan_lakou_a_ki_mande_plis_oganizasyo.md) - pwovèb nan fanmi ki mande plis òganizasyon lakou a
+- [atik_4982_4982_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_4982_4982_lang_jen_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - lang jèn ki chanje lavi kominote a lekòl la
+- [atik_4983_4983_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4983_4983_blag_nan_katye_nan_lakou_a_ki_bezwen_plis_swivi.md) - blag nan katye ki bezwen plis swivi lakou a
+- [atik_4984_4984_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md](atik_4984_4984_ekspresyon_travay_nan_lekol_la_ki_bay_fanmi_yo_plis_d.md) - ekspresyon travay ki bay fanmi yo plis defi lekòl la
+- [atik_4985_4985_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4985_4985_pawol_mache_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pawòl mache ki ka vin yon opòtinite lakou a
+- [atik_4986_4986_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4986_4986_konsey_granmoun_nan_lekol_la_ki_merite_plis_atansyon.md) - konsèy granmoun ki merite plis atansyon lekòl la
+- [atik_4987_4987_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md](atik_4987_4987_lang_rezo_sosyal_nan_lakou_a_ki_mande_plis_oganizasyo.md) - lang rezo sosyal ki mande plis òganizasyon lakou a
+- [atik_4988_4988_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md](atik_4988_4988_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_chanje_lavi_k.md) - fraz ki pa tradui fasil ki chanje lavi kominote a lekòl la
+- [atik_4989_4989_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4989_4989_pale_respe_nan_lakou_a_ki_bezwen_plis_swivi.md) - pale respè ki bezwen plis swivi lakou a
+- [atik_4990_4990_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md](atik_4990_4990_rakonte_istwa_nan_lekol_la_ki_bay_fanmi_yo_plis_defi.md) - rakonte istwa ki bay fanmi yo plis defi lekòl la
+- [atik_4991_4991_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4991_4991_pwoveb_nan_fanmi_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - pwovèb nan fanmi ki ka vin yon opòtinite lakou a
+- [atik_4992_4992_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md](atik_4992_4992_lang_jen_nan_lekol_la_ki_merite_plis_atansyon.md) - lang jèn ki merite plis atansyon lekòl la
+- [atik_4993_4993_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4993_4993_blag_nan_katye_nan_lakou_a_ki_mande_plis_oganizasyon.md) - blag nan katye ki mande plis òganizasyon lakou a
+- [atik_4994_4994_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md](atik_4994_4994_ekspresyon_travay_nan_lekol_la_ki_chanje_lavi_kominot.md) - ekspresyon travay ki chanje lavi kominote a lekòl la
+- [atik_4995_4995_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md](atik_4995_4995_pawol_mache_nan_lakou_a_ki_bezwen_plis_swivi.md) - pawòl mache ki bezwen plis swivi lakou a
+- [atik_4996_4996_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md](atik_4996_4996_konsey_granmoun_nan_lekol_la_ki_bay_fanmi_yo_plis_def.md) - konsèy granmoun ki bay fanmi yo plis defi lekòl la
+- [atik_4997_4997_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md](atik_4997_4997_lang_rezo_sosyal_nan_lakou_a_ki_ka_vin_yon_opotinite.md) - lang rezo sosyal ki ka vin yon opòtinite lakou a
+- [atik_4998_4998_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md](atik_4998_4998_fraz_ki_pa_tradui_fasil_nan_lekol_la_ki_merite_plis_a.md) - fraz ki pa tradui fasil ki merite plis atansyon lekòl la
+- [atik_4999_4999_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md](atik_4999_4999_pale_respe_nan_lakou_a_ki_mande_plis_oganizasyon.md) - pale respè ki mande plis òganizasyon lakou a
+- [atik_5000_5000_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md](atik_5000_5000_rakonte_istwa_nan_lekol_la_ki_chanje_lavi_kominote_a.md) - rakonte istwa ki chanje lavi kominote a lekòl la

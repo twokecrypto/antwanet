@@ -1,0 +1,133 @@
+# Endèks Matematik Lojik Ak Kalkil
+
+Branch sa a rasanble fichye matematik, lojik matematik, kalkil bazik, egzanp etap pa etap, erè komen, ak verifikasyon repons.
+
+- Sous: Koleksyon Antwanèt
+- Lang: kreyòl ayisyen
+- Fichye kalkil bazik: 48
+- Fichye lojik matematik: 36
+- Fichye matematik pratik: 36
+- Total fichye: 120
+
+| Kalite | Fichye | Mo |
+|---|---|---:|
+| kalkil_bazik | kalkil_bazik/matematik_001_konte_ak_nonb_antye_etap_pa_etap.md | 1575 |
+| kalkil_bazik | kalkil_bazik/matematik_002_konte_ak_nonb_antye_egzanp_lavi_chak_jou.md | 1577 |
+| kalkil_bazik | kalkil_bazik/matematik_003_konte_ak_nonb_antye_ere_komen_verifikasyon.md | 1578 |
+| kalkil_bazik | kalkil_bazik/matematik_004_konte_ak_nonb_antye_egzesis_ak_rezonnman.md | 1575 |
+| kalkil_bazik | kalkil_bazik/matematik_005_vale_pozisyon_nan_nonb_etap_pa_etap.md | 1582 |
+| kalkil_bazik | kalkil_bazik/matematik_006_vale_pozisyon_nan_nonb_egzanp_lavi_chak_jou.md | 1584 |
+| kalkil_bazik | kalkil_bazik/matematik_007_vale_pozisyon_nan_nonb_ere_komen_verifikasyon.md | 1585 |
+| kalkil_bazik | kalkil_bazik/matematik_008_vale_pozisyon_nan_nonb_egzesis_ak_rezonnman.md | 1582 |
+| kalkil_bazik | kalkil_bazik/matematik_009_adisyon_etap_pa_etap_etap_pa_etap.md | 1579 |
+| kalkil_bazik | kalkil_bazik/matematik_010_adisyon_etap_pa_etap_egzanp_lavi_chak_jou.md | 1581 |
+| kalkil_bazik | kalkil_bazik/matematik_011_adisyon_etap_pa_etap_ere_komen_verifikasyon.md | 1582 |
+| kalkil_bazik | kalkil_bazik/matematik_012_adisyon_etap_pa_etap_egzesis_ak_rezonnman.md | 1579 |
+| kalkil_bazik | kalkil_bazik/matematik_013_soustraksyon_etap_pa_etap_etap_pa_etap.md | 1585 |
+| kalkil_bazik | kalkil_bazik/matematik_014_soustraksyon_etap_pa_etap_egzanp_lavi_chak_jou.md | 1587 |
+| kalkil_bazik | kalkil_bazik/matematik_015_soustraksyon_etap_pa_etap_ere_komen_verifikasyon.md | 1588 |
+| kalkil_bazik | kalkil_bazik/matematik_016_soustraksyon_etap_pa_etap_egzesis_ak_rezonnman.md | 1585 |
+| kalkil_bazik | kalkil_bazik/matematik_017_miltiplikasyon_kom_gwoup_menm_gwose_etap_pa_etap.md | 1583 |
+| kalkil_bazik | kalkil_bazik/matematik_018_miltiplikasyon_kom_gwoup_menm_gwose_egzanp_lavi_chak_jou.md | 1585 |
+| kalkil_bazik | kalkil_bazik/matematik_019_miltiplikasyon_kom_gwoup_menm_gwose_ere_komen_verifikasyon.md | 1586 |
+| kalkil_bazik | kalkil_bazik/matematik_020_miltiplikasyon_kom_gwoup_menm_gwose_egzesis_ak_rezonnman.md | 1583 |
+| kalkil_bazik | kalkil_bazik/matematik_021_divizyon_ak_pataj_egal_etap_pa_etap.md | 1580 |
+| kalkil_bazik | kalkil_bazik/matematik_022_divizyon_ak_pataj_egal_egzanp_lavi_chak_jou.md | 1582 |
+| kalkil_bazik | kalkil_bazik/matematik_023_divizyon_ak_pataj_egal_ere_komen_verifikasyon.md | 1583 |
+| kalkil_bazik | kalkil_bazik/matematik_024_divizyon_ak_pataj_egal_egzesis_ak_rezonnman.md | 1580 |
+| kalkil_bazik | kalkil_bazik/matematik_025_lod_operasyon_nan_kalkil_melanje_etap_pa_etap.md | 1590 |
+| kalkil_bazik | kalkil_bazik/matematik_026_lod_operasyon_nan_kalkil_melanje_egzanp_lavi_chak_jou.md | 1592 |
+| kalkil_bazik | kalkil_bazik/matematik_027_lod_operasyon_nan_kalkil_melanje_ere_komen_verifikasyon.md | 1593 |
+| kalkil_bazik | kalkil_bazik/matematik_028_lod_operasyon_nan_kalkil_melanje_egzesis_ak_rezonnman.md | 1590 |
+| kalkil_bazik | kalkil_bazik/matematik_029_fraksyon_debaz_etap_pa_etap.md | 1564 |
+| kalkil_bazik | kalkil_bazik/matematik_030_fraksyon_debaz_egzanp_lavi_chak_jou.md | 1566 |
+| kalkil_bazik | kalkil_bazik/matematik_031_fraksyon_debaz_ere_komen_verifikasyon.md | 1567 |
+| kalkil_bazik | kalkil_bazik/matematik_032_fraksyon_debaz_egzesis_ak_rezonnman.md | 1564 |
+| kalkil_bazik | kalkil_bazik/matematik_033_desimal_ak_lajan_etap_pa_etap.md | 1573 |
+| kalkil_bazik | kalkil_bazik/matematik_034_desimal_ak_lajan_egzanp_lavi_chak_jou.md | 1575 |
+| kalkil_bazik | kalkil_bazik/matematik_035_desimal_ak_lajan_ere_komen_verifikasyon.md | 1576 |
+| kalkil_bazik | kalkil_bazik/matematik_036_desimal_ak_lajan_egzesis_ak_rezonnman.md | 1573 |
+| kalkil_bazik | kalkil_bazik/matematik_037_pousantaj_ak_rabe_etap_pa_etap.md | 1571 |
+| kalkil_bazik | kalkil_bazik/matematik_038_pousantaj_ak_rabe_egzanp_lavi_chak_jou.md | 1573 |
+| kalkil_bazik | kalkil_bazik/matematik_039_pousantaj_ak_rabe_ere_komen_verifikasyon.md | 1574 |
+| kalkil_bazik | kalkil_bazik/matematik_040_pousantaj_ak_rabe_egzesis_ak_rezonnman.md | 1571 |
+| kalkil_bazik | kalkil_bazik/matematik_041_kalkil_lajan_ak_chanj_etap_pa_etap.md | 1589 |
+| kalkil_bazik | kalkil_bazik/matematik_042_kalkil_lajan_ak_chanj_egzanp_lavi_chak_jou.md | 1591 |
+| kalkil_bazik | kalkil_bazik/matematik_043_kalkil_lajan_ak_chanj_ere_komen_verifikasyon.md | 1592 |
+| kalkil_bazik | kalkil_bazik/matematik_044_kalkil_lajan_ak_chanj_egzesis_ak_rezonnman.md | 1589 |
+| kalkil_bazik | kalkil_bazik/matematik_045_tan_ore_ak_dire_etap_pa_etap.md | 1577 |
+| kalkil_bazik | kalkil_bazik/matematik_046_tan_ore_ak_dire_egzanp_lavi_chak_jou.md | 1579 |
+| kalkil_bazik | kalkil_bazik/matematik_047_tan_ore_ak_dire_ere_komen_verifikasyon.md | 1580 |
+| kalkil_bazik | kalkil_bazik/matematik_048_tan_ore_ak_dire_egzesis_ak_rezonnman.md | 1577 |
+| lojik_matematik | lojik_matematik/matematik_049_vre_fo_ak_rezon_etap_pa_etap.md | 1582 |
+| lojik_matematik | lojik_matematik/matematik_050_vre_fo_ak_rezon_egzanp_lavi_chak_jou.md | 1584 |
+| lojik_matematik | lojik_matematik/matematik_051_vre_fo_ak_rezon_ere_komen_verifikasyon.md | 1585 |
+| lojik_matematik | lojik_matematik/matematik_052_vre_fo_ak_rezon_egzesis_ak_rezonnman.md | 1582 |
+| lojik_matematik | lojik_matematik/matematik_053_si_alo_nan_rezonman_etap_pa_etap.md | 1582 |
+| lojik_matematik | lojik_matematik/matematik_054_si_alo_nan_rezonman_egzanp_lavi_chak_jou.md | 1584 |
+| lojik_matematik | lojik_matematik/matematik_055_si_alo_nan_rezonman_ere_komen_verifikasyon.md | 1585 |
+| lojik_matematik | lojik_matematik/matematik_056_si_alo_nan_rezonman_egzesis_ak_rezonnman.md | 1582 |
+| lojik_matematik | lojik_matematik/matematik_057_tout_kek_ak_pa_gen_etap_pa_etap.md | 1580 |
+| lojik_matematik | lojik_matematik/matematik_058_tout_kek_ak_pa_gen_egzanp_lavi_chak_jou.md | 1582 |
+| lojik_matematik | lojik_matematik/matematik_059_tout_kek_ak_pa_gen_ere_komen_verifikasyon.md | 1583 |
+| lojik_matematik | lojik_matematik/matematik_060_tout_kek_ak_pa_gen_egzesis_ak_rezonnman.md | 1580 |
+| lojik_matematik | lojik_matematik/matematik_061_ansanm_ak_klasman_etap_pa_etap.md | 1578 |
+| lojik_matematik | lojik_matematik/matematik_062_ansanm_ak_klasman_egzanp_lavi_chak_jou.md | 1580 |
+| lojik_matematik | lojik_matematik/matematik_063_ansanm_ak_klasman_ere_komen_verifikasyon.md | 1581 |
+| lojik_matematik | lojik_matematik/matematik_064_ansanm_ak_klasman_egzesis_ak_rezonnman.md | 1578 |
+| lojik_matematik | lojik_matematik/matematik_065_sekans_ak_model_etap_pa_etap.md | 1572 |
+| lojik_matematik | lojik_matematik/matematik_066_sekans_ak_model_egzanp_lavi_chak_jou.md | 1574 |
+| lojik_matematik | lojik_matematik/matematik_067_sekans_ak_model_ere_komen_verifikasyon.md | 1575 |
+| lojik_matematik | lojik_matematik/matematik_068_sekans_ak_model_egzesis_ak_rezonnman.md | 1572 |
+| lojik_matematik | lojik_matematik/matematik_069_tab_verite_senp_etap_pa_etap.md | 1575 |
+| lojik_matematik | lojik_matematik/matematik_070_tab_verite_senp_egzanp_lavi_chak_jou.md | 1577 |
+| lojik_matematik | lojik_matematik/matematik_071_tab_verite_senp_ere_komen_verifikasyon.md | 1578 |
+| lojik_matematik | lojik_matematik/matematik_072_tab_verite_senp_egzesis_ak_rezonnman.md | 1575 |
+| lojik_matematik | lojik_matematik/matematik_073_kont_egzanp_etap_pa_etap.md | 1568 |
+| lojik_matematik | lojik_matematik/matematik_074_kont_egzanp_egzanp_lavi_chak_jou.md | 1570 |
+| lojik_matematik | lojik_matematik/matematik_075_kont_egzanp_ere_komen_verifikasyon.md | 1571 |
+| lojik_matematik | lojik_matematik/matematik_076_kont_egzanp_egzesis_ak_rezonnman.md | 1568 |
+| lojik_matematik | lojik_matematik/matematik_077_prev_pa_etap_etap_pa_etap.md | 1591 |
+| lojik_matematik | lojik_matematik/matematik_078_prev_pa_etap_egzanp_lavi_chak_jou.md | 1593 |
+| lojik_matematik | lojik_matematik/matematik_079_prev_pa_etap_ere_komen_verifikasyon.md | 1594 |
+| lojik_matematik | lojik_matematik/matematik_080_prev_pa_etap_egzesis_ak_rezonnman.md | 1591 |
+| lojik_matematik | lojik_matematik/matematik_081_pwobabilite_debaz_etap_pa_etap.md | 1573 |
+| lojik_matematik | lojik_matematik/matematik_082_pwobabilite_debaz_egzanp_lavi_chak_jou.md | 1575 |
+| lojik_matematik | lojik_matematik/matematik_083_pwobabilite_debaz_ere_komen_verifikasyon.md | 1576 |
+| lojik_matematik | lojik_matematik/matematik_084_pwobabilite_debaz_egzesis_ak_rezonnman.md | 1573 |
+| matematik_pratik | matematik_pratik/matematik_085_mezi_longe_etap_pa_etap.md | 1560 |
+| matematik_pratik | matematik_pratik/matematik_086_mezi_longe_egzanp_lavi_chak_jou.md | 1562 |
+| matematik_pratik | matematik_pratik/matematik_087_mezi_longe_ere_komen_verifikasyon.md | 1563 |
+| matematik_pratik | matematik_pratik/matematik_088_mezi_longe_egzesis_ak_rezonnman.md | 1560 |
+| matematik_pratik | matematik_pratik/matematik_089_pwa_ak_volim_etap_pa_etap.md | 1572 |
+| matematik_pratik | matematik_pratik/matematik_090_pwa_ak_volim_egzanp_lavi_chak_jou.md | 1574 |
+| matematik_pratik | matematik_pratik/matematik_091_pwa_ak_volim_ere_komen_verifikasyon.md | 1575 |
+| matematik_pratik | matematik_pratik/matematik_092_pwa_ak_volim_egzesis_ak_rezonnman.md | 1572 |
+| matematik_pratik | matematik_pratik/matematik_093_perimet_ak_zon_etap_pa_etap.md | 1568 |
+| matematik_pratik | matematik_pratik/matematik_094_perimet_ak_zon_egzanp_lavi_chak_jou.md | 1570 |
+| matematik_pratik | matematik_pratik/matematik_095_perimet_ak_zon_ere_komen_verifikasyon.md | 1571 |
+| matematik_pratik | matematik_pratik/matematik_096_perimet_ak_zon_egzesis_ak_rezonnman.md | 1568 |
+| matematik_pratik | matematik_pratik/matematik_097_pwoposyon_ak_reset_etap_pa_etap.md | 1580 |
+| matematik_pratik | matematik_pratik/matematik_098_pwoposyon_ak_reset_egzanp_lavi_chak_jou.md | 1582 |
+| matematik_pratik | matematik_pratik/matematik_099_pwoposyon_ak_reset_ere_komen_verifikasyon.md | 1583 |
+| matematik_pratik | matematik_pratik/matematik_100_pwoposyon_ak_reset_egzesis_ak_rezonnman.md | 1580 |
+| matematik_pratik | matematik_pratik/matematik_101_mwayen_ak_estatistik_senp_etap_pa_etap.md | 1573 |
+| matematik_pratik | matematik_pratik/matematik_102_mwayen_ak_estatistik_senp_egzanp_lavi_chak_jou.md | 1575 |
+| matematik_pratik | matematik_pratik/matematik_103_mwayen_ak_estatistik_senp_ere_komen_verifikasyon.md | 1576 |
+| matematik_pratik | matematik_pratik/matematik_104_mwayen_ak_estatistik_senp_egzesis_ak_rezonnman.md | 1573 |
+| matematik_pratik | matematik_pratik/matematik_105_tablo_ak_grafik_senp_etap_pa_etap.md | 1583 |
+| matematik_pratik | matematik_pratik/matematik_106_tablo_ak_grafik_senp_egzanp_lavi_chak_jou.md | 1585 |
+| matematik_pratik | matematik_pratik/matematik_107_tablo_ak_grafik_senp_ere_komen_verifikasyon.md | 1586 |
+| matematik_pratik | matematik_pratik/matematik_108_tablo_ak_grafik_senp_egzesis_ak_rezonnman.md | 1583 |
+| matematik_pratik | matematik_pratik/matematik_109_entere_senp_ak_ekonomi_etap_pa_etap.md | 1574 |
+| matematik_pratik | matematik_pratik/matematik_110_entere_senp_ak_ekonomi_egzanp_lavi_chak_jou.md | 1576 |
+| matematik_pratik | matematik_pratik/matematik_111_entere_senp_ak_ekonomi_ere_komen_verifikasyon.md | 1577 |
+| matematik_pratik | matematik_pratik/matematik_112_entere_senp_ak_ekonomi_egzesis_ak_rezonnman.md | 1574 |
+| matematik_pratik | matematik_pratik/matematik_113_bidje_fanmi_etap_pa_etap.md | 1574 |
+| matematik_pratik | matematik_pratik/matematik_114_bidje_fanmi_egzanp_lavi_chak_jou.md | 1576 |
+| matematik_pratik | matematik_pratik/matematik_115_bidje_fanmi_ere_komen_verifikasyon.md | 1577 |
+| matematik_pratik | matematik_pratik/matematik_116_bidje_fanmi_egzesis_ak_rezonnman.md | 1574 |
+| matematik_pratik | matematik_pratik/matematik_117_distans_vites_ak_tan_etap_pa_etap.md | 1591 |
+| matematik_pratik | matematik_pratik/matematik_118_distans_vites_ak_tan_egzanp_lavi_chak_jou.md | 1593 |
+| matematik_pratik | matematik_pratik/matematik_119_distans_vites_ak_tan_ere_komen_verifikasyon.md | 1594 |
+| matematik_pratik | matematik_pratik/matematik_120_distans_vites_ak_tan_egzesis_ak_rezonnman.md | 1591 |

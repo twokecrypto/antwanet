@@ -1,0 +1,1208 @@
+# Endèks Sous Ak Orijin
+
+Sous: Koleksyon Antwanèt
+
+Sous prensipal pou verifye lem yo se Wiksyonè entènasyonal. Sous òtograf jeneral la se Akademi Kreyòl Ayisyen. Sous konplemantè pou domèn syans ak teknik se glosè MIT-Ayiti. Egzanp fraz yo se fraz orijinal Koleksyon Antwanèt.
+
+- WS-0001 - aba - https://en.wiktionary.org/wiki/aba - kategori orijin: derive nan franse
+- WS-0002 - abandone - https://en.wiktionary.org/wiki/abandone - kategori orijin: derive nan franse
+- WS-0003 - abdenwel - https://en.wiktionary.org/wiki/abdenwel - kategori orijin: derive nan franse
+- WS-0004 - abi - https://en.wiktionary.org/wiki/abi - kategori orijin: derive nan franse
+- WS-0005 - abilite - https://en.wiktionary.org/wiki/abilite - kategori orijin: derive nan franse
+- WS-0006 - abita - https://en.wiktionary.org/wiki/abita - kategori orijin: derive nan franse
+- WS-0007 - abitid - https://en.wiktionary.org/wiki/abitid - kategori orijin: derive nan franse
+- WS-0008 - abiye - https://en.wiktionary.org/wiki/abiye - kategori orijin: derive nan franse
+- WS-0009 - aboli - https://en.wiktionary.org/wiki/aboli - kategori orijin: derive nan franse
+- WS-0010 - abolisyon - https://en.wiktionary.org/wiki/abolisyon - kategori orijin: derive nan franse
+- WS-0011 - abò - https://en.wiktionary.org/wiki/ab%C3%B2 - kategori orijin: derive nan franse
+- WS-0012 - abònman - https://en.wiktionary.org/wiki/ab%C3%B2nman - kategori orijin: derive nan franse
+- WS-0013 - abondans - https://en.wiktionary.org/wiki/abondans - kategori orijin: derive nan franse
+- WS-0014 - abyotik - https://en.wiktionary.org/wiki/abyotik - kategori orijin: derive nan franse
+- WS-0015 - accoma - https://en.wiktionary.org/wiki/accoma - orijin pou revizyon
+- WS-0016 - achitekt - https://en.wiktionary.org/wiki/achitekt - kategori orijin: derive nan franse
+- WS-0017 - achitekti - https://en.wiktionary.org/wiki/achitekti - kategori orijin: derive nan franse
+- WS-0018 - achte - https://en.wiktionary.org/wiki/achte - kategori orijin: derive nan franse
+- WS-0019 - adaptasyon - https://en.wiktionary.org/wiki/adaptasyon - kategori orijin: derive nan franse
+- WS-0020 - adapte - https://en.wiktionary.org/wiki/adapte - kategori orijin: derive nan franse
+- WS-0021 - administratè - https://en.wiktionary.org/wiki/administrat%C3%A8 - kategori orijin: derive nan franse
+- WS-0022 - adokine - https://en.wiktionary.org/wiki/adokine - orijin pou revizyon
+- WS-0023 - adore - https://en.wiktionary.org/wiki/adore - kategori orijin: derive nan franse
+- WS-0024 - afeksyon - https://en.wiktionary.org/wiki/afeksyon - kategori orijin: derive nan franse
+- WS-0025 - afekte - https://en.wiktionary.org/wiki/afekte - kategori orijin: derive nan franse
+- WS-0026 - afè - https://en.wiktionary.org/wiki/af%C3%A8 - kategori orijin: derive nan franse
+- WS-0027 - Afrik - https://en.wiktionary.org/wiki/Afrik - kategori orijin: derive nan franse
+- WS-0028 - Afrik disid - https://en.wiktionary.org/wiki/Afrik%20disid - kategori orijin: derive nan franse
+- WS-0029 - afyo - https://en.wiktionary.org/wiki/afyo - orijin pou revizyon
+- WS-0030 - agrave - https://en.wiktionary.org/wiki/agrave - kategori orijin: derive nan franse
+- WS-0031 - agrikilti - https://en.wiktionary.org/wiki/agrikilti - kategori orijin: derive nan franse
+- WS-0032 - agrikòl - https://en.wiktionary.org/wiki/agrik%C3%B2l - kategori orijin: derive nan franse
+- WS-0033 - ahier - https://en.wiktionary.org/wiki/ahier - kategori orijin: derive nan franse
+- WS-0034 - Ajantin - https://en.wiktionary.org/wiki/Ajantin - orijin pou revizyon
+- WS-0035 - aje - https://en.wiktionary.org/wiki/aje - kategori orijin: derive nan franse
+- WS-0036 - aji - https://en.wiktionary.org/wiki/aji - kategori orijin: derive nan franse
+- WS-0037 - ajourte - https://en.wiktionary.org/wiki/ajourte - kategori orijin: derive nan franse
+- WS-0038 - ak - https://en.wiktionary.org/wiki/ak - kategori orijin: derive nan franse
+- WS-0039 - akaryat - https://en.wiktionary.org/wiki/akaryat - kategori orijin: derive nan franse
+- WS-0040 - akeyoloji - https://en.wiktionary.org/wiki/akeyoloji - kategori orijin: derive nan franse
+- WS-0041 - Akennsas - https://en.wiktionary.org/wiki/Akennsas - orijin pou revizyon
+- WS-0042 - akimile - https://en.wiktionary.org/wiki/akimile - kategori orijin: derive nan franse
+- WS-0043 - akize - https://en.wiktionary.org/wiki/akize - kategori orijin: derive nan franse
+- WS-0044 - akòz - https://en.wiktionary.org/wiki/ak%C3%B2z - kategori orijin: derive nan franse
+- WS-0045 - akselerasyon - https://en.wiktionary.org/wiki/akselerasyon - kategori orijin: derive nan franse
+- WS-0046 - aksidan - https://en.wiktionary.org/wiki/aksidan - kategori orijin: derive nan franse
+- WS-0047 - aktivite - https://en.wiktionary.org/wiki/aktivite - kategori orijin: derive nan franse
+- WS-0048 - al - https://en.wiktionary.org/wiki/al - kategori orijin: derive nan franse
+- WS-0049 - alamòd - https://en.wiktionary.org/wiki/alam%C3%B2d - kategori orijin: derive nan franse
+- WS-0050 - ale - https://en.wiktionary.org/wiki/ale - kategori orijin: derive nan franse
+- WS-0051 - aletranje - https://en.wiktionary.org/wiki/aletranje - kategori orijin: derive nan franse
+- WS-0052 - alè - https://en.wiktionary.org/wiki/al%C3%A8 - kategori orijin: derive nan franse
+- WS-0053 - alfabe - https://en.wiktionary.org/wiki/alfabe - orijin pou revizyon
+- WS-0054 - alfabèt - https://en.wiktionary.org/wiki/alfab%C3%A8t - kategori orijin: derive nan franse
+- WS-0055 - alkòl - https://en.wiktionary.org/wiki/alk%C3%B2l - kategori orijin: derive nan franse
+- WS-0056 - alo - https://en.wiktionary.org/wiki/alo - kategori orijin: derive nan franse
+- WS-0057 - alò - https://en.wiktionary.org/wiki/al%C3%B2 - kategori orijin: derive nan franse
+- WS-0058 - alyaj - https://en.wiktionary.org/wiki/alyaj - kategori orijin: derive nan franse
+- WS-0059 - amelyore - https://en.wiktionary.org/wiki/amelyore - kategori orijin: derive nan franse
+- WS-0060 - Amerik - https://en.wiktionary.org/wiki/Amerik - kategori orijin: derive nan franse
+- WS-0061 - Amerik dinò - https://en.wiktionary.org/wiki/Amerik%20din%C3%B2 - kategori orijin: derive nan franse
+- WS-0062 - Amerik disid - https://en.wiktionary.org/wiki/Amerik%20disid - kategori orijin: derive nan franse
+- WS-0063 - ameriken - https://en.wiktionary.org/wiki/ameriken - kategori orijin: derive nan franse
+- WS-0064 - ap - https://en.wiktionary.org/wiki/ap - kategori orijin: derive nan franse
+- WS-0065 - aparèy - https://en.wiktionary.org/wiki/apar%C3%A8y - kategori orijin: derive nan franse
+- WS-0066 - apeprè - https://en.wiktionary.org/wiki/apepr%C3%A8 - kategori orijin: derive nan franse
+- WS-0067 - aplikasyon - https://en.wiktionary.org/wiki/aplikasyon - kategori orijin: derive nan franse
+- WS-0068 - aplike - https://en.wiktionary.org/wiki/aplike - kategori orijin: derive nan franse
+- WS-0069 - aprann - https://en.wiktionary.org/wiki/aprann - kategori orijin: derive nan franse
+- WS-0070 - apre - https://en.wiktionary.org/wiki/apre - kategori orijin: derive nan franse
+- WS-0071 - aprè - https://en.wiktionary.org/wiki/apr%C3%A8 - kategori orijin: derive nan franse
+- WS-0072 - après - https://en.wiktionary.org/wiki/apr%C3%A8s - kategori orijin: derive nan franse
+- WS-0073 - aran - https://en.wiktionary.org/wiki/aran - kategori orijin: derive nan franse
+- WS-0074 - areye - https://en.wiktionary.org/wiki/areye - kategori orijin: derive nan franse
+- WS-0075 - arien - https://en.wiktionary.org/wiki/arien - kategori orijin: derive nan franse
+- WS-0076 - ase - https://en.wiktionary.org/wiki/ase - kategori orijin: derive nan franse
+- WS-0077 - Asefi - https://en.wiktionary.org/wiki/Asefi - kategori orijin: mo konpoze
+- WS-0078 - asepte - https://en.wiktionary.org/wiki/asepte - kategori orijin: derive nan franse
+- WS-0079 - asire - https://en.wiktionary.org/wiki/asire - kategori orijin: derive nan franse
+- WS-0080 - asistans - https://en.wiktionary.org/wiki/asistans - kategori orijin: derive nan franse
+- WS-0081 - astor - https://en.wiktionary.org/wiki/astor - kategori orijin: derive nan franse
+- WS-0082 - astwonomi - https://en.wiktionary.org/wiki/astwonomi - kategori orijin: derive nan franse
+- WS-0083 - asye - https://en.wiktionary.org/wiki/asye - kategori orijin: derive nan franse
+- WS-0084 - atak - https://en.wiktionary.org/wiki/atak - kategori orijin: derive nan franse
+- WS-0085 - atansyon - https://en.wiktionary.org/wiki/atansyon - kategori orijin: derive nan franse
+- WS-0086 - atè - https://en.wiktionary.org/wiki/at%C3%A8 - kategori orijin: derive nan franse
+- WS-0087 - atenn - https://en.wiktionary.org/wiki/atenn - kategori orijin: derive nan franse
+- WS-0088 - atik - https://en.wiktionary.org/wiki/atik - kategori orijin: derive nan franse
+- WS-0089 - atlèt - https://en.wiktionary.org/wiki/atl%C3%A8t - kategori orijin: derive nan franse
+- WS-0090 - atomik - https://en.wiktionary.org/wiki/atomik - kategori orijin: derive nan franse
+- WS-0091 - atrap - https://en.wiktionary.org/wiki/atrap - kategori orijin: derive nan franse
+- WS-0092 - avanse - https://en.wiktionary.org/wiki/avanse - kategori orijin: derive nan franse
+- WS-0093 - avè - https://en.wiktionary.org/wiki/av%C3%A8 - kategori orijin: derive nan franse
+- WS-0094 - avèk - https://en.wiktionary.org/wiki/av%C3%A8k - kategori orijin: derive nan franse
+- WS-0095 - avlà - https://en.wiktionary.org/wiki/avl%C3%A0 - kategori orijin: derive nan franse
+- WS-0096 - avril - https://en.wiktionary.org/wiki/avril - kategori orijin: derive nan franse
+- WS-0097 - avwàn - https://en.wiktionary.org/wiki/avw%C3%A0n - kategori orijin: derive nan franse
+- WS-0098 - avyon - https://en.wiktionary.org/wiki/avyon - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan mwayen franse, derive nan laten
+- WS-0099 - awondisman - https://en.wiktionary.org/wiki/awondisman - kategori orijin: derive nan franse
+- WS-0100 - ayeropò - https://en.wiktionary.org/wiki/ayerop%C3%B2 - kategori orijin: derive nan franse
+- WS-0101 - ayewopò - https://en.wiktionary.org/wiki/ayewop%C3%B2 - orijin pou revizyon
+- WS-0102 - ayè - https://en.wiktionary.org/wiki/ay%C3%A8 - kategori orijin: derive nan franse
+- WS-0103 - ayisyen - https://en.wiktionary.org/wiki/ayisyen - kategori orijin: derive nan franse
+- WS-0104 - Ayiti - https://en.wiktionary.org/wiki/Ayiti - kategori orijin: derive nan tayino
+- WS-0105 - Azi - https://en.wiktionary.org/wiki/Azi - kategori orijin: derive nan franse
+- WS-0106 - azòt - https://en.wiktionary.org/wiki/az%C3%B2t - kategori orijin: derive nan franse
+- WS-0107 - an - https://en.wiktionary.org/wiki/an - kategori orijin: derive nan franse
+- WS-0108 - An nou pa lage! - https://en.wiktionary.org/wiki/An%20nou%20pa%20lage! - orijin pou revizyon
+- WS-0109 - anba - https://en.wiktionary.org/wiki/anba - kategori orijin: derive nan franse
+- WS-0110 - anba bra - https://en.wiktionary.org/wiki/anba%20bra - orijin pou revizyon
+- WS-0111 - anch - https://en.wiktionary.org/wiki/anch - kategori orijin: derive nan franse
+- WS-0112 - andedan - https://en.wiktionary.org/wiki/andedan - kategori orijin: derive nan franse
+- WS-0113 - Andò - https://en.wiktionary.org/wiki/And%C3%B2 - kategori orijin: derive nan franse
+- WS-0114 - andwa - https://en.wiktionary.org/wiki/andwa - kategori orijin: derive nan franse
+- WS-0115 - ane - https://en.wiktionary.org/wiki/ane - kategori orijin: derive nan franse
+- WS-0116 - ang - https://en.wiktionary.org/wiki/ang - kategori orijin: derive nan franse
+- WS-0117 - angle - https://en.wiktionary.org/wiki/angle - kategori orijin: derive nan franse
+- WS-0118 - anglè - https://en.wiktionary.org/wiki/angl%C3%A8 - orijin pou revizyon
+- WS-0119 - animal - https://en.wiktionary.org/wiki/animal - kategori orijin: derive nan franse, derive nan laten
+- WS-0120 - anivèsè - https://en.wiktionary.org/wiki/aniv%C3%A8s%C3%A8 - kategori orijin: derive nan franse
+- WS-0121 - anjeneral - https://en.wiktionary.org/wiki/anjeneral - kategori orijin: derive nan franse
+- WS-0122 - ankò - https://en.wiktionary.org/wiki/ank%C3%B2 - kategori orijin: derive nan franse
+- WS-0123 - ankouraje - https://en.wiktionary.org/wiki/ankouraje - kategori orijin: derive nan franse
+- WS-0124 - anlè - https://en.wiktionary.org/wiki/anl%C3%A8 - kategori orijin: derive nan franse
+- WS-0125 - anmenmtan - https://en.wiktionary.org/wiki/anmenmtan - kategori orijin: derive nan franse
+- WS-0126 - ann - https://en.wiktionary.org/wiki/ann - kategori orijin: derive nan franse
+- WS-0127 - annou - https://en.wiktionary.org/wiki/annou - kategori orijin: derive nan franse
+- WS-0128 - anonse - https://en.wiktionary.org/wiki/anonse - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan laten
+- WS-0129 - anpeche - https://en.wiktionary.org/wiki/anpeche - kategori orijin: derive nan franse
+- WS-0130 - anperè - https://en.wiktionary.org/wiki/anper%C3%A8 - kategori orijin: derive nan franse
+- WS-0131 - anpil - https://en.wiktionary.org/wiki/anpil - kategori orijin: derive nan franse
+- WS-0132 - anpitasyon - https://en.wiktionary.org/wiki/anpitasyon - kategori orijin: derive nan franse
+- WS-0133 - anplwaye - https://en.wiktionary.org/wiki/anplwaye - kategori orijin: derive nan franse
+- WS-0134 - anpwazònman - https://en.wiktionary.org/wiki/anpwaz%C3%B2nman - kategori orijin: derive nan franse
+- WS-0135 - anpàn - https://en.wiktionary.org/wiki/anp%C3%A0n - kategori orijin: derive nan franse
+- WS-0136 - anrejistre - https://en.wiktionary.org/wiki/anrejistre - kategori orijin: derive nan franse
+- WS-0137 - anrejistreman - https://en.wiktionary.org/wiki/anrejistreman - kategori orijin: derive nan franse
+- WS-0138 - ansanm - https://en.wiktionary.org/wiki/ansanm - kategori orijin: derive nan franse
+- WS-0139 - ansèkle - https://en.wiktionary.org/wiki/ans%C3%A8kle - kategori orijin: derive nan franse
+- WS-0140 - ansent - https://en.wiktionary.org/wiki/ansent - kategori orijin: derive nan franse
+- WS-0141 - ansiklopedi - https://en.wiktionary.org/wiki/ansiklopedi - kategori orijin: derive nan franse, derive nan grèk ansyen
+- WS-0142 - ant - https://en.wiktionary.org/wiki/ant - kategori orijin: derive nan franse
+- WS-0143 - Antatik - https://en.wiktionary.org/wiki/Antatik - kategori orijin: derive nan franse
+- WS-0144 - Antiy - https://en.wiktionary.org/wiki/Antiy - orijin pou revizyon
+- WS-0145 - antiyanite - https://en.wiktionary.org/wiki/antiyanite - kategori orijin: derive nan franse
+- WS-0146 - antiyè - https://en.wiktionary.org/wiki/antiy%C3%A8 - kategori orijin: derive nan franse
+- WS-0147 - antre - https://en.wiktionary.org/wiki/antre - kategori orijin: derive nan franse
+- WS-0148 - anvan - https://en.wiktionary.org/wiki/anvan - kategori orijin: derive nan franse
+- WS-0149 - anviwònman - https://en.wiktionary.org/wiki/anviw%C3%B2nman - kategori orijin: derive nan franse
+- WS-0150 - anvwaye - https://en.wiktionary.org/wiki/anvwaye - orijin pou revizyon
+- WS-0151 - anyen - https://en.wiktionary.org/wiki/anyen - kategori orijin: derive nan franse
+- WS-0152 - ba - https://en.wiktionary.org/wiki/ba - orijin pou revizyon
+- WS-0153 - bab - https://en.wiktionary.org/wiki/bab - kategori orijin: derive nan franse
+- WS-0154 - babadyen - https://en.wiktionary.org/wiki/babadyen - kategori orijin: derive nan franse
+- WS-0155 - badji - https://en.wiktionary.org/wiki/badji - orijin pou revizyon
+- WS-0156 - bag - https://en.wiktionary.org/wiki/bag - kategori orijin: derive nan franse
+- WS-0157 - bagage - https://en.wiktionary.org/wiki/bagage - kategori orijin: derive nan franse
+- WS-0158 - bagay - https://en.wiktionary.org/wiki/bagay - kategori orijin: derive nan franse
+- WS-0159 - bak - https://en.wiktionary.org/wiki/bak - kategori orijin: derive nan franse
+- WS-0160 - bal - https://en.wiktionary.org/wiki/bal - kategori orijin: derive nan franse
+- WS-0161 - bale - https://en.wiktionary.org/wiki/bale - kategori orijin: derive nan franse
+- WS-0162 - balèn - https://en.wiktionary.org/wiki/bal%C3%A8n - kategori orijin: derive nan franse
+- WS-0163 - balkon - https://en.wiktionary.org/wiki/balkon - kategori orijin: derive nan franse
+- WS-0164 - bat - https://en.wiktionary.org/wiki/bat - kategori orijin: derive nan franse
+- WS-0165 - batèm - https://en.wiktionary.org/wiki/bat%C3%A8m - kategori orijin: derive nan franse
+- WS-0166 - batiman - https://en.wiktionary.org/wiki/batiman - kategori orijin: derive nan franse
+- WS-0167 - bato - https://en.wiktionary.org/wiki/bato - kategori orijin: derive nan franse
+- WS-0168 - baton - https://en.wiktionary.org/wiki/baton - kategori orijin: derive nan franse
+- WS-0169 - bay - https://en.wiktionary.org/wiki/bay - kategori orijin: derive nan franse
+- WS-0170 - bayakou - https://en.wiktionary.org/wiki/bayakou - kategori orijin: derive nan franse
+- WS-0171 - baye - https://en.wiktionary.org/wiki/baye - kategori orijin: derive nan franse
+- WS-0172 - baze - https://en.wiktionary.org/wiki/baze - kategori orijin: derive nan franse
+- WS-0173 - ban - https://en.wiktionary.org/wiki/ban - orijin pou revizyon
+- WS-0174 - Bangladèch - https://en.wiktionary.org/wiki/Banglad%C3%A8ch - orijin pou revizyon
+- WS-0175 - bann - https://en.wiktionary.org/wiki/bann - kategori orijin: derive nan franse
+- WS-0176 - bann bèt - https://en.wiktionary.org/wiki/bann%20b%C3%A8t - kategori orijin: derive nan franse
+- WS-0177 - banza - https://en.wiktionary.org/wiki/banza - orijin pou revizyon
+- WS-0178 - bebe - https://en.wiktionary.org/wiki/bebe - kategori orijin: derive nan franse
+- WS-0179 - Beliz - https://en.wiktionary.org/wiki/Beliz - kategori orijin: derive nan angle, derive nan panyòl
+- WS-0180 - Belizyen - https://en.wiktionary.org/wiki/Belizyen - kategori orijin: derive nan franse
+- WS-0181 - bese - https://en.wiktionary.org/wiki/bese - kategori orijin: derive nan franse
+- WS-0182 - betiz - https://en.wiktionary.org/wiki/betiz - kategori orijin: derive nan franse
+- WS-0183 - bezig - https://en.wiktionary.org/wiki/bezig - kategori orijin: derive nan franse
+- WS-0184 - bezwen - https://en.wiktionary.org/wiki/bezwen - kategori orijin: derive nan franse
+- WS-0185 - bè - https://en.wiktionary.org/wiki/b%C3%A8 - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan mwayen franse, derive nan laten, derive nan grèk ansyen
+- WS-0186 - bèbè - https://en.wiktionary.org/wiki/b%C3%A8b%C3%A8 - orijin pou revizyon
+- WS-0187 - bèf - https://en.wiktionary.org/wiki/b%C3%A8f - kategori orijin: derive nan franse
+- WS-0188 - bèl - https://en.wiktionary.org/wiki/b%C3%A8l - kategori orijin: derive nan franse
+- WS-0189 - bèlfi - https://en.wiktionary.org/wiki/b%C3%A8lfi - kategori orijin: derive nan franse
+- WS-0190 - bèlmè - https://en.wiktionary.org/wiki/b%C3%A8lm%C3%A8 - kategori orijin: derive nan franse
+- WS-0191 - bèso - https://en.wiktionary.org/wiki/b%C3%A8so - kategori orijin: derive nan franse
+- WS-0192 - bèt - https://en.wiktionary.org/wiki/b%C3%A8t - kategori orijin: derive nan franse
+- WS-0193 - bilding - https://en.wiktionary.org/wiki/bilding - kategori orijin: derive nan angle
+- WS-0194 - bileng - https://en.wiktionary.org/wiki/bileng - kategori orijin: derive nan franse
+- WS-0195 - bilten vòt - https://en.wiktionary.org/wiki/bilten%20v%C3%B2t - kategori orijin: derive nan franse
+- WS-0196 - bisiklèt - https://en.wiktionary.org/wiki/bisikl%C3%A8t - kategori orijin: derive nan franse
+- WS-0197 - bisoin - https://en.wiktionary.org/wiki/bisoin - kategori orijin: derive nan franse
+- WS-0198 - bivèt - https://en.wiktionary.org/wiki/biv%C3%A8t - kategori orijin: derive nan franse
+- WS-0199 - biyografi - https://en.wiktionary.org/wiki/biyografi - kategori orijin: derive nan franse
+- WS-0200 - biznis - https://en.wiktionary.org/wiki/biznis - kategori orijin: derive nan angle
+- WS-0201 - blan - https://en.wiktionary.org/wiki/blan - kategori orijin: derive nan franse
+- WS-0202 - blanch - https://en.wiktionary.org/wiki/blanch - kategori orijin: derive nan franse
+- WS-0203 - ble - https://en.wiktionary.org/wiki/ble - kategori orijin: derive nan franse
+- WS-0204 - blese - https://en.wiktionary.org/wiki/blese - kategori orijin: derive nan franse
+- WS-0205 - blesi - https://en.wiktionary.org/wiki/blesi - kategori orijin: derive nan franse
+- WS-0206 - bliye - https://en.wiktionary.org/wiki/bliye - kategori orijin: derive nan franse
+- WS-0207 - bobin - https://en.wiktionary.org/wiki/bobin - kategori orijin: derive nan franse
+- WS-0208 - bobo - https://en.wiktionary.org/wiki/bobo - orijin pou revizyon
+- WS-0209 - bobota - https://en.wiktionary.org/wiki/bobota - orijin pou revizyon
+- WS-0210 - bofis - https://en.wiktionary.org/wiki/bofis - kategori orijin: derive nan franse
+- WS-0211 - boir - https://en.wiktionary.org/wiki/boir - kategori orijin: derive nan franse
+- WS-0212 - bokal - https://en.wiktionary.org/wiki/bokal - kategori orijin: derive nan franse
+- WS-0213 - bokit - https://en.wiktionary.org/wiki/bokit - kategori orijin: derive nan angle
+- WS-0214 - bò - https://en.wiktionary.org/wiki/b%C3%B2 - kategori orijin: derive nan franse
+- WS-0215 - bòdi - https://en.wiktionary.org/wiki/b%C3%B2di - kategori orijin: derive nan franse
+- WS-0216 - bòdmè - https://en.wiktionary.org/wiki/b%C3%B2dm%C3%A8 - kategori orijin: derive nan franse
+- WS-0217 - bòkò - https://en.wiktionary.org/wiki/b%C3%B2k%C3%B2 - kategori orijin: derive nan fon
+- WS-0218 - bòpè - https://en.wiktionary.org/wiki/b%C3%B2p%C3%A8 - kategori orijin: derive nan franse
+- WS-0219 - bon - https://en.wiktionary.org/wiki/bon - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan mwayen franse, derive nan laten
+- WS-0220 - bon Dieu - https://en.wiktionary.org/wiki/bon%20Dieu - kategori orijin: derive nan franse
+- WS-0221 - Bondye - https://en.wiktionary.org/wiki/Bondye - kategori orijin: derive nan franse
+- WS-0222 - bonjou - https://en.wiktionary.org/wiki/bonjou - kategori orijin: derive nan franse
+- WS-0223 - bonnanj - https://en.wiktionary.org/wiki/bonnanj - kategori orijin: derive nan franse
+- WS-0224 - bonswa - https://en.wiktionary.org/wiki/bonswa - kategori orijin: derive nan franse
+- WS-0225 - bouch - https://en.wiktionary.org/wiki/bouch - kategori orijin: derive nan franse
+- WS-0226 - boulanje - https://en.wiktionary.org/wiki/boulanje - kategori orijin: derive nan franse
+- WS-0227 - boulanjri - https://en.wiktionary.org/wiki/boulanjri - kategori orijin: derive nan franse
+- WS-0228 - boule - https://en.wiktionary.org/wiki/boule - kategori orijin: derive nan franse
+- WS-0229 - boulon - https://en.wiktionary.org/wiki/boulon - kategori orijin: derive nan franse
+- WS-0230 - boutèy - https://en.wiktionary.org/wiki/bout%C3%A8y - kategori orijin: derive nan franse
+- WS-0231 - bouyon - https://en.wiktionary.org/wiki/bouyon - kategori orijin: derive nan franse
+- WS-0232 - bounda - https://en.wiktionary.org/wiki/bounda - kategori orijin: derive nan pòtigè
+- WS-0233 - bra - https://en.wiktionary.org/wiki/bra - kategori orijin: derive nan franse
+- WS-0234 - brav - https://en.wiktionary.org/wiki/brav - kategori orijin: derive nan franse
+- WS-0235 - branch - https://en.wiktionary.org/wiki/branch - kategori orijin: derive nan franse
+- WS-0236 - Brezil - https://en.wiktionary.org/wiki/Brezil - orijin pou revizyon
+- WS-0237 - bwa - https://en.wiktionary.org/wiki/bwa - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan mwayen franse
+- WS-0238 - bwason - https://en.wiktionary.org/wiki/bwason - kategori orijin: derive nan franse
+- WS-0239 - bwat - https://en.wiktionary.org/wiki/bwat - kategori orijin: derive nan franse
+- WS-0240 - bwè - https://en.wiktionary.org/wiki/bw%C3%A8 - kategori orijin: derive nan franse
+- WS-0241 - bwèt - https://en.wiktionary.org/wiki/bw%C3%A8t - kategori orijin: derive nan franse
+- WS-0242 - bwokoli - https://en.wiktionary.org/wiki/bwokoli - kategori orijin: derive nan franse
+- WS-0243 - byè - https://en.wiktionary.org/wiki/by%C3%A8 - kategori orijin: derive nan franse
+- WS-0244 - byen - https://en.wiktionary.org/wiki/byen - kategori orijin: derive nan franse
+- WS-0245 - byennèt - https://en.wiktionary.org/wiki/byenn%C3%A8t - kategori orijin: derive nan franse
+- WS-0246 - byenveni - https://en.wiktionary.org/wiki/byenveni - orijin pou revizyon
+- WS-0247 - byenvini - https://en.wiktionary.org/wiki/byenvini - kategori orijin: derive nan franse, mo konpoze
+- WS-0248 - caba - https://en.wiktionary.org/wiki/caba - kategori orijin: derive nan panyòl
+- WS-0249 - cabane - https://en.wiktionary.org/wiki/cabane - kategori orijin: derive nan franse
+- WS-0250 - capable - https://en.wiktionary.org/wiki/capable - kategori orijin: derive nan franse
+- WS-0251 - cassé - https://en.wiktionary.org/wiki/cass%C3%A9 - kategori orijin: derive nan franse
+- WS-0252 - caze - https://en.wiktionary.org/wiki/caze - kategori orijin: derive nan franse
+- WS-0253 - comben - https://en.wiktionary.org/wiki/comben - kategori orijin: derive nan franse
+- WS-0254 - commencé - https://en.wiktionary.org/wiki/commenc%C3%A9 - kategori orijin: derive nan franse
+- WS-0255 - comment vou porté - https://en.wiktionary.org/wiki/comment%20vou%20port%C3%A9 - orijin pou revizyon
+- WS-0256 - coné - https://en.wiktionary.org/wiki/con%C3%A9 - kategori orijin: derive nan franse
+- WS-0257 - crére - https://en.wiktionary.org/wiki/cr%C3%A9re - kategori orijin: derive nan franse
+- WS-0258 - chabon - https://en.wiktionary.org/wiki/chabon - kategori orijin: derive nan franse
+- WS-0259 - chache - https://en.wiktionary.org/wiki/chache - kategori orijin: derive nan franse
+- WS-0260 - chadèk - https://en.wiktionary.org/wiki/chad%C3%A8k - kategori orijin: derive nan angle
+- WS-0261 - chaje - https://en.wiktionary.org/wiki/chaje - kategori orijin: derive nan franse
+- WS-0262 - chak - https://en.wiktionary.org/wiki/chak - kategori orijin: derive nan franse
+- WS-0263 - chalè - https://en.wiktionary.org/wiki/chal%C3%A8 - kategori orijin: derive nan franse
+- WS-0264 - chamo - https://en.wiktionary.org/wiki/chamo - kategori orijin: derive nan franse
+- WS-0265 - chape - https://en.wiktionary.org/wiki/chape - kategori orijin: derive nan franse
+- WS-0266 - chat - https://en.wiktionary.org/wiki/chat - kategori orijin: derive nan franse
+- WS-0267 - chat kay - https://en.wiktionary.org/wiki/chat%20kay - orijin pou revizyon
+- WS-0268 - chat mawon - https://en.wiktionary.org/wiki/chat%20mawon - orijin pou revizyon
+- WS-0269 - chanje - https://en.wiktionary.org/wiki/chanje - kategori orijin: derive nan franse
+- WS-0270 - chanjman - https://en.wiktionary.org/wiki/chanjman - kategori orijin: derive nan franse
+- WS-0271 - chanm - https://en.wiktionary.org/wiki/chanm - kategori orijin: derive nan franse
+- WS-0272 - chanmakouche - https://en.wiktionary.org/wiki/chanmakouche - kategori orijin: derive nan franse
+- WS-0273 - chante - https://en.wiktionary.org/wiki/chante - kategori orijin: derive nan franse
+- WS-0274 - chemen - https://en.wiktionary.org/wiki/chemen - kategori orijin: derive nan franse
+- WS-0275 - chemiz - https://en.wiktionary.org/wiki/chemiz - kategori orijin: derive nan franse
+- WS-0276 - cheve - https://en.wiktionary.org/wiki/cheve - kategori orijin: derive nan franse
+- WS-0277 - chè - https://en.wiktionary.org/wiki/ch%C3%A8 - kategori orijin: derive nan franse
+- WS-0278 - chèf - https://en.wiktionary.org/wiki/ch%C3%A8f - kategori orijin: derive nan franse
+- WS-0279 - chèflye - https://en.wiktionary.org/wiki/ch%C3%A8flye - kategori orijin: derive nan franse
+- WS-0280 - Chèn Lasèl - https://en.wiktionary.org/wiki/Ch%C3%A8n%20Las%C3%A8l - kategori orijin: mo konpoze
+- WS-0281 - chèvrèt - https://en.wiktionary.org/wiki/ch%C3%A8vr%C3%A8t - kategori orijin: derive nan franse
+- WS-0282 - chèz - https://en.wiktionary.org/wiki/ch%C3%A8z - kategori orijin: derive nan franse
+- WS-0283 - chen - https://en.wiktionary.org/wiki/chen - kategori orijin: derive nan franse
+- WS-0284 - chenn - https://en.wiktionary.org/wiki/chenn - kategori orijin: derive nan franse
+- WS-0285 - chimè - https://en.wiktionary.org/wiki/chim%C3%A8 - kategori orijin: derive nan franse
+- WS-0286 - chimi - https://en.wiktionary.org/wiki/chimi - kategori orijin: derive nan franse
+- WS-0287 - chimik - https://en.wiktionary.org/wiki/chimik - kategori orijin: derive nan franse
+- WS-0288 - Chin - https://en.wiktionary.org/wiki/Chin - kategori orijin: derive nan franse
+- WS-0289 - chita - https://en.wiktionary.org/wiki/chita - kategori orijin: derive nan franse
+- WS-0290 - cho - https://en.wiktionary.org/wiki/cho - kategori orijin: derive nan franse
+- WS-0291 - chode - https://en.wiktionary.org/wiki/chode - kategori orijin: derive nan franse
+- WS-0292 - chodyè - https://en.wiktionary.org/wiki/chody%C3%A8 - kategori orijin: derive nan franse
+- WS-0293 - choi - https://en.wiktionary.org/wiki/choi - kategori orijin: derive nan franse
+- WS-0294 - chosèt - https://en.wiktionary.org/wiki/chos%C3%A8t - kategori orijin: derive nan franse
+- WS-0295 - chonje - https://en.wiktionary.org/wiki/chonje - orijin pou revizyon
+- WS-0296 - choual - https://en.wiktionary.org/wiki/choual - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan mwayen franse, derive nan laten
+- WS-0297 - chouk - https://en.wiktionary.org/wiki/chouk - kategori orijin: derive nan ansyen franse
+- WS-0298 - choukèt - https://en.wiktionary.org/wiki/chouk%C3%A8t - orijin pou revizyon
+- WS-0299 - choukètlarouze - https://en.wiktionary.org/wiki/chouk%C3%A8tlarouze - kategori orijin: mo konpoze
+- WS-0300 - chwa - https://en.wiktionary.org/wiki/chwa - kategori orijin: derive nan franse
+- WS-0301 - chwal - https://en.wiktionary.org/wiki/chwal - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan mwayen franse, derive nan laten
+- WS-0302 - chwal bwa - https://en.wiktionary.org/wiki/chwal%20bwa - kategori orijin: derive nan franse
+- WS-0303 - chwazi - https://en.wiktionary.org/wiki/chwazi - kategori orijin: derive nan franse
+- WS-0304 - chyen - https://en.wiktionary.org/wiki/chyen - kategori orijin: derive nan franse
+- WS-0305 - dakò - https://en.wiktionary.org/wiki/dak%C3%B2 - kategori orijin: derive nan franse
+- WS-0306 - dapre - https://en.wiktionary.org/wiki/dapre - kategori orijin: derive nan franse
+- WS-0307 - dayè - https://en.wiktionary.org/wiki/day%C3%A8 - kategori orijin: derive nan franse
+- WS-0308 - Dayiti - https://en.wiktionary.org/wiki/Dayiti - kategori orijin: derive nan franse
+- WS-0309 - dan - https://en.wiktionary.org/wiki/dan - kategori orijin: derive nan franse
+- WS-0310 - danje - https://en.wiktionary.org/wiki/danje - kategori orijin: derive nan franse
+- WS-0311 - danjere - https://en.wiktionary.org/wiki/danjere - kategori orijin: derive nan franse
+- WS-0312 - dans - https://en.wiktionary.org/wiki/dans - kategori orijin: derive nan franse
+- WS-0313 - danse - https://en.wiktionary.org/wiki/danse - kategori orijin: derive nan franse
+- WS-0314 - de - https://en.wiktionary.org/wiki/de - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan mwayen franse, derive nan laten
+- WS-0315 - de sa - https://en.wiktionary.org/wiki/de%20sa - kategori orijin: derive nan franse
+- WS-0316 - debòde - https://en.wiktionary.org/wiki/deb%C3%B2de - kategori orijin: derive nan franse
+- WS-0317 - defann - https://en.wiktionary.org/wiki/defann - kategori orijin: derive nan franse
+- WS-0318 - defans - https://en.wiktionary.org/wiki/defans - kategori orijin: derive nan franse
+- WS-0319 - definisyon - https://en.wiktionary.org/wiki/definisyon - kategori orijin: derive nan franse
+- WS-0320 - dega - https://en.wiktionary.org/wiki/dega - kategori orijin: derive nan franse
+- WS-0321 - deja - https://en.wiktionary.org/wiki/deja - kategori orijin: derive nan franse
+- WS-0322 - dejene - https://en.wiktionary.org/wiki/dejene - kategori orijin: derive nan franse
+- WS-0323 - deklare - https://en.wiktionary.org/wiki/deklare - kategori orijin: derive nan franse
+- WS-0324 - dekonpozisyon - https://en.wiktionary.org/wiki/dekonpozisyon - kategori orijin: derive nan franse
+- WS-0325 - dekouvèt - https://en.wiktionary.org/wiki/dekouv%C3%A8t - kategori orijin: derive nan franse
+- WS-0326 - dekouvri - https://en.wiktionary.org/wiki/dekouvri - kategori orijin: derive nan franse
+- WS-0327 - delivre - https://en.wiktionary.org/wiki/delivre - kategori orijin: derive nan franse
+- WS-0328 - demen - https://en.wiktionary.org/wiki/demen - kategori orijin: derive nan franse
+- WS-0329 - demokrasi - https://en.wiktionary.org/wiki/demokrasi - kategori orijin: derive nan franse
+- WS-0330 - depase - https://en.wiktionary.org/wiki/depase - kategori orijin: derive nan franse
+- WS-0331 - depatman - https://en.wiktionary.org/wiki/depatman - kategori orijin: derive nan franse
+- WS-0332 - depi - https://en.wiktionary.org/wiki/depi - kategori orijin: derive nan franse
+- WS-0333 - depoze - https://en.wiktionary.org/wiki/depoze - kategori orijin: derive nan franse
+- WS-0334 - deranje - https://en.wiktionary.org/wiki/deranje - kategori orijin: derive nan franse
+- WS-0335 - derefize - https://en.wiktionary.org/wiki/derefize - kategori orijin: derive nan franse
+- WS-0336 - desanm - https://en.wiktionary.org/wiki/desanm - kategori orijin: derive nan franse
+- WS-0337 - desann - https://en.wiktionary.org/wiki/desann - kategori orijin: derive nan franse
+- WS-0338 - deside - https://en.wiktionary.org/wiki/deside - kategori orijin: derive nan franse
+- WS-0339 - desizyon - https://en.wiktionary.org/wiki/desizyon - kategori orijin: derive nan franse
+- WS-0340 - detay - https://en.wiktionary.org/wiki/detay - kategori orijin: derive nan franse
+- WS-0341 - deteste - https://en.wiktionary.org/wiki/deteste - kategori orijin: derive nan franse
+- WS-0342 - devan - https://en.wiktionary.org/wiki/devan - kategori orijin: derive nan franse
+- WS-0343 - dezabiye - https://en.wiktionary.org/wiki/dezabiye - kategori orijin: derive nan franse
+- WS-0344 - dezas - https://en.wiktionary.org/wiki/dezas - kategori orijin: derive nan franse
+- WS-0345 - dezobeyi - https://en.wiktionary.org/wiki/dezobeyi - kategori orijin: derive nan franse
+- WS-0346 - dezyèm - https://en.wiktionary.org/wiki/dezy%C3%A8m - kategori orijin: derive nan franse
+- WS-0347 - dènye - https://en.wiktionary.org/wiki/d%C3%A8nye - kategori orijin: derive nan franse
+- WS-0348 - dèy - https://en.wiktionary.org/wiki/d%C3%A8y - kategori orijin: derive nan franse
+- WS-0349 - dèyè - https://en.wiktionary.org/wiki/d%C3%A8y%C3%A8 - kategori orijin: derive nan franse
+- WS-0350 - di - https://en.wiktionary.org/wiki/di - kategori orijin: derive nan franse
+- WS-0351 - diau - https://en.wiktionary.org/wiki/diau - kategori orijin: derive nan franse
+- WS-0352 - dife - https://en.wiktionary.org/wiki/dife - kategori orijin: derive nan franse
+- WS-0353 - diferan - https://en.wiktionary.org/wiki/diferan - kategori orijin: derive nan franse
+- WS-0354 - diferans - https://en.wiktionary.org/wiki/diferans - kategori orijin: derive nan franse
+- WS-0355 - difikilte - https://en.wiktionary.org/wiki/difikilte - kategori orijin: derive nan franse
+- WS-0356 - difisil - https://en.wiktionary.org/wiki/difisil - kategori orijin: derive nan franse
+- WS-0357 - dijiné - https://en.wiktionary.org/wiki/dijin%C3%A9 - kategori orijin: derive nan franse
+- WS-0358 - diksyonè - https://en.wiktionary.org/wiki/diksyon%C3%A8 - kategori orijin: derive nan franse
+- WS-0359 - dimanch - https://en.wiktionary.org/wiki/dimanch - kategori orijin: derive nan franse
+- WS-0360 - dimansyon - https://en.wiktionary.org/wiki/dimansyon - kategori orijin: derive nan franse
+- WS-0361 - dinozò - https://en.wiktionary.org/wiki/dinoz%C3%B2 - kategori orijin: derive nan franse
+- WS-0362 - diplomatik - https://en.wiktionary.org/wiki/diplomatik - kategori orijin: derive nan franse
+- WS-0363 - dir - https://en.wiktionary.org/wiki/dir - kategori orijin: derive nan franse
+- WS-0364 - dirèk - https://en.wiktionary.org/wiki/dir%C3%A8k - kategori orijin: derive nan franse
+- WS-0365 - diri - https://en.wiktionary.org/wiki/diri - kategori orijin: derive nan franse
+- WS-0366 - dirijan - https://en.wiktionary.org/wiki/dirijan - kategori orijin: derive nan franse
+- WS-0367 - dirije - https://en.wiktionary.org/wiki/dirije - kategori orijin: derive nan franse
+- WS-0368 - dis - https://en.wiktionary.org/wiki/dis - kategori orijin: derive nan franse
+- WS-0369 - disèt - https://en.wiktionary.org/wiki/dis%C3%A8t - kategori orijin: derive nan franse
+- WS-0370 - diskisyon - https://en.wiktionary.org/wiki/diskisyon - kategori orijin: derive nan franse
+- WS-0371 - disparèt - https://en.wiktionary.org/wiki/dispar%C3%A8t - kategori orijin: derive nan franse
+- WS-0372 - distans - https://en.wiktionary.org/wiki/distans - kategori orijin: derive nan franse
+- WS-0373 - diven - https://en.wiktionary.org/wiki/diven - kategori orijin: derive nan franse
+- WS-0374 - divize - https://en.wiktionary.org/wiki/divize - kategori orijin: derive nan franse
+- WS-0375 - diznèf - https://en.wiktionary.org/wiki/dizn%C3%A8f - kategori orijin: derive nan franse
+- WS-0376 - dizuit - https://en.wiktionary.org/wiki/dizuit - orijin pou revizyon
+- WS-0377 - djèp - https://en.wiktionary.org/wiki/dj%C3%A8p - kategori orijin: derive nan franse
+- WS-0378 - djòb - https://en.wiktionary.org/wiki/dj%C3%B2b - kategori orijin: derive nan angle
+- WS-0379 - djondjon - https://en.wiktionary.org/wiki/djondjon - orijin pou revizyon
+- WS-0380 - dlo - https://en.wiktionary.org/wiki/dlo - kategori orijin: derive nan franse
+- WS-0381 - dlo (je) - https://en.wiktionary.org/wiki/dlo%20(je) - kategori orijin: derive nan franse
+- WS-0382 - do - https://en.wiktionary.org/wiki/do - kategori orijin: derive nan franse
+- WS-0383 - dofen - https://en.wiktionary.org/wiki/dofen - kategori orijin: derive nan franse
+- WS-0384 - doi - https://en.wiktionary.org/wiki/doi - kategori orijin: derive nan franse
+- WS-0385 - dokiman - https://en.wiktionary.org/wiki/dokiman - kategori orijin: derive nan franse
+- WS-0386 - doktè - https://en.wiktionary.org/wiki/dokt%C3%A8 - kategori orijin: derive nan franse, derive nan laten
+- WS-0387 - dola - https://en.wiktionary.org/wiki/dola - kategori orijin: derive nan angle
+- WS-0388 - dombo - https://en.wiktionary.org/wiki/dombo - orijin pou revizyon
+- WS-0389 - Dominik - https://en.wiktionary.org/wiki/Dominik - kategori orijin: derive nan franse
+- WS-0390 - Dominikani - https://en.wiktionary.org/wiki/Dominikani - orijin pou revizyon
+- WS-0391 - domino - https://en.wiktionary.org/wiki/domino - kategori orijin: derive nan franse
+- WS-0392 - dorad - https://en.wiktionary.org/wiki/dorad - kategori orijin: derive nan franse
+- WS-0393 - dosye - https://en.wiktionary.org/wiki/dosye - kategori orijin: derive nan franse
+- WS-0394 - dòmi - https://en.wiktionary.org/wiki/d%C3%B2mi - kategori orijin: derive nan franse
+- WS-0395 - doukounou - https://en.wiktionary.org/wiki/doukounou - orijin pou revizyon
+- WS-0396 - dourér - https://en.wiktionary.org/wiki/dour%C3%A9r - kategori orijin: derive nan franse
+- WS-0397 - dous - https://en.wiktionary.org/wiki/dous - kategori orijin: derive nan franse
+- WS-0398 - dousman - https://en.wiktionary.org/wiki/dousman - kategori orijin: derive nan franse
+- WS-0399 - douz - https://en.wiktionary.org/wiki/douz - kategori orijin: derive nan franse
+- WS-0400 - douzèn - https://en.wiktionary.org/wiki/douz%C3%A8n - kategori orijin: derive nan franse
+- WS-0401 - doué - https://en.wiktionary.org/wiki/dou%C3%A9 - kategori orijin: derive nan franse
+- WS-0402 - dra - https://en.wiktionary.org/wiki/dra - kategori orijin: derive nan franse
+- WS-0403 - dramatij - https://en.wiktionary.org/wiki/dramatij - kategori orijin: derive nan franse, derive nan grèk ansyen
+- WS-0404 - drapo - https://en.wiktionary.org/wiki/drapo - kategori orijin: derive nan franse
+- WS-0405 - dròg - https://en.wiktionary.org/wiki/dr%C3%B2g - kategori orijin: derive nan franse
+- WS-0406 - droumi - https://en.wiktionary.org/wiki/droumi - kategori orijin: derive nan franse
+- WS-0407 - dwa - https://en.wiktionary.org/wiki/dwa - kategori orijin: derive nan franse
+- WS-0408 - dwe - https://en.wiktionary.org/wiki/dwe - kategori orijin: derive nan franse
+- WS-0409 - dwèt - https://en.wiktionary.org/wiki/dw%C3%A8t - kategori orijin: derive nan franse
+- WS-0410 - dwòg - https://en.wiktionary.org/wiki/dw%C3%B2g - orijin pou revizyon
+- WS-0411 - dyab - https://en.wiktionary.org/wiki/dyab - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan mwayen franse, derive nan grèk ansyen
+- WS-0412 - dyamèt - https://en.wiktionary.org/wiki/dyam%C3%A8t - kategori orijin: derive nan franse
+- WS-0413 - dye - https://en.wiktionary.org/wiki/dye - kategori orijin: derive nan franse
+- WS-0414 - dyosèz - https://en.wiktionary.org/wiki/dyos%C3%A8z - kategori orijin: derive nan franse, derive nan laten, derive nan grèk ansyen
+- WS-0415 - dyòl - https://en.wiktionary.org/wiki/dy%C3%B2l - kategori orijin: derive nan franse
+- WS-0416 - dépende - https://en.wiktionary.org/wiki/d%C3%A9pende - kategori orijin: derive nan franse
+- WS-0417 - echanj - https://en.wiktionary.org/wiki/echanj - kategori orijin: derive nan franse
+- WS-0418 - ede - https://en.wiktionary.org/wiki/ede - kategori orijin: derive nan franse
+- WS-0419 - edikasyon - https://en.wiktionary.org/wiki/edikasyon - kategori orijin: derive nan franse
+- WS-0420 - Edinbo - https://en.wiktionary.org/wiki/Edinbo - orijin pou revizyon
+- WS-0421 - egal - https://en.wiktionary.org/wiki/egal - kategori orijin: derive nan franse
+- WS-0422 - egoyis - https://en.wiktionary.org/wiki/egoyis - kategori orijin: derive nan franse
+- WS-0423 - egzakteman - https://en.wiktionary.org/wiki/egzakteman - kategori orijin: derive nan franse
+- WS-0424 - egzamine - https://en.wiktionary.org/wiki/egzamine - kategori orijin: derive nan franse
+- WS-0425 - egzanp - https://en.wiktionary.org/wiki/egzanp - kategori orijin: derive nan franse
+- WS-0426 - egzèse - https://en.wiktionary.org/wiki/egz%C3%A8se - kategori orijin: derive nan franse
+- WS-0427 - egziste - https://en.wiktionary.org/wiki/egziste - kategori orijin: derive nan franse
+- WS-0428 - ekip - https://en.wiktionary.org/wiki/ekip - kategori orijin: derive nan franse
+- WS-0429 - ekofeminis - https://en.wiktionary.org/wiki/ekofeminis - orijin pou revizyon
+- WS-0430 - Ekòs - https://en.wiktionary.org/wiki/Ek%C3%B2s - kategori orijin: derive nan franse
+- WS-0431 - ekonomi - https://en.wiktionary.org/wiki/ekonomi - kategori orijin: derive nan franse
+- WS-0432 - ekri - https://en.wiktionary.org/wiki/ekri - kategori orijin: derive nan franse
+- WS-0433 - ekriven - https://en.wiktionary.org/wiki/ekriven - kategori orijin: derive nan franse
+- WS-0434 - ekselan - https://en.wiktionary.org/wiki/ekselan - kategori orijin: derive nan franse
+- WS-0435 - eksperyans - https://en.wiktionary.org/wiki/eksperyans - kategori orijin: derive nan franse
+- WS-0436 - eksplike - https://en.wiktionary.org/wiki/eksplike - kategori orijin: derive nan franse
+- WS-0437 - ekstrèm - https://en.wiktionary.org/wiki/ekstr%C3%A8m - kategori orijin: derive nan franse
+- WS-0438 - ekstrèmman - https://en.wiktionary.org/wiki/ekstr%C3%A8mman - orijin pou revizyon
+- WS-0439 - elefan - https://en.wiktionary.org/wiki/elefan - kategori orijin: derive nan franse
+- WS-0440 - elektrisite - https://en.wiktionary.org/wiki/elektrisite - kategori orijin: derive nan franse
+- WS-0441 - eleman chimik - https://en.wiktionary.org/wiki/eleman%20chimik - kategori orijin: derive nan franse
+- WS-0442 - elòj - https://en.wiktionary.org/wiki/el%C3%B2j - kategori orijin: derive nan franse
+- WS-0443 - elyòm - https://en.wiktionary.org/wiki/ely%C3%B2m - kategori orijin: derive nan franse
+- WS-0444 - emèt - https://en.wiktionary.org/wiki/em%C3%A8t - kategori orijin: derive nan franse
+- WS-0445 - emigre - https://en.wiktionary.org/wiki/emigre - kategori orijin: derive nan franse
+- WS-0446 - epesè - https://en.wiktionary.org/wiki/epes%C3%A8 - kategori orijin: derive nan franse
+- WS-0447 - epè - https://en.wiktionary.org/wiki/ep%C3%A8 - kategori orijin: derive nan franse
+- WS-0448 - epis - https://en.wiktionary.org/wiki/epis - kategori orijin: derive nan franse
+- WS-0449 - eple - https://en.wiktionary.org/wiki/eple - kategori orijin: derive nan franse
+- WS-0450 - eponj - https://en.wiktionary.org/wiki/eponj - kategori orijin: derive nan franse
+- WS-0451 - eprèv - https://en.wiktionary.org/wiki/epr%C3%A8v - kategori orijin: derive nan franse
+- WS-0452 - erè - https://en.wiktionary.org/wiki/er%C3%A8 - kategori orijin: derive nan franse
+- WS-0453 - erite - https://en.wiktionary.org/wiki/erite - kategori orijin: derive nan franse
+- WS-0454 - eseye - https://en.wiktionary.org/wiki/eseye - kategori orijin: derive nan franse
+- WS-0455 - esè - https://en.wiktionary.org/wiki/es%C3%A8 - kategori orijin: derive nan franse
+- WS-0456 - eskalye - https://en.wiktionary.org/wiki/eskalye - kategori orijin: derive nan franse
+- WS-0457 - eskèlèt - https://en.wiktionary.org/wiki/esk%C3%A8l%C3%A8t - kategori orijin: derive nan franse
+- WS-0458 - esklav - https://en.wiktionary.org/wiki/esklav - kategori orijin: derive nan franse
+- WS-0459 - esklavaj - https://en.wiktionary.org/wiki/esklavaj - kategori orijin: derive nan franse
+- WS-0460 - espadon - https://en.wiktionary.org/wiki/espadon - kategori orijin: derive nan franse
+- WS-0461 - Espay - https://en.wiktionary.org/wiki/Espay - kategori orijin: derive nan franse
+- WS-0462 - espesyal - https://en.wiktionary.org/wiki/espesyal - orijin pou revizyon
+- WS-0463 - espò - https://en.wiktionary.org/wiki/esp%C3%B2 - orijin pou revizyon
+- WS-0464 - estati - https://en.wiktionary.org/wiki/estati - kategori orijin: derive nan franse
+- WS-0465 - Estoni - https://en.wiktionary.org/wiki/Estoni - orijin pou revizyon
+- WS-0466 - eta - https://en.wiktionary.org/wiki/eta - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan laten
+- WS-0467 - etaj - https://en.wiktionary.org/wiki/etaj - kategori orijin: derive nan franse
+- WS-0468 - Etazini - https://en.wiktionary.org/wiki/Etazini - kategori orijin: derive nan franse
+- WS-0469 - ete - https://en.wiktionary.org/wiki/ete - kategori orijin: derive nan franse
+- WS-0470 - etid - https://en.wiktionary.org/wiki/etid - kategori orijin: derive nan franse
+- WS-0471 - etidyan - https://en.wiktionary.org/wiki/etidyan - kategori orijin: derive nan franse
+- WS-0472 - etidye - https://en.wiktionary.org/wiki/etidye - kategori orijin: derive nan franse
+- WS-0473 - etranje - https://en.wiktionary.org/wiki/etranje - kategori orijin: derive nan franse
+- WS-0474 - etranjè - https://en.wiktionary.org/wiki/etranj%C3%A8 - orijin pou revizyon
+- WS-0475 - evèk - https://en.wiktionary.org/wiki/ev%C3%A8k - kategori orijin: derive nan franse
+- WS-0476 - evènman - https://en.wiktionary.org/wiki/ev%C3%A8nman - kategori orijin: derive nan franse
+- WS-0477 - evite - https://en.wiktionary.org/wiki/evite - kategori orijin: derive nan franse
+- WS-0478 - evye - https://en.wiktionary.org/wiki/evye - kategori orijin: derive nan franse
+- WS-0479 - ewo - https://en.wiktionary.org/wiki/ewo - kategori orijin: derive nan franse
+- WS-0480 - ewopeyen - https://en.wiktionary.org/wiki/ewopeyen - kategori orijin: derive nan franse
+- WS-0481 - Ewòp - https://en.wiktionary.org/wiki/Ew%C3%B2p - kategori orijin: derive nan franse
+- WS-0482 - èd - https://en.wiktionary.org/wiki/%C3%A8d - kategori orijin: derive nan franse
+- WS-0483 - èkondisyone - https://en.wiktionary.org/wiki/%C3%A8kondisyone - kategori orijin: derive nan franse
+- WS-0484 - èske - https://en.wiktionary.org/wiki/%C3%A8ske - kategori orijin: derive nan franse
+- WS-0485 - en - https://en.wiktionary.org/wiki/en - kategori orijin: derive nan franse, derive nan laten
+- WS-0486 - en pile - https://en.wiktionary.org/wiki/en%20pile - kategori orijin: derive nan franse
+- WS-0487 - Ench - https://en.wiktionary.org/wiki/Ench - kategori orijin: derive nan franse, derive nan panyòl
+- WS-0488 - End - https://en.wiktionary.org/wiki/End - kategori orijin: derive nan franse
+- WS-0489 - endepandan - https://en.wiktionary.org/wiki/endepandan - kategori orijin: derive nan franse
+- WS-0490 - endepandans - https://en.wiktionary.org/wiki/endepandans - kategori orijin: derive nan franse
+- WS-0491 - endrét - https://en.wiktionary.org/wiki/endr%C3%A9t - kategori orijin: derive nan franse
+- WS-0492 - endyèn - https://en.wiktionary.org/wiki/endy%C3%A8n - kategori orijin: derive nan franse
+- WS-0493 - endyen - https://en.wiktionary.org/wiki/endyen - kategori orijin: derive nan franse
+- WS-0494 - enèji - https://en.wiktionary.org/wiki/en%C3%A8ji - kategori orijin: derive nan franse, derive nan laten, derive nan grèk ansyen
+- WS-0495 - enfòmasyon - https://en.wiktionary.org/wiki/enf%C3%B2masyon - kategori orijin: derive nan franse
+- WS-0496 - enfòmatik - https://en.wiktionary.org/wiki/enf%C3%B2matik - kategori orijin: derive nan franse
+- WS-0497 - Enndyana - https://en.wiktionary.org/wiki/Enndyana - orijin pou revizyon
+- WS-0498 - enpòtan - https://en.wiktionary.org/wiki/enp%C3%B2tan - kategori orijin: derive nan franse
+- WS-0499 - enpòtans - https://en.wiktionary.org/wiki/enp%C3%B2tans - kategori orijin: derive nan franse
+- WS-0500 - ensèk - https://en.wiktionary.org/wiki/ens%C3%A8k - kategori orijin: derive nan franse
+- WS-0501 - enterese - https://en.wiktionary.org/wiki/enterese - kategori orijin: derive nan franse
+- WS-0502 - enterè - https://en.wiktionary.org/wiki/enter%C3%A8 - kategori orijin: derive nan franse
+- WS-0503 - entènasyonal - https://en.wiktionary.org/wiki/ent%C3%A8nasyonal - kategori orijin: derive nan franse
+- WS-0504 - entènèt - https://en.wiktionary.org/wiki/ent%C3%A8n%C3%A8t - kategori orijin: derive nan angle
+- WS-0505 - envizib - https://en.wiktionary.org/wiki/envizib - kategori orijin: derive nan franse
+- WS-0506 - fabrik - https://en.wiktionary.org/wiki/fabrik - kategori orijin: derive nan franse
+- WS-0507 - fair - https://en.wiktionary.org/wiki/fair - kategori orijin: derive nan franse
+- WS-0508 - fami - https://en.wiktionary.org/wiki/fami - orijin pou revizyon
+- WS-0509 - farizyen - https://en.wiktionary.org/wiki/farizyen - kategori orijin: derive nan franse
+- WS-0510 - fasil - https://en.wiktionary.org/wiki/fasil - kategori orijin: derive nan franse
+- WS-0511 - fason - https://en.wiktionary.org/wiki/fason - kategori orijin: derive nan franse
+- WS-0512 - fatra - https://en.wiktionary.org/wiki/fatra - kategori orijin: derive nan franse
+- WS-0513 - fayit - https://en.wiktionary.org/wiki/fayit - kategori orijin: derive nan franse
+- WS-0514 - fanm - https://en.wiktionary.org/wiki/fanm - kategori orijin: derive nan franse
+- WS-0515 - fanmi - https://en.wiktionary.org/wiki/fanmi - kategori orijin: derive nan franse
+- WS-0516 - federasyon - https://en.wiktionary.org/wiki/federasyon - kategori orijin: derive nan franse
+- WS-0517 - feminis - https://en.wiktionary.org/wiki/feminis - kategori orijin: derive nan franse
+- WS-0518 - fevriye - https://en.wiktionary.org/wiki/fevriye - kategori orijin: derive nan franse
+- WS-0519 - feyodal - https://en.wiktionary.org/wiki/feyodal - kategori orijin: derive nan franse
+- WS-0520 - fè - https://en.wiktionary.org/wiki/f%C3%A8 - kategori orijin: derive nan franse
+- WS-0521 - fè maryaj - https://en.wiktionary.org/wiki/f%C3%A8%20maryaj - kategori orijin: derive nan franse
+- WS-0522 - fè nwa - https://en.wiktionary.org/wiki/f%C3%A8%20nwa - kategori orijin: derive nan franse
+- WS-0523 - fèb - https://en.wiktionary.org/wiki/f%C3%A8b - kategori orijin: derive nan franse
+- WS-0524 - fèmen - https://en.wiktionary.org/wiki/f%C3%A8men - kategori orijin: derive nan franse
+- WS-0525 - fèt - https://en.wiktionary.org/wiki/f%C3%A8t - kategori orijin: derive nan franse
+- WS-0526 - fèy - https://en.wiktionary.org/wiki/f%C3%A8y - kategori orijin: derive nan franse
+- WS-0527 - fenèt - https://en.wiktionary.org/wiki/fen%C3%A8t - kategori orijin: derive nan franse
+- WS-0528 - Fenlann - https://en.wiktionary.org/wiki/Fenlann - kategori orijin: derive nan franse
+- WS-0529 - fenomèn - https://en.wiktionary.org/wiki/fenom%C3%A8n - kategori orijin: derive nan franse, derive nan grèk ansyen
+- WS-0530 - fi - https://en.wiktionary.org/wiki/fi - kategori orijin: derive nan franse
+- WS-0531 - fichye - https://en.wiktionary.org/wiki/fichye - kategori orijin: derive nan franse
+- WS-0532 - fig - https://en.wiktionary.org/wiki/fig - kategori orijin: derive nan franse
+- WS-0533 - figi - https://en.wiktionary.org/wiki/figi - kategori orijin: derive nan franse
+- WS-0534 - filozofi - https://en.wiktionary.org/wiki/filozofi - kategori orijin: derive nan franse
+- WS-0535 - filozòf - https://en.wiktionary.org/wiki/filoz%C3%B2f - kategori orijin: derive nan franse
+- WS-0536 - fim - https://en.wiktionary.org/wiki/fim - kategori orijin: derive nan angle
+- WS-0537 - fimye - https://en.wiktionary.org/wiki/fimye - kategori orijin: derive nan franse
+- WS-0538 - final - https://en.wiktionary.org/wiki/final - kategori orijin: derive nan franse
+- WS-0539 - fini - https://en.wiktionary.org/wiki/fini - kategori orijin: derive nan franse
+- WS-0540 - finwa - https://en.wiktionary.org/wiki/finwa - kategori orijin: derive nan franse
+- WS-0541 - fisi - https://en.wiktionary.org/wiki/fisi - kategori orijin: derive nan franse
+- WS-0542 - fisil - https://en.wiktionary.org/wiki/fisil - kategori orijin: derive nan franse
+- WS-0543 - fizi - https://en.wiktionary.org/wiki/fizi - kategori orijin: derive nan franse
+- WS-0544 - fizik - https://en.wiktionary.org/wiki/fizik - kategori orijin: derive nan franse
+- WS-0545 - flanm - https://en.wiktionary.org/wiki/flanm - kategori orijin: derive nan franse
+- WS-0546 - flann - https://en.wiktionary.org/wiki/flann - orijin pou revizyon
+- WS-0547 - flannen - https://en.wiktionary.org/wiki/flannen - kategori orijin: derive nan franse
+- WS-0548 - flè - https://en.wiktionary.org/wiki/fl%C3%A8 - kategori orijin: derive nan franse
+- WS-0549 - Florid - https://en.wiktionary.org/wiki/Florid - kategori orijin: derive nan franse, derive nan panyòl
+- WS-0550 - fobou - https://en.wiktionary.org/wiki/fobou - kategori orijin: derive nan franse
+- WS-0551 - foli - https://en.wiktionary.org/wiki/foli - kategori orijin: derive nan franse
+- WS-0552 - forè - https://en.wiktionary.org/wiki/for%C3%A8 - kategori orijin: derive nan franse
+- WS-0553 - fòm - https://en.wiktionary.org/wiki/f%C3%B2m - kategori orijin: derive nan franse
+- WS-0554 - fòme - https://en.wiktionary.org/wiki/f%C3%B2me - kategori orijin: derive nan franse
+- WS-0555 - fòmèlman - https://en.wiktionary.org/wiki/f%C3%B2m%C3%A8lman - kategori orijin: derive nan franse
+- WS-0556 - fòs - https://en.wiktionary.org/wiki/f%C3%B2s - kategori orijin: derive nan franse
+- WS-0557 - fon - https://en.wiktionary.org/wiki/fon - kategori orijin: derive nan franse
+- WS-0558 - fonèm - https://en.wiktionary.org/wiki/fon%C3%A8m - kategori orijin: derive nan franse
+- WS-0559 - fouchèt - https://en.wiktionary.org/wiki/fouch%C3%A8t - kategori orijin: derive nan franse
+- WS-0560 - foula - https://en.wiktionary.org/wiki/foula - kategori orijin: derive nan franse
+- WS-0561 - foumi - https://en.wiktionary.org/wiki/foumi - kategori orijin: derive nan franse
+- WS-0562 - frape - https://en.wiktionary.org/wiki/frape - kategori orijin: derive nan franse
+- WS-0563 - franbwaz - https://en.wiktionary.org/wiki/franbwaz - kategori orijin: derive nan franse
+- WS-0564 - Frans - https://en.wiktionary.org/wiki/Frans - kategori orijin: derive nan franse
+- WS-0565 - franse - https://en.wiktionary.org/wiki/franse - kategori orijin: derive nan franse
+- WS-0566 - fransè - https://en.wiktionary.org/wiki/frans%C3%A8 - kategori orijin: derive nan franse
+- WS-0567 - frè - https://en.wiktionary.org/wiki/fr%C3%A8 - kategori orijin: derive nan franse
+- WS-0568 - frèz - https://en.wiktionary.org/wiki/fr%C3%A8z - kategori orijin: derive nan franse
+- WS-0569 - frijidè - https://en.wiktionary.org/wiki/frijid%C3%A8 - kategori orijin: derive nan franse, derive nan angle
+- WS-0570 - fwa - https://en.wiktionary.org/wiki/fwa - kategori orijin: derive nan franse
+- WS-0571 - fwi - https://en.wiktionary.org/wiki/fwi - kategori orijin: derive nan franse
+- WS-0572 - fwidmè - https://en.wiktionary.org/wiki/fwidm%C3%A8 - kategori orijin: derive nan franse
+- WS-0573 - fwomaj - https://en.wiktionary.org/wiki/fwomaj - kategori orijin: derive nan franse
+- WS-0574 - fyète - https://en.wiktionary.org/wiki/fy%C3%A8te - kategori orijin: derive nan franse
+- WS-0575 - ga - https://en.wiktionary.org/wiki/ga - kategori orijin: derive nan franse
+- WS-0576 - gad - https://en.wiktionary.org/wiki/gad - kategori orijin: derive nan franse
+- WS-0577 - gade - https://en.wiktionary.org/wiki/gade - kategori orijin: derive nan franse
+- WS-0578 - gadkòt - https://en.wiktionary.org/wiki/gadk%C3%B2t - kategori orijin: derive nan franse, mo konpoze
+- WS-0579 - gadò - https://en.wiktionary.org/wiki/gad%C3%B2 - orijin pou revizyon
+- WS-0580 - gagann - https://en.wiktionary.org/wiki/gagann - kategori orijin: derive nan panyòl
+- WS-0581 - gagné - https://en.wiktionary.org/wiki/gagn%C3%A9 - kategori orijin: derive nan franse
+- WS-0582 - Gal - https://en.wiktionary.org/wiki/Gal - kategori orijin: derive nan franse
+- WS-0583 - galaksi - https://en.wiktionary.org/wiki/galaksi - orijin pou revizyon
+- WS-0584 - galwa - https://en.wiktionary.org/wiki/galwa - kategori orijin: derive nan franse
+- WS-0585 - garaj - https://en.wiktionary.org/wiki/garaj - kategori orijin: derive nan franse
+- WS-0586 - gason - https://en.wiktionary.org/wiki/gason - kategori orijin: derive nan franse
+- WS-0587 - gaspiye - https://en.wiktionary.org/wiki/gaspiye - kategori orijin: derive nan franse
+- WS-0588 - gate - https://en.wiktionary.org/wiki/gate - kategori orijin: derive nan franse
+- WS-0589 - gato - https://en.wiktionary.org/wiki/gato - kategori orijin: derive nan franse
+- WS-0590 - gan - https://en.wiktionary.org/wiki/gan - kategori orijin: derive nan franse
+- WS-0591 - geri - https://en.wiktionary.org/wiki/geri - kategori orijin: derive nan franse
+- WS-0592 - gèp - https://en.wiktionary.org/wiki/g%C3%A8p - kategori orijin: derive nan franse
+- WS-0593 - gen - https://en.wiktionary.org/wiki/gen - orijin pou revizyon
+- WS-0594 - genyen - https://en.wiktionary.org/wiki/genyen - kategori orijin: derive nan franse
+- WS-0595 - gita - https://en.wiktionary.org/wiki/gita - kategori orijin: derive nan franse
+- WS-0596 - Giyàn franse - https://en.wiktionary.org/wiki/Giy%C3%A0n%20franse - kategori orijin: derive nan franse
+- WS-0597 - glas - https://en.wiktionary.org/wiki/glas - kategori orijin: derive nan franse
+- WS-0598 - glase - https://en.wiktionary.org/wiki/glase - kategori orijin: derive nan franse
+- WS-0599 - glason - https://en.wiktionary.org/wiki/glason - kategori orijin: derive nan franse
+- WS-0600 - glo - https://en.wiktionary.org/wiki/glo - orijin pou revizyon
+- WS-0601 - glouglou - https://en.wiktionary.org/wiki/glouglou - orijin pou revizyon
+- WS-0602 - goche - https://en.wiktionary.org/wiki/goche - kategori orijin: derive nan franse
+- WS-0603 - gòj - https://en.wiktionary.org/wiki/g%C3%B2j - kategori orijin: derive nan franse
+- WS-0604 - Gonayiv - https://en.wiktionary.org/wiki/Gonayiv - kategori orijin: derive nan franse, derive nan tayino
+- WS-0605 - gonbo - https://en.wiktionary.org/wiki/gonbo - orijin pou revizyon
+- WS-0606 - gou - https://en.wiktionary.org/wiki/gou - kategori orijin: derive nan franse
+- WS-0607 - goud - https://en.wiktionary.org/wiki/goud - kategori orijin: derive nan franse, derive nan panyòl
+- WS-0608 - goumenter - https://en.wiktionary.org/wiki/goumenter - kategori orijin: derive nan franse
+- WS-0609 - gout - https://en.wiktionary.org/wiki/gout - kategori orijin: derive nan franse
+- WS-0610 - gouvène - https://en.wiktionary.org/wiki/gouv%C3%A8ne - kategori orijin: derive nan franse
+- WS-0611 - gouvènman - https://en.wiktionary.org/wiki/gouv%C3%A8nman - kategori orijin: derive nan franse
+- WS-0612 - gra - https://en.wiktionary.org/wiki/gra - kategori orijin: derive nan franse
+- WS-0613 - grav - https://en.wiktionary.org/wiki/grav - kategori orijin: derive nan franse
+- WS-0614 - Grandans - https://en.wiktionary.org/wiki/Grandans - kategori orijin: derive nan franse
+- WS-0615 - grandparan - https://en.wiktionary.org/wiki/grandparan - kategori orijin: derive nan franse
+- WS-0616 - grangou - https://en.wiktionary.org/wiki/grangou - kategori orijin: derive nan franse
+- WS-0617 - Grangwav - https://en.wiktionary.org/wiki/Grangwav - kategori orijin: derive nan franse, derive nan panyòl
+- WS-0618 - granmoun - https://en.wiktionary.org/wiki/granmoun - kategori orijin: mo konpoze
+- WS-0619 - Grann Bretay - https://en.wiktionary.org/wiki/Grann%20Bretay - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan laten
+- WS-0620 - grèv - https://en.wiktionary.org/wiki/gr%C3%A8v - kategori orijin: derive nan franse
+- WS-0621 - Grenad - https://en.wiktionary.org/wiki/Grenad - kategori orijin: derive nan franse, derive nan panyòl
+- WS-0622 - Grenadin - https://en.wiktionary.org/wiki/Grenadin - kategori orijin: derive nan franse, derive nan panyòl
+- WS-0623 - grenn - https://en.wiktionary.org/wiki/grenn - kategori orijin: derive nan franse
+- WS-0624 - grip - https://en.wiktionary.org/wiki/grip - kategori orijin: derive nan franse
+- WS-0625 - griyo - https://en.wiktionary.org/wiki/griyo - orijin pou revizyon
+- WS-0626 - gueté - https://en.wiktionary.org/wiki/guet%C3%A9 - kategori orijin: derive nan franse
+- WS-0627 - Gwadloup - https://en.wiktionary.org/wiki/Gwadloup - kategori orijin: derive nan franse, derive nan panyòl
+- WS-0628 - Gwadloupeyen - https://en.wiktionary.org/wiki/Gwadloupeyen - kategori orijin: derive nan franse
+- WS-0629 - gwo - https://en.wiktionary.org/wiki/gwo - kategori orijin: derive nan franse
+- WS-0630 - Gwo Zantiy - https://en.wiktionary.org/wiki/Gwo%20Zantiy - kategori orijin: mo konpoze
+- WS-0631 - gwoup - https://en.wiktionary.org/wiki/gwoup - kategori orijin: derive nan franse
+- WS-0632 - haimé - https://en.wiktionary.org/wiki/haim%C3%A9 - kategori orijin: derive nan franse
+- WS-0633 - hinder - https://en.wiktionary.org/wiki/hinder - kategori orijin: derive nan franse
+- WS-0634 - idantifye - https://en.wiktionary.org/wiki/idantifye - kategori orijin: derive nan franse
+- WS-0635 - ide - https://en.wiktionary.org/wiki/ide - kategori orijin: derive nan franse
+- WS-0636 - idwojèn - https://en.wiktionary.org/wiki/idwoj%C3%A8n - kategori orijin: derive nan franse
+- WS-0637 - ijans - https://en.wiktionary.org/wiki/ijans - kategori orijin: derive nan franse
+- WS-0638 - il - https://en.wiktionary.org/wiki/il - kategori orijin: derive nan franse
+- WS-0639 - ilandè - https://en.wiktionary.org/wiki/iland%C3%A8 - kategori orijin: derive nan franse
+- WS-0640 - Ilann - https://en.wiktionary.org/wiki/Ilann - kategori orijin: derive nan franse
+- WS-0641 - Ilinwa - https://en.wiktionary.org/wiki/Ilinwa - kategori orijin: derive nan franse
+- WS-0642 - imaj - https://en.wiktionary.org/wiki/imaj - kategori orijin: derive nan franse
+- WS-0643 - imen - https://en.wiktionary.org/wiki/imen - kategori orijin: derive nan franse
+- WS-0644 - imilite - https://en.wiktionary.org/wiki/imilite - kategori orijin: derive nan franse
+- WS-0645 - imilyasyon - https://en.wiktionary.org/wiki/imilyasyon - kategori orijin: derive nan franse
+- WS-0646 - Indiana - https://en.wiktionary.org/wiki/Indiana - kategori orijin: derive nan angle
+- WS-0647 - inifikasyon - https://en.wiktionary.org/wiki/inifikasyon - kategori orijin: derive nan franse
+- WS-0648 - inivèsèl - https://en.wiktionary.org/wiki/iniv%C3%A8s%C3%A8l - kategori orijin: derive nan franse
+- WS-0649 - inivèsite - https://en.wiktionary.org/wiki/iniv%C3%A8site - kategori orijin: derive nan franse
+- WS-0650 - inondasyon - https://en.wiktionary.org/wiki/inondasyon - kategori orijin: derive nan franse
+- WS-0651 - inonde - https://en.wiktionary.org/wiki/inonde - kategori orijin: derive nan franse
+- WS-0652 - ipokrit - https://en.wiktionary.org/wiki/ipokrit - kategori orijin: derive nan franse
+- WS-0653 - Iranis - https://en.wiktionary.org/wiki/Iranis - kategori orijin: derive nan franse
+- WS-0654 - isi - https://en.wiktionary.org/wiki/isi - kategori orijin: derive nan franse
+- WS-0655 - isit - https://en.wiktionary.org/wiki/isit - kategori orijin: derive nan franse
+- WS-0656 - isit la - https://en.wiktionary.org/wiki/isit%20la - kategori orijin: derive nan franse
+- WS-0657 - Ispayola - https://en.wiktionary.org/wiki/Ispayola - kategori orijin: derive nan franse, derive nan panyòl, derive nan laten
+- WS-0658 - istorik - https://en.wiktionary.org/wiki/istorik - kategori orijin: derive nan franse
+- WS-0659 - istwa - https://en.wiktionary.org/wiki/istwa - kategori orijin: derive nan franse
+- WS-0660 - Itali - https://en.wiktionary.org/wiki/Itali - orijin pou revizyon
+- WS-0661 - itil - https://en.wiktionary.org/wiki/itil - kategori orijin: derive nan franse
+- WS-0662 - itilizasyon - https://en.wiktionary.org/wiki/itilizasyon - kategori orijin: derive nan franse
+- WS-0663 - itilizatè - https://en.wiktionary.org/wiki/itilizat%C3%A8 - kategori orijin: derive nan franse
+- WS-0664 - itilize - https://en.wiktionary.org/wiki/itilize - kategori orijin: derive nan franse
+- WS-0665 - iwondèl - https://en.wiktionary.org/wiki/iwond%C3%A8l - kategori orijin: derive nan franse
+- WS-0666 - Izrayèl - https://en.wiktionary.org/wiki/Izray%C3%A8l - kategori orijin: derive nan franse
+- WS-0667 - jabourik - https://en.wiktionary.org/wiki/jabourik - orijin pou revizyon
+- WS-0668 - Jakmèl - https://en.wiktionary.org/wiki/Jakm%C3%A8l - kategori orijin: derive nan franse
+- WS-0669 - jako - https://en.wiktionary.org/wiki/jako - kategori orijin: derive nan franse
+- WS-0670 - jakorepèt - https://en.wiktionary.org/wiki/jakorep%C3%A8t - kategori orijin: mo konpoze
+- WS-0671 - jalou - https://en.wiktionary.org/wiki/jalou - kategori orijin: derive nan franse
+- WS-0672 - jalouzi - https://en.wiktionary.org/wiki/jalouzi - kategori orijin: derive nan franse
+- WS-0673 - Jamayik - https://en.wiktionary.org/wiki/Jamayik - kategori orijin: derive nan franse, derive nan tayino
+- WS-0674 - Japon - https://en.wiktionary.org/wiki/Japon - kategori orijin: derive nan franse
+- WS-0675 - japonè - https://en.wiktionary.org/wiki/japon%C3%A8 - kategori orijin: derive nan franse
+- WS-0676 - jan - https://en.wiktionary.org/wiki/jan - kategori orijin: derive nan franse
+- WS-0677 - janbon - https://en.wiktionary.org/wiki/janbon - kategori orijin: derive nan franse
+- WS-0678 - janm - https://en.wiktionary.org/wiki/janm - kategori orijin: derive nan franse
+- WS-0679 - janvye - https://en.wiktionary.org/wiki/janvye - kategori orijin: derive nan franse
+- WS-0680 - je - https://en.wiktionary.org/wiki/je - kategori orijin: derive nan franse
+- WS-0681 - jedaza - https://en.wiktionary.org/wiki/jedaza - kategori orijin: derive nan franse
+- WS-0682 - jedi - https://en.wiktionary.org/wiki/jedi - kategori orijin: derive nan franse
+- WS-0683 - Jeremi - https://en.wiktionary.org/wiki/Jeremi - kategori orijin: derive nan franse
+- WS-0684 - jete - https://en.wiktionary.org/wiki/jete - kategori orijin: derive nan franse
+- WS-0685 - jewografi - https://en.wiktionary.org/wiki/jewografi - kategori orijin: derive nan franse
+- WS-0686 - Jezi - https://en.wiktionary.org/wiki/Jezi - kategori orijin: derive nan franse
+- WS-0687 - Jezikri - https://en.wiktionary.org/wiki/Jezikri - kategori orijin: derive nan franse
+- WS-0688 - Jezila - https://en.wiktionary.org/wiki/Jezila - kategori orijin: mo konpoze
+- WS-0689 - Jezula - https://en.wiktionary.org/wiki/Jezula - kategori orijin: derive nan franse, mo konpoze
+- WS-0690 - jèn - https://en.wiktionary.org/wiki/j%C3%A8n - kategori orijin: derive nan franse
+- WS-0691 - jen - https://en.wiktionary.org/wiki/jen - kategori orijin: derive nan franse
+- WS-0692 - jeneral - https://en.wiktionary.org/wiki/jeneral - kategori orijin: derive nan franse
+- WS-0693 - jenjanm - https://en.wiktionary.org/wiki/jenjanm - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan grèk ansyen
+- WS-0694 - jenjanm gran-bwa - https://en.wiktionary.org/wiki/jenjanm%20gran-bwa - kategori orijin: mo konpoze
+- WS-0695 - jenou - https://en.wiktionary.org/wiki/jenou - kategori orijin: derive nan franse
+- WS-0696 - ji - https://en.wiktionary.org/wiki/ji - kategori orijin: derive nan franse
+- WS-0697 - jij - https://en.wiktionary.org/wiki/jij - kategori orijin: derive nan franse
+- WS-0698 - jije - https://en.wiktionary.org/wiki/jije - kategori orijin: derive nan franse
+- WS-0699 - jijman - https://en.wiktionary.org/wiki/jijman - kategori orijin: derive nan franse
+- WS-0700 - jimo - https://en.wiktionary.org/wiki/jimo - kategori orijin: derive nan franse
+- WS-0701 - jip - https://en.wiktionary.org/wiki/jip - kategori orijin: derive nan franse
+- WS-0702 - Jipitè - https://en.wiktionary.org/wiki/Jipit%C3%A8 - kategori orijin: derive nan franse
+- WS-0703 - jistis - https://en.wiktionary.org/wiki/jistis - kategori orijin: derive nan franse
+- WS-0704 - jiyè - https://en.wiktionary.org/wiki/jiy%C3%A8 - kategori orijin: derive nan franse
+- WS-0705 - jodi - https://en.wiktionary.org/wiki/jodi - kategori orijin: derive nan franse
+- WS-0706 - jodi a - https://en.wiktionary.org/wiki/jodi%20a - orijin pou revizyon
+- WS-0707 - jordy - https://en.wiktionary.org/wiki/jordy - kategori orijin: derive nan franse
+- WS-0708 - Jòb - https://en.wiktionary.org/wiki/J%C3%B2b - kategori orijin: derive nan franse
+- WS-0709 - jòfi - https://en.wiktionary.org/wiki/j%C3%B2fi - orijin pou revizyon
+- WS-0710 - jòn - https://en.wiktionary.org/wiki/j%C3%B2n - kategori orijin: derive nan franse
+- WS-0711 - jou - https://en.wiktionary.org/wiki/jou - kategori orijin: derive nan franse
+- WS-0712 - jounal - https://en.wiktionary.org/wiki/jounal - kategori orijin: derive nan franse
+- WS-0713 - jounalis - https://en.wiktionary.org/wiki/jounalis - kategori orijin: derive nan franse
+- WS-0714 - jwe - https://en.wiktionary.org/wiki/jwe - kategori orijin: derive nan franse
+- WS-0715 - jwèt - https://en.wiktionary.org/wiki/jw%C3%A8t - kategori orijin: derive nan franse
+- WS-0716 - jwenn - https://en.wiktionary.org/wiki/jwenn - kategori orijin: derive nan franse
+- WS-0717 - jwenti - https://en.wiktionary.org/wiki/jwenti - kategori orijin: derive nan franse
+- WS-0718 - jwi - https://en.wiktionary.org/wiki/jwi - kategori orijin: derive nan franse
+- WS-0719 - jwif - https://en.wiktionary.org/wiki/jwif - kategori orijin: derive nan franse
+- WS-0720 - jwisans - https://en.wiktionary.org/wiki/jwisans - kategori orijin: derive nan franse
+- WS-0721 - ka - https://en.wiktionary.org/wiki/ka - kategori orijin: derive nan franse
+- WS-0722 - kab - https://en.wiktionary.org/wiki/kab - kategori orijin: derive nan franse
+- WS-0723 - kabann - https://en.wiktionary.org/wiki/kabann - kategori orijin: derive nan franse
+- WS-0724 - kabrit - https://en.wiktionary.org/wiki/kabrit - kategori orijin: derive nan franse
+- WS-0725 - kach - https://en.wiktionary.org/wiki/kach - orijin pou revizyon
+- WS-0726 - kache - https://en.wiktionary.org/wiki/kache - kategori orijin: derive nan franse
+- WS-0727 - kadav - https://en.wiktionary.org/wiki/kadav - kategori orijin: derive nan franse
+- WS-0728 - kado - https://en.wiktionary.org/wiki/kado - kategori orijin: derive nan franse
+- WS-0729 - kafe - https://en.wiktionary.org/wiki/kafe - kategori orijin: derive nan franse
+- WS-0730 - kalandriye - https://en.wiktionary.org/wiki/kalandriye - kategori orijin: derive nan franse
+- WS-0731 - kalbende - https://en.wiktionary.org/wiki/kalbende - orijin pou revizyon
+- WS-0732 - kalfou - https://en.wiktionary.org/wiki/kalfou - kategori orijin: derive nan franse
+- WS-0733 - Kalifòni - https://en.wiktionary.org/wiki/Kalif%C3%B2ni - kategori orijin: derive nan franse, derive nan panyòl
+- WS-0734 - kalite - https://en.wiktionary.org/wiki/kalite - kategori orijin: derive nan franse
+- WS-0735 - kalmason - https://en.wiktionary.org/wiki/kalmason - orijin pou revizyon
+- WS-0736 - kamouflaj - https://en.wiktionary.org/wiki/kamouflaj - kategori orijin: derive nan franse
+- WS-0737 - kamyonèt - https://en.wiktionary.org/wiki/kamyon%C3%A8t - kategori orijin: derive nan franse
+- WS-0738 - kap - https://en.wiktionary.org/wiki/kap - orijin pou revizyon
+- WS-0739 - Kap Ayisyen - https://en.wiktionary.org/wiki/Kap%20Ayisyen - orijin pou revizyon
+- WS-0740 - kapab - https://en.wiktionary.org/wiki/kapab - kategori orijin: derive nan franse
+- WS-0741 - kapital - https://en.wiktionary.org/wiki/kapital - kategori orijin: derive nan franse
+- WS-0742 - kapitalis - https://en.wiktionary.org/wiki/kapitalis - kategori orijin: derive nan franse
+- WS-0743 - kapitèn - https://en.wiktionary.org/wiki/kapit%C3%A8n - orijin pou revizyon
+- WS-0744 - kapitile - https://en.wiktionary.org/wiki/kapitile - kategori orijin: derive nan franse
+- WS-0745 - Karayib - https://en.wiktionary.org/wiki/Karayib - kategori orijin: derive nan franse
+- WS-0746 - karayibeyen - https://en.wiktionary.org/wiki/karayibeyen - kategori orijin: derive nan franse
+- WS-0747 - karanklou - https://en.wiktionary.org/wiki/karanklou - orijin pou revizyon
+- WS-0748 - karannde - https://en.wiktionary.org/wiki/karannde - orijin pou revizyon
+- WS-0749 - karant - https://en.wiktionary.org/wiki/karant - kategori orijin: derive nan franse
+- WS-0750 - karanteyen - https://en.wiktionary.org/wiki/karanteyen - orijin pou revizyon
+- WS-0751 - kare - https://en.wiktionary.org/wiki/kare - kategori orijin: derive nan franse
+- WS-0752 - karòt - https://en.wiktionary.org/wiki/kar%C3%B2t - kategori orijin: derive nan franse
+- WS-0753 - kase - https://en.wiktionary.org/wiki/kase - kategori orijin: derive nan franse
+- WS-0754 - kaskad - https://en.wiktionary.org/wiki/kaskad - kategori orijin: derive nan franse
+- WS-0755 - kat - https://en.wiktionary.org/wiki/kat - kategori orijin: derive nan franse
+- WS-0756 - katastwòf - https://en.wiktionary.org/wiki/katastw%C3%B2f - kategori orijin: derive nan franse
+- WS-0757 - kategori - https://en.wiktionary.org/wiki/kategori - kategori orijin: derive nan franse
+- WS-0758 - katòz - https://en.wiktionary.org/wiki/kat%C3%B2z - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan laten
+- WS-0759 - katon - https://en.wiktionary.org/wiki/katon - kategori orijin: derive nan franse
+- WS-0760 - katreven - https://en.wiktionary.org/wiki/katreven - kategori orijin: derive nan franse, mo konpoze
+- WS-0761 - katrevendis - https://en.wiktionary.org/wiki/katrevendis - orijin pou revizyon
+- WS-0762 - katrevendiznèf - https://en.wiktionary.org/wiki/katrevendizn%C3%A8f - orijin pou revizyon
+- WS-0763 - kawòt - https://en.wiktionary.org/wiki/kaw%C3%B2t - kategori orijin: derive nan franse
+- WS-0764 - kay - https://en.wiktionary.org/wiki/kay - kategori orijin: derive nan franse, derive nan panyòl
+- WS-0765 - kay mistè - https://en.wiktionary.org/wiki/kay%20mist%C3%A8 - orijin pou revizyon
+- WS-0766 - Kay Sab - https://en.wiktionary.org/wiki/Kay%20Sab - kategori orijin: mo konpoze
+- WS-0767 - kaz - https://en.wiktionary.org/wiki/kaz - kategori orijin: derive nan franse
+- WS-0768 - kan - https://en.wiktionary.org/wiki/kan - kategori orijin: derive nan franse
+- WS-0769 - Kanada - https://en.wiktionary.org/wiki/Kanada - kategori orijin: derive nan franse
+- WS-0770 - kanape - https://en.wiktionary.org/wiki/kanape - kategori orijin: derive nan franse
+- WS-0771 - kangouwou - https://en.wiktionary.org/wiki/kangouwou - kategori orijin: derive nan franse, derive nan angle
+- WS-0772 - kann - https://en.wiktionary.org/wiki/kann - kategori orijin: derive nan franse
+- WS-0773 - kanna - https://en.wiktionary.org/wiki/kanna - kategori orijin: derive nan franse
+- WS-0774 - kannay - https://en.wiktionary.org/wiki/kannay - kategori orijin: derive nan franse
+- WS-0775 - kannòt - https://en.wiktionary.org/wiki/kann%C3%B2t - kategori orijin: derive nan franse
+- WS-0776 - kanpe - https://en.wiktionary.org/wiki/kanpe - kategori orijin: derive nan franse
+- WS-0777 - kantite - https://en.wiktionary.org/wiki/kantite - kategori orijin: derive nan franse
+- WS-0778 - ke - https://en.wiktionary.org/wiki/ke - kategori orijin: derive nan franse
+- WS-0779 - kesye - https://en.wiktionary.org/wiki/kesye - kategori orijin: derive nan franse
+- WS-0780 - kesyon - https://en.wiktionary.org/wiki/kesyon - kategori orijin: derive nan franse
+- WS-0781 - kè - https://en.wiktionary.org/wiki/k%C3%A8 - kategori orijin: derive nan franse
+- WS-0782 - kèk - https://en.wiktionary.org/wiki/k%C3%A8k - kategori orijin: derive nan franse
+- WS-0783 - kenbe - https://en.wiktionary.org/wiki/kenbe - orijin pou revizyon
+- WS-0784 - kenèp - https://en.wiktionary.org/wiki/ken%C3%A8p - kategori orijin: derive nan tayino
+- WS-0785 - kenz - https://en.wiktionary.org/wiki/kenz - kategori orijin: derive nan franse
+- WS-0786 - ki - https://en.wiktionary.org/wiki/ki - kategori orijin: derive nan franse
+- WS-0787 - ki jan - https://en.wiktionary.org/wiki/ki%20jan - orijin pou revizyon
+- WS-0788 - ki- - https://en.wiktionary.org/wiki/ki- - orijin pou revizyon
+- WS-0789 - Kiba - https://en.wiktionary.org/wiki/Kiba - kategori orijin: derive nan franse, derive nan panyòl, derive nan tayino
+- WS-0790 - Kiben - https://en.wiktionary.org/wiki/Kiben - kategori orijin: derive nan franse
+- WS-0791 - kibò - https://en.wiktionary.org/wiki/kib%C3%B2 - kategori orijin: mo konpoze
+- WS-0792 - kijan - https://en.wiktionary.org/wiki/kijan - orijin pou revizyon
+- WS-0793 - kikote - https://en.wiktionary.org/wiki/kikote - kategori orijin: mo konpoze
+- WS-0794 - kilè - https://en.wiktionary.org/wiki/kil%C3%A8 - kategori orijin: mo konpoze
+- WS-0795 - kilès - https://en.wiktionary.org/wiki/kil%C3%A8s - orijin pou revizyon
+- WS-0796 - kilomèt - https://en.wiktionary.org/wiki/kilom%C3%A8t - kategori orijin: derive nan franse
+- WS-0797 - kilti - https://en.wiktionary.org/wiki/kilti - kategori orijin: derive nan franse
+- WS-0798 - kiltirèl - https://en.wiktionary.org/wiki/kiltir%C3%A8l - kategori orijin: derive nan franse
+- WS-0799 - kimoun - https://en.wiktionary.org/wiki/kimoun - kategori orijin: mo konpoze
+- WS-0800 - Kinstòn - https://en.wiktionary.org/wiki/Kinst%C3%B2n - kategori orijin: derive nan angle
+- WS-0801 - kisa - https://en.wiktionary.org/wiki/kisa - orijin pou revizyon
+- WS-0802 - kite - https://en.wiktionary.org/wiki/kite - kategori orijin: derive nan franse
+- WS-0803 - kiyè - https://en.wiktionary.org/wiki/kiy%C3%A8 - kategori orijin: derive nan franse
+- WS-0804 - kiyès - https://en.wiktionary.org/wiki/kiy%C3%A8s - kategori orijin: derive nan franse
+- WS-0805 - kizin - https://en.wiktionary.org/wiki/kizin - kategori orijin: derive nan franse
+- WS-0806 - klakson - https://en.wiktionary.org/wiki/klakson - kategori orijin: derive nan franse
+- WS-0807 - klas mwayèn - https://en.wiktionary.org/wiki/klas%20mway%C3%A8n - kategori orijin: derive nan franse
+- WS-0808 - kle - https://en.wiktionary.org/wiki/kle - kategori orijin: derive nan franse
+- WS-0809 - kleren - https://en.wiktionary.org/wiki/kleren - kategori orijin: derive nan franse
+- WS-0810 - klinik - https://en.wiktionary.org/wiki/klinik - kategori orijin: derive nan franse
+- WS-0811 - kliyan - https://en.wiktionary.org/wiki/kliyan - kategori orijin: derive nan franse
+- WS-0812 - kliyantèl - https://en.wiktionary.org/wiki/kliyant%C3%A8l - kategori orijin: derive nan franse
+- WS-0813 - kloak - https://en.wiktionary.org/wiki/kloak - kategori orijin: derive nan franse, derive nan laten
+- WS-0814 - klòch - https://en.wiktionary.org/wiki/kl%C3%B2ch - kategori orijin: derive nan franse
+- WS-0815 - klou - https://en.wiktionary.org/wiki/klou - kategori orijin: derive nan franse
+- WS-0816 - kloure - https://en.wiktionary.org/wiki/kloure - kategori orijin: derive nan franse
+- WS-0817 - kochon - https://en.wiktionary.org/wiki/kochon - kategori orijin: derive nan franse
+- WS-0818 - kodenn - https://en.wiktionary.org/wiki/kodenn - kategori orijin: orijin poko klè nan sous la
+- WS-0819 - koken - https://en.wiktionary.org/wiki/koken - kategori orijin: derive nan franse
+- WS-0820 - kokoye - https://en.wiktionary.org/wiki/kokoye - orijin pou revizyon
+- WS-0821 - kolèj - https://en.wiktionary.org/wiki/kol%C3%A8j - kategori orijin: derive nan franse
+- WS-0822 - kolonyalis - https://en.wiktionary.org/wiki/kolonyalis - kategori orijin: derive nan franse
+- WS-0823 - komandan - https://en.wiktionary.org/wiki/komandan - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan mwayen franse, derive nan laten
+- WS-0824 - komandan laplas - https://en.wiktionary.org/wiki/komandan%20laplas - kategori orijin: mo konpoze
+- WS-0825 - komanse - https://en.wiktionary.org/wiki/komanse - kategori orijin: derive nan franse
+- WS-0826 - komès - https://en.wiktionary.org/wiki/kom%C3%A8s - kategori orijin: derive nan franse
+- WS-0827 - komès an detay - https://en.wiktionary.org/wiki/kom%C3%A8s%20an%20detay - orijin pou revizyon
+- WS-0828 - komèsan - https://en.wiktionary.org/wiki/kom%C3%A8san - kategori orijin: derive nan franse
+- WS-0829 - kominote - https://en.wiktionary.org/wiki/kominote - kategori orijin: derive nan franse
+- WS-0830 - Kore - https://en.wiktionary.org/wiki/Kore - kategori orijin: derive nan franse
+- WS-0831 - Kore disid - https://en.wiktionary.org/wiki/Kore%20disid - kategori orijin: derive nan franse
+- WS-0832 - koreyen - https://en.wiktionary.org/wiki/koreyen - kategori orijin: derive nan franse
+- WS-0833 - Kostarika - https://en.wiktionary.org/wiki/Kostarika - kategori orijin: derive nan panyòl
+- WS-0834 - kote - https://en.wiktionary.org/wiki/kote - kategori orijin: derive nan franse
+- WS-0835 - koton - https://en.wiktionary.org/wiki/koton - kategori orijin: derive nan franse
+- WS-0836 - kowosòl - https://en.wiktionary.org/wiki/kowos%C3%B2l - kategori orijin: derive nan franse
+- WS-0837 - kò - https://en.wiktionary.org/wiki/k%C3%B2 - kategori orijin: derive nan franse
+- WS-0838 - kòbèy - https://en.wiktionary.org/wiki/k%C3%B2b%C3%A8y - kategori orijin: derive nan franse
+- WS-0839 - kòk - https://en.wiktionary.org/wiki/k%C3%B2k - kategori orijin: derive nan franse
+- WS-0840 - kòlè - https://en.wiktionary.org/wiki/k%C3%B2l%C3%A8 - kategori orijin: derive nan franse
+- WS-0841 - kòlgat - https://en.wiktionary.org/wiki/k%C3%B2lgat - kategori orijin: derive nan angle
+- WS-0842 - kòm - https://en.wiktionary.org/wiki/k%C3%B2m - kategori orijin: derive nan franse
+- WS-0843 - kòmande - https://en.wiktionary.org/wiki/k%C3%B2mande - kategori orijin: derive nan franse
+- WS-0844 - kòmandè - https://en.wiktionary.org/wiki/k%C3%B2mand%C3%A8 - kategori orijin: derive nan franse
+- WS-0845 - kòmann - https://en.wiktionary.org/wiki/k%C3%B2mann - kategori orijin: derive nan franse
+- WS-0846 - kòmanse - https://en.wiktionary.org/wiki/k%C3%B2manse - kategori orijin: derive nan franse
+- WS-0847 - kòmansman - https://en.wiktionary.org/wiki/k%C3%B2mansman - kategori orijin: derive nan franse
+- WS-0848 - kòmè - https://en.wiktionary.org/wiki/k%C3%B2m%C3%A8 - kategori orijin: derive nan franse, derive nan laten
+- WS-0849 - kòmilfo - https://en.wiktionary.org/wiki/k%C3%B2milfo - kategori orijin: derive nan franse
+- WS-0850 - kòmkidire - https://en.wiktionary.org/wiki/k%C3%B2mkidire - kategori orijin: derive nan franse
+- WS-0851 - kòn - https://en.wiktionary.org/wiki/k%C3%B2n - kategori orijin: derive nan franse
+- WS-0852 - Kòt divwa - https://en.wiktionary.org/wiki/K%C3%B2t%20divwa - kategori orijin: derive nan franse
+- WS-0853 - konba - https://en.wiktionary.org/wiki/konba - kategori orijin: derive nan franse
+- WS-0854 - konbit - https://en.wiktionary.org/wiki/konbit - orijin pou revizyon
+- WS-0855 - konbyen - https://en.wiktionary.org/wiki/konbyen - kategori orijin: derive nan franse
+- WS-0856 - kondi - https://en.wiktionary.org/wiki/kondi - kategori orijin: derive nan franse
+- WS-0857 - kondui - https://en.wiktionary.org/wiki/kondui - kategori orijin: derive nan franse
+- WS-0858 - konesans - https://en.wiktionary.org/wiki/konesans - kategori orijin: derive nan franse
+- WS-0859 - konfyans - https://en.wiktionary.org/wiki/konfyans - kategori orijin: derive nan franse
+- WS-0860 - konkonm - https://en.wiktionary.org/wiki/konkonm - kategori orijin: derive nan franse
+- WS-0861 - konmansman - https://en.wiktionary.org/wiki/konmansman - orijin pou revizyon
+- WS-0862 - konn - https://en.wiktionary.org/wiki/konn - kategori orijin: derive nan franse
+- WS-0863 - konnen - https://en.wiktionary.org/wiki/konnen - kategori orijin: derive nan franse
+- WS-0864 - konpè - https://en.wiktionary.org/wiki/konp%C3%A8 - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan laten
+- WS-0865 - konplèks - https://en.wiktionary.org/wiki/konpl%C3%A8ks - kategori orijin: derive nan franse
+- WS-0866 - konplote - https://en.wiktionary.org/wiki/konplote - kategori orijin: derive nan franse
+- WS-0867 - konprann - https://en.wiktionary.org/wiki/konprann - kategori orijin: derive nan franse
+- WS-0868 - konsa - https://en.wiktionary.org/wiki/konsa - kategori orijin: derive nan franse
+- WS-0869 - konsèp - https://en.wiktionary.org/wiki/kons%C3%A8p - kategori orijin: derive nan franse
+- WS-0870 - konsève - https://en.wiktionary.org/wiki/kons%C3%A8ve - kategori orijin: derive nan franse
+- WS-0871 - konsèy - https://en.wiktionary.org/wiki/kons%C3%A8y - kategori orijin: derive nan franse
+- WS-0872 - konsidere - https://en.wiktionary.org/wiki/konsidere - kategori orijin: derive nan franse
+- WS-0873 - konsilte - https://en.wiktionary.org/wiki/konsilte - kategori orijin: derive nan franse
+- WS-0874 - konsole - https://en.wiktionary.org/wiki/konsole - kategori orijin: derive nan franse
+- WS-0875 - konstelasyon - https://en.wiktionary.org/wiki/konstelasyon - kategori orijin: derive nan franse
+- WS-0876 - konstitisyon - https://en.wiktionary.org/wiki/konstitisyon - kategori orijin: derive nan franse
+- WS-0877 - kontak - https://en.wiktionary.org/wiki/kontak - kategori orijin: derive nan franse
+- WS-0878 - kontan - https://en.wiktionary.org/wiki/kontan - kategori orijin: derive nan franse
+- WS-0879 - konte - https://en.wiktionary.org/wiki/konte - kategori orijin: derive nan franse
+- WS-0880 - kontinan - https://en.wiktionary.org/wiki/kontinan - kategori orijin: derive nan franse
+- WS-0881 - kontinue - https://en.wiktionary.org/wiki/kontinue - kategori orijin: derive nan franse
+- WS-0882 - kontinwe - https://en.wiktionary.org/wiki/kontinwe - kategori orijin: derive nan franse
+- WS-0883 - kontinye - https://en.wiktionary.org/wiki/kontinye - kategori orijin: derive nan franse
+- WS-0884 - kontribitè - https://en.wiktionary.org/wiki/kontribit%C3%A8 - kategori orijin: derive nan franse
+- WS-0885 - kontribye - https://en.wiktionary.org/wiki/kontribye - kategori orijin: derive nan franse
+- WS-0886 - kontwole - https://en.wiktionary.org/wiki/kontwole - kategori orijin: derive nan franse
+- WS-0887 - kontwòl - https://en.wiktionary.org/wiki/kontw%C3%B2l - kategori orijin: derive nan franse
+- WS-0888 - konvansyon - https://en.wiktionary.org/wiki/konvansyon - kategori orijin: derive nan franse
+- WS-0889 - konvèsasyon - https://en.wiktionary.org/wiki/konv%C3%A8sasyon - kategori orijin: derive nan franse
+- WS-0890 - kou - https://en.wiktionary.org/wiki/kou - kategori orijin: derive nan franse
+- WS-0891 - koud - https://en.wiktionary.org/wiki/koud - kategori orijin: derive nan franse
+- WS-0892 - koudeta - https://en.wiktionary.org/wiki/koudeta - kategori orijin: derive nan franse
+- WS-0893 - koudèy - https://en.wiktionary.org/wiki/koud%C3%A8y - kategori orijin: derive nan franse
+- WS-0894 - koulè - https://en.wiktionary.org/wiki/koul%C3%A8 - kategori orijin: derive nan franse
+- WS-0895 - koulèv - https://en.wiktionary.org/wiki/koul%C3%A8v - kategori orijin: derive nan franse
+- WS-0896 - koumanse - https://en.wiktionary.org/wiki/koumanse - kategori orijin: derive nan franse
+- WS-0897 - koupab - https://en.wiktionary.org/wiki/koupab - kategori orijin: derive nan franse
+- WS-0898 - koupe - https://en.wiktionary.org/wiki/koupe - kategori orijin: derive nan franse
+- WS-0899 - koupèdgòj - https://en.wiktionary.org/wiki/koup%C3%A8dg%C3%B2j - kategori orijin: derive nan franse
+- WS-0900 - kouri - https://en.wiktionary.org/wiki/kouri - kategori orijin: derive nan franse
+- WS-0901 - kouryèl - https://en.wiktionary.org/wiki/koury%C3%A8l - kategori orijin: derive nan franse
+- WS-0902 - kout - https://en.wiktionary.org/wiki/kout - kategori orijin: derive nan franse
+- WS-0903 - koute - https://en.wiktionary.org/wiki/koute - kategori orijin: derive nan franse
+- WS-0904 - kouto - https://en.wiktionary.org/wiki/kouto - kategori orijin: derive nan franse
+- WS-0905 - kouvreli - https://en.wiktionary.org/wiki/kouvreli - kategori orijin: derive nan franse
+- WS-0906 - kouyè - https://en.wiktionary.org/wiki/kouy%C3%A8 - kategori orijin: derive nan franse
+- WS-0907 - kouzen - https://en.wiktionary.org/wiki/kouzen - kategori orijin: derive nan franse
+- WS-0908 - kouzin - https://en.wiktionary.org/wiki/kouzin - kategori orijin: derive nan franse
+- WS-0909 - kounkoun - https://en.wiktionary.org/wiki/kounkoun - orijin pou revizyon
+- WS-0910 - kounye a - https://en.wiktionary.org/wiki/kounye%20a - kategori orijin: derive nan franse
+- WS-0911 - krabinen - https://en.wiktionary.org/wiki/krabinen - orijin pou revizyon
+- WS-0912 - krabye - https://en.wiktionary.org/wiki/krabye - kategori orijin: derive nan franse
+- WS-0913 - krapo - https://en.wiktionary.org/wiki/krapo - kategori orijin: derive nan franse
+- WS-0914 - kras - https://en.wiktionary.org/wiki/kras - kategori orijin: derive nan franse
+- WS-0915 - kraze - https://en.wiktionary.org/wiki/kraze - kategori orijin: derive nan franse
+- WS-0916 - kretyen - https://en.wiktionary.org/wiki/kretyen - kategori orijin: derive nan franse
+- WS-0917 - kreyasyon - https://en.wiktionary.org/wiki/kreyasyon - kategori orijin: derive nan franse
+- WS-0918 - kreyatè - https://en.wiktionary.org/wiki/kreyat%C3%A8 - kategori orijin: derive nan franse
+- WS-0919 - kreye - https://en.wiktionary.org/wiki/kreye - kategori orijin: derive nan franse
+- WS-0920 - kreyolite - https://en.wiktionary.org/wiki/kreyolite - kategori orijin: derive nan franse
+- WS-0921 - kreyòl - https://en.wiktionary.org/wiki/krey%C3%B2l - kategori orijin: derive nan franse
+- WS-0922 - kreyòl ayisyen - https://en.wiktionary.org/wiki/krey%C3%B2l%20ayisyen - kategori orijin: derive nan franse
+- WS-0923 - kreyon - https://en.wiktionary.org/wiki/kreyon - kategori orijin: derive nan franse
+- WS-0924 - Kris - https://en.wiktionary.org/wiki/Kris - kategori orijin: derive nan franse
+- WS-0925 - kritike - https://en.wiktionary.org/wiki/kritike - kategori orijin: derive nan franse
+- WS-0926 - kuis - https://en.wiktionary.org/wiki/kuis - kategori orijin: derive nan franse
+- WS-0927 - kuit - https://en.wiktionary.org/wiki/kuit - orijin pou revizyon
+- WS-0928 - kuiyè - https://en.wiktionary.org/wiki/kuiy%C3%A8 - kategori orijin: derive nan franse
+- WS-0929 - kwa - https://en.wiktionary.org/wiki/kwa - kategori orijin: derive nan franse
+- WS-0930 - Kwadèboukè - https://en.wiktionary.org/wiki/Kwad%C3%A8bouk%C3%A8 - kategori orijin: derive nan franse
+- WS-0931 - kwafè - https://en.wiktionary.org/wiki/kwaf%C3%A8 - kategori orijin: derive nan franse
+- WS-0932 - kwafi - https://en.wiktionary.org/wiki/kwafi - kategori orijin: derive nan franse
+- WS-0933 - kwè - https://en.wiktionary.org/wiki/kw%C3%A8 - kategori orijin: derive nan franse
+- WS-0934 - kwis - https://en.wiktionary.org/wiki/kwis - kategori orijin: derive nan franse, derive nan ansyen franse
+- WS-0935 - kwit - https://en.wiktionary.org/wiki/kwit - kategori orijin: derive nan franse
+- WS-0936 - kwiv - https://en.wiktionary.org/wiki/kwiv - kategori orijin: derive nan franse
+- WS-0937 - kwizin - https://en.wiktionary.org/wiki/kwizin - kategori orijin: derive nan franse
+- WS-0938 - Kwoasi - https://en.wiktionary.org/wiki/Kwoasi - orijin pou revizyon
+- WS-0939 - kwokodil - https://en.wiktionary.org/wiki/kwokodil - kategori orijin: derive nan franse
+- WS-0940 - l' - https://en.wiktionary.org/wiki/l' - kategori orijin: derive nan franse
+- WS-0941 - la - https://en.wiktionary.org/wiki/la - kategori orijin: derive nan franse
+- WS-0942 - labrim - https://en.wiktionary.org/wiki/labrim - kategori orijin: derive nan franse
+- WS-0943 - lachè - https://en.wiktionary.org/wiki/lach%C3%A8 - kategori orijin: derive nan franse
+- WS-0944 - lafanmi - https://en.wiktionary.org/wiki/lafanmi - kategori orijin: derive nan franse
+- WS-0945 - Lafrik - https://en.wiktionary.org/wiki/Lafrik - kategori orijin: derive nan franse
+- WS-0946 - lage - https://en.wiktionary.org/wiki/lage - kategori orijin: derive nan franse
+- WS-0947 - lagon - https://en.wiktionary.org/wiki/lagon - kategori orijin: derive nan franse
+- WS-0948 - Lagonav - https://en.wiktionary.org/wiki/Lagonav - kategori orijin: derive nan franse
+- WS-0949 - laj - https://en.wiktionary.org/wiki/laj - kategori orijin: derive nan franse
+- WS-0950 - lajan - https://en.wiktionary.org/wiki/lajan - kategori orijin: derive nan franse
+- WS-0951 - lajè - https://en.wiktionary.org/wiki/laj%C3%A8 - kategori orijin: derive nan franse
+- WS-0952 - lajistis - https://en.wiktionary.org/wiki/lajistis - kategori orijin: derive nan franse
+- WS-0953 - lakansyèl - https://en.wiktionary.org/wiki/lakansy%C3%A8l - kategori orijin: derive nan franse
+- WS-0954 - lakizin - https://en.wiktionary.org/wiki/lakizin - kategori orijin: derive nan franse
+- WS-0955 - lakòz - https://en.wiktionary.org/wiki/lak%C3%B2z - kategori orijin: derive nan franse
+- WS-0956 - lakou - https://en.wiktionary.org/wiki/lakou - kategori orijin: derive nan franse
+- WS-0957 - lalin - https://en.wiktionary.org/wiki/lalin - kategori orijin: derive nan franse
+- WS-0958 - lalit - https://en.wiktionary.org/wiki/lalit - kategori orijin: derive nan franse
+- WS-0959 - lalo - https://en.wiktionary.org/wiki/lalo - orijin pou revizyon
+- WS-0960 - lalwa - https://en.wiktionary.org/wiki/lalwa - kategori orijin: derive nan franse
+- WS-0961 - lam veritab - https://en.wiktionary.org/wiki/lam%20veritab - orijin pou revizyon
+- WS-0962 - lama - https://en.wiktionary.org/wiki/lama - kategori orijin: derive nan panyòl
+- WS-0963 - lamè - https://en.wiktionary.org/wiki/lam%C3%A8 - kategori orijin: derive nan franse
+- WS-0964 - lapen - https://en.wiktionary.org/wiki/lapen - kategori orijin: derive nan franse
+- WS-0965 - lapenn - https://en.wiktionary.org/wiki/lapenn - kategori orijin: derive nan franse
+- WS-0966 - laplas - https://en.wiktionary.org/wiki/laplas - kategori orijin: derive nan franse
+- WS-0967 - lapli - https://en.wiktionary.org/wiki/lapli - kategori orijin: derive nan franse
+- WS-0968 - lari - https://en.wiktionary.org/wiki/lari - kategori orijin: derive nan franse
+- WS-0969 - larouze - https://en.wiktionary.org/wiki/larouze - kategori orijin: derive nan franse
+- WS-0970 - lasal - https://en.wiktionary.org/wiki/lasal - kategori orijin: derive nan franse
+- WS-0971 - latak - https://en.wiktionary.org/wiki/latak - kategori orijin: derive nan franse
+- WS-0972 - latcha - https://en.wiktionary.org/wiki/latcha - orijin pou revizyon
+- WS-0973 - latè - https://en.wiktionary.org/wiki/lat%C3%A8 - kategori orijin: derive nan franse
+- WS-0974 - Latibonit - https://en.wiktionary.org/wiki/Latibonit - kategori orijin: derive nan franse, derive nan tayino
+- WS-0975 - Latòti - https://en.wiktionary.org/wiki/Lat%C3%B2ti - kategori orijin: derive nan franse, derive nan panyòl
+- WS-0976 - latrin - https://en.wiktionary.org/wiki/latrin - kategori orijin: derive nan franse
+- WS-0977 - lavalas - https://en.wiktionary.org/wiki/lavalas - kategori orijin: derive nan franse
+- WS-0978 - lave - https://en.wiktionary.org/wiki/lave - kategori orijin: derive nan franse
+- WS-0979 - lavi - https://en.wiktionary.org/wiki/lavi - kategori orijin: derive nan franse
+- WS-0980 - lay - https://en.wiktionary.org/wiki/lay - kategori orijin: derive nan franse
+- WS-0981 - Lazi - https://en.wiktionary.org/wiki/Lazi - kategori orijin: derive nan franse
+- WS-0982 - lan - https://en.wiktionary.org/wiki/lan - kategori orijin: derive nan franse
+- WS-0983 - Lanavaz - https://en.wiktionary.org/wiki/Lanavaz - kategori orijin: derive nan franse, derive nan panyòl
+- WS-0984 - lanbi - https://en.wiktionary.org/wiki/lanbi - orijin pou revizyon
+- WS-0985 - lane - https://en.wiktionary.org/wiki/lane - kategori orijin: derive nan franse
+- WS-0986 - lanfè - https://en.wiktionary.org/wiki/lanf%C3%A8 - kategori orijin: derive nan franse
+- WS-0987 - lang - https://en.wiktionary.org/wiki/lang - kategori orijin: derive nan franse
+- WS-0988 - lanjelis - https://en.wiktionary.org/wiki/lanjelis - kategori orijin: derive nan franse
+- WS-0989 - lanmè - https://en.wiktionary.org/wiki/lanm%C3%A8 - kategori orijin: derive nan franse
+- WS-0990 - lanmè Eje - https://en.wiktionary.org/wiki/lanm%C3%A8%20Eje - kategori orijin: derive nan franse, derive nan laten, derive nan grèk ansyen
+- WS-0991 - lanmi - https://en.wiktionary.org/wiki/lanmi - kategori orijin: derive nan franse
+- WS-0992 - lanmori - https://en.wiktionary.org/wiki/lanmori - kategori orijin: derive nan franse
+- WS-0993 - lanmò - https://en.wiktionary.org/wiki/lanm%C3%B2 - kategori orijin: derive nan franse
+- WS-0994 - lanni - https://en.wiktionary.org/wiki/lanni - orijin pou revizyon
+- WS-0995 - lannuit - https://en.wiktionary.org/wiki/lannuit - kategori orijin: derive nan franse
+- WS-0996 - lannwit - https://en.wiktionary.org/wiki/lannwit - kategori orijin: derive nan franse
+- WS-0997 - lanp - https://en.wiktionary.org/wiki/lanp - kategori orijin: derive nan franse
+- WS-0998 - legim - https://en.wiktionary.org/wiki/legim - kategori orijin: derive nan franse
+- WS-0999 - legliz - https://en.wiktionary.org/wiki/legliz - kategori orijin: derive nan franse
+- WS-1000 - leje - https://en.wiktionary.org/wiki/leje - kategori orijin: derive nan franse
+- WS-1001 - lejè - https://en.wiktionary.org/wiki/lej%C3%A8 - orijin pou revizyon
+- WS-1002 - lekòl - https://en.wiktionary.org/wiki/lek%C3%B2l - kategori orijin: derive nan franse
+- WS-1003 - lekòl medsin - https://en.wiktionary.org/wiki/lek%C3%B2l%20medsin - orijin pou revizyon
+- WS-1004 - lekòl prive - https://en.wiktionary.org/wiki/lek%C3%B2l%20prive - orijin pou revizyon
+- WS-1005 - lekòl segondè - https://en.wiktionary.org/wiki/lek%C3%B2l%20segond%C3%A8 - orijin pou revizyon
+- WS-1006 - lesiv - https://en.wiktionary.org/wiki/lesiv - kategori orijin: derive nan franse
+- WS-1007 - lesklavaj - https://en.wiktionary.org/wiki/lesklavaj - kategori orijin: derive nan franse
+- WS-1008 - lespwa - https://en.wiktionary.org/wiki/lespwa - kategori orijin: derive nan franse
+- WS-1009 - lestomak - https://en.wiktionary.org/wiki/lestomak - kategori orijin: derive nan franse
+- WS-1010 - levanjil - https://en.wiktionary.org/wiki/levanjil - kategori orijin: derive nan franse
+- WS-1011 - leve - https://en.wiktionary.org/wiki/leve - kategori orijin: derive nan franse
+- WS-1012 - Leyogàn - https://en.wiktionary.org/wiki/Leyog%C3%A0n - kategori orijin: derive nan tayino
+- WS-1013 - leza - https://en.wiktionary.org/wiki/leza - kategori orijin: derive nan franse
+- WS-1014 - lè - https://en.wiktionary.org/wiki/l%C3%A8 - kategori orijin: derive nan franse
+- WS-1015 - lèd - https://en.wiktionary.org/wiki/l%C3%A8d - kategori orijin: derive nan franse
+- WS-1016 - lèt - https://en.wiktionary.org/wiki/l%C3%A8t - kategori orijin: derive nan franse
+- WS-1017 - lèv - https://en.wiktionary.org/wiki/l%C3%A8v - kategori orijin: derive nan franse
+- WS-1018 - lèzòm - https://en.wiktionary.org/wiki/l%C3%A8z%C3%B2m - kategori orijin: derive nan franse
+- WS-1019 - lendepandans - https://en.wiktionary.org/wiki/lendepandans - kategori orijin: derive nan franse
+- WS-1020 - lendi - https://en.wiktionary.org/wiki/lendi - kategori orijin: derive nan franse
+- WS-1021 - li - https://en.wiktionary.org/wiki/li - kategori orijin: derive nan franse
+- WS-1022 - lib - https://en.wiktionary.org/wiki/lib - kategori orijin: derive nan franse
+- WS-1023 - libète - https://en.wiktionary.org/wiki/lib%C3%A8te - kategori orijin: derive nan franse
+- WS-1024 - libreri - https://en.wiktionary.org/wiki/libreri - kategori orijin: derive nan franse
+- WS-1025 - lide - https://en.wiktionary.org/wiki/lide - kategori orijin: derive nan franse
+- WS-1026 - lidè - https://en.wiktionary.org/wiki/lid%C3%A8 - kategori orijin: derive nan franse
+- WS-1027 - ligaman - https://en.wiktionary.org/wiki/ligaman - kategori orijin: derive nan franse
+- WS-1028 - likid - https://en.wiktionary.org/wiki/likid - kategori orijin: derive nan franse
+- WS-1029 - Lil Lajenès - https://en.wiktionary.org/wiki/Lil%20Lajen%C3%A8s - kategori orijin: derive nan panyòl
+- WS-1030 - Lilavach - https://en.wiktionary.org/wiki/Lilavach - kategori orijin: derive nan franse, derive nan panyòl
+- WS-1031 - limyè - https://en.wiktionary.org/wiki/limy%C3%A8 - kategori orijin: derive nan franse
+- WS-1032 - lindy - https://en.wiktionary.org/wiki/lindy - kategori orijin: derive nan franse
+- WS-1033 - linettes - https://en.wiktionary.org/wiki/linettes - kategori orijin: derive nan franse
+- WS-1034 - linèt - https://en.wiktionary.org/wiki/lin%C3%A8t - kategori orijin: derive nan franse
+- WS-1035 - linivè - https://en.wiktionary.org/wiki/liniv%C3%A8 - kategori orijin: derive nan franse
+- WS-1036 - lis - https://en.wiktionary.org/wiki/lis - kategori orijin: derive nan franse
+- WS-1037 - lise - https://en.wiktionary.org/wiki/lise - kategori orijin: derive nan franse
+- WS-1038 - lit - https://en.wiktionary.org/wiki/lit - kategori orijin: derive nan franse
+- WS-1039 - lite - https://en.wiktionary.org/wiki/lite - kategori orijin: derive nan franse
+- WS-1040 - literalman - https://en.wiktionary.org/wiki/literalman - orijin pou revizyon
+- WS-1041 - literati - https://en.wiktionary.org/wiki/literati - kategori orijin: derive nan franse
+- WS-1042 - literè - https://en.wiktionary.org/wiki/liter%C3%A8 - kategori orijin: derive nan franse, derive nan laten
+- WS-1043 - liv - https://en.wiktionary.org/wiki/liv - kategori orijin: derive nan franse
+- WS-1044 - lopital - https://en.wiktionary.org/wiki/lopital - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan mwayen franse, derive nan laten
+- WS-1045 - lozanj - https://en.wiktionary.org/wiki/lozanj - kategori orijin: derive nan franse
+- WS-1046 - lò - https://en.wiktionary.org/wiki/l%C3%B2 - kategori orijin: derive nan franse
+- WS-1047 - lontan - https://en.wiktionary.org/wiki/lontan - kategori orijin: derive nan franse
+- WS-1048 - long - https://en.wiktionary.org/wiki/long - kategori orijin: derive nan franse
+- WS-1049 - lou - https://en.wiktionary.org/wiki/lou - kategori orijin: derive nan franse
+- WS-1050 - lougarou - https://en.wiktionary.org/wiki/lougarou - kategori orijin: derive nan franse
+- WS-1051 - lous - https://en.wiktionary.org/wiki/lous - orijin pou revizyon
+- WS-1052 - louvri - https://en.wiktionary.org/wiki/louvri - kategori orijin: derive nan franse
+- WS-1053 - lwa - https://en.wiktionary.org/wiki/lwa - kategori orijin: derive nan franse, derive nan yowouba
+- WS-1054 - Lwès - https://en.wiktionary.org/wiki/Lw%C3%A8s - kategori orijin: derive nan franse
+- WS-1055 - Lwizyàn - https://en.wiktionary.org/wiki/Lwizy%C3%A0n - kategori orijin: derive nan franse
+- WS-1056 - lyann - https://en.wiktionary.org/wiki/lyann - kategori orijin: derive nan franse
+- WS-1057 - lyann mòl - https://en.wiktionary.org/wiki/lyann%20m%C3%B2l - kategori orijin: mo konpoze
+- WS-1058 - lyann savon - https://en.wiktionary.org/wiki/lyann%20savon - kategori orijin: mo konpoze
+- WS-1059 - lyon - https://en.wiktionary.org/wiki/lyon - kategori orijin: derive nan franse
+- WS-1060 - m' - https://en.wiktionary.org/wiki/m' - kategori orijin: derive nan franse
+- WS-1061 - macandal - https://en.wiktionary.org/wiki/macandal - orijin pou revizyon
+- WS-1062 - machann - https://en.wiktionary.org/wiki/machann - kategori orijin: derive nan franse
+- WS-1063 - mache - https://en.wiktionary.org/wiki/mache - kategori orijin: derive nan franse
+- WS-1064 - machin - https://en.wiktionary.org/wiki/machin - kategori orijin: derive nan franse, derive nan mwayen franse, derive nan laten
+- WS-1065 - machoquét - https://en.wiktionary.org/wiki/machoqu%C3%A9t - orijin pou revizyon
+- WS-1066 - machòkèt - https://en.wiktionary.org/wiki/mach%C3%B2k%C3%A8t - orijin pou revizyon
+- WS-1067 - machwè - https://en.wiktionary.org/wiki/machw%C3%A8 - kategori orijin: derive nan franse
+- WS-1068 - madan sara - https://en.wiktionary.org/wiki/madan%20sara - orijin pou revizyon
+- WS-1069 - madanm - https://en.wiktionary.org/wiki/madanm - kategori orijin: derive nan franse, derive nan ansyen franse
+- WS-1070 - madi - https://en.wiktionary.org/wiki/madi - kategori orijin: derive nan franse
+- WS-1071 - madivinèz - https://en.wiktionary.org/wiki/madivin%C3%A8z - orijin pou revizyon
+- WS-1072 - Madrid - https://en.wiktionary.org/wiki/Madrid - kategori orijin: derive nan franse, derive nan panyòl
+- WS-1073 - magazen - https://en.wiktionary.org/wiki/magazen - kategori orijin: derive nan franse
+- WS-1074 - Mak - https://en.wiktionary.org/wiki/Mak - kategori orijin: derive nan franse, derive nan laten
+- WS-1075 - makak - https://en.wiktionary.org/wiki/makak - kategori orijin: derive nan franse
+- WS-1076 - makorèv - https://en.wiktionary.org/wiki/makor%C3%A8v - kategori orijin: derive nan angle
+- WS-1077 - makrèl - https://en.wiktionary.org/wiki/makr%C3%A8l - kategori orijin: derive nan franse
+- WS-1078 - makro - https://en.wiktionary.org/wiki/makro - kategori orijin: derive nan franse
+- WS-1079 - malad - https://en.wiktionary.org/wiki/malad - kategori orijin: derive nan franse
+- WS-1080 - maladi - https://en.wiktionary.org/wiki/maladi - kategori orijin: derive nan franse
+- WS-1081 - maldyòk - https://en.wiktionary.org/wiki/maldy%C3%B2k - orijin pou revizyon
+- WS-1082 - malere - https://en.wiktionary.org/wiki/malere - kategori orijin: derive nan franse
+- WS-1083 - malgre - https://en.wiktionary.org/wiki/malgre - kategori orijin: derive nan franse
+- WS-1084 - malkadi - https://en.wiktionary.org/wiki/malkadi - kategori orijin: derive nan franse
+- WS-1085 - maltrete - https://en.wiktionary.org/wiki/maltrete - kategori orijin: derive nan franse
+- WS-1086 - marasa - https://en.wiktionary.org/wiki/marasa - orijin pou revizyon
+- WS-1087 - marenn - https://en.wiktionary.org/wiki/marenn - kategori orijin: derive nan franse
+- WS-1088 - Marigalant - https://en.wiktionary.org/wiki/Marigalant - kategori orijin: derive nan franse
+- WS-1089 - marré - https://en.wiktionary.org/wiki/marr%C3%A9 - kategori orijin: derive nan franse
+- WS-1090 - maryaj - https://en.wiktionary.org/wiki/maryaj - kategori orijin: derive nan franse
+- WS-1091 - marye - https://en.wiktionary.org/wiki/marye - kategori orijin: derive nan franse
+- WS-1092 - mas - https://en.wiktionary.org/wiki/mas - kategori orijin: derive nan franse
+- WS-1093 - matant - https://en.wiktionary.org/wiki/matant - kategori orijin: derive nan franse
+- WS-1094 - matematik - https://en.wiktionary.org/wiki/matematik - kategori orijin: derive nan franse
+- WS-1095 - maten - https://en.wiktionary.org/wiki/maten - kategori orijin: derive nan franse
+- WS-1096 - Matinik - https://en.wiktionary.org/wiki/Matinik - kategori orijin: derive nan franse
+- WS-1097 - matinikè - https://en.wiktionary.org/wiki/matinik%C3%A8 - kategori orijin: derive nan franse
+- WS-1098 - matla - https://en.wiktionary.org/wiki/matla - kategori orijin: derive nan franse
+- WS-1099 - matlo - https://en.wiktionary.org/wiki/matlo - kategori orijin: derive nan franse
+- WS-1100 - mato - https://en.wiktionary.org/wiki/mato - kategori orijin: derive nan franse
+- WS-1101 - mawon - https://en.wiktionary.org/wiki/mawon - kategori orijin: derive nan franse, derive nan panyòl
+- WS-1102 - mawonaj - https://en.wiktionary.org/wiki/mawonaj - kategori orijin: derive nan franse
+- WS-1103 - mayas - https://en.wiktionary.org/wiki/mayas - kategori orijin: derive nan angle
+- WS-1104 - mayi - https://en.wiktionary.org/wiki/mayi - kategori orijin: derive nan franse
+- WS-1105 - mayo - https://en.wiktionary.org/wiki/mayo - kategori orijin: derive nan franse
+- WS-1106 - -man - https://en.wiktionary.org/wiki/-man - kategori orijin: derive nan franse
+- WS-1107 - manba - https://en.wiktionary.org/wiki/manba - orijin pou revizyon
+- WS-1108 - manbo - https://en.wiktionary.org/wiki/manbo - orijin pou revizyon
+- WS-1109 - manchèt - https://en.wiktionary.org/wiki/manch%C3%A8t - kategori orijin: derive nan franse
+- WS-1110 - mande - https://en.wiktionary.org/wiki/mande - kategori orijin: derive nan franse
+- WS-1111 - mandé - https://en.wiktionary.org/wiki/mand%C3%A9 - kategori orijin: derive nan franse
+- WS-1112 - mange - https://en.wiktionary.org/wiki/mange - kategori orijin: derive nan franse
+- WS-1113 - mango - https://en.wiktionary.org/wiki/mango - kategori orijin: derive nan franse
+- WS-1114 - manje - https://en.wiktionary.org/wiki/manje - kategori orijin: derive nan franse
+- WS-1115 - manje maten - https://en.wiktionary.org/wiki/manje%20maten - kategori orijin: mo konpoze
+- WS-1116 - manke - https://en.wiktionary.org/wiki/manke - kategori orijin: derive nan franse
+- WS-1117 - manman - https://en.wiktionary.org/wiki/manman - kategori orijin: derive nan franse
+- WS-1118 - mantal - https://en.wiktionary.org/wiki/mantal - kategori orijin: derive nan franse
+- WS-1119 - mantèg - https://en.wiktionary.org/wiki/mant%C3%A8g - kategori orijin: derive nan panyòl, derive nan pòtigè
+- WS-1120 - manto - https://en.wiktionary.org/wiki/manto - kategori orijin: derive nan franse
+- WS-1121 - manton - https://en.wiktionary.org/wiki/manton - kategori orijin: derive nan franse
+- WS-1122 - manyen - https://en.wiktionary.org/wiki/manyen - orijin pou revizyon
+- WS-1123 - me - https://en.wiktionary.org/wiki/me - kategori orijin: derive nan franse
+- WS-1124 - medikaman - https://en.wiktionary.org/wiki/medikaman - kategori orijin: derive nan franse
+- WS-1125 - Meksik - https://en.wiktionary.org/wiki/Meksik - kategori orijin: derive nan franse, derive nan panyòl
+- WS-1126 - melanje - https://en.wiktionary.org/wiki/melanje - kategori orijin: derive nan franse
+- WS-1127 - memwa - https://en.wiktionary.org/wiki/memwa - kategori orijin: derive nan franse
+- WS-1128 - Merilann - https://en.wiktionary.org/wiki/Merilann - kategori orijin: derive nan angle
+- WS-1129 - mesaj - https://en.wiktionary.org/wiki/mesaj - kategori orijin: derive nan franse
+- WS-1130 - mesye - https://en.wiktionary.org/wiki/mesye - kategori orijin: derive nan franse
+- WS-1131 - mete - https://en.wiktionary.org/wiki/mete - kategori orijin: derive nan franse
+- WS-1132 - metwopòl - https://en.wiktionary.org/wiki/metwop%C3%B2l - kategori orijin: derive nan franse
+- WS-1133 - mezanmi - https://en.wiktionary.org/wiki/mezanmi - kategori orijin: derive nan franse
+- WS-1134 - mèb - https://en.wiktionary.org/wiki/m%C3%A8b - kategori orijin: derive nan franse
+- WS-1135 - mèg - https://en.wiktionary.org/wiki/m%C3%A8g - kategori orijin: derive nan franse
+- WS-1136 - Mèki - https://en.wiktionary.org/wiki/M%C3%A8ki - kategori orijin: derive nan franse
+- WS-1137 - mèkredi - https://en.wiktionary.org/wiki/m%C3%A8kredi - kategori orijin: derive nan franse
+- WS-1138 - mèsi - https://en.wiktionary.org/wiki/m%C3%A8si - kategori orijin: derive nan franse
+- WS-1139 - mèt - https://en.wiktionary.org/wiki/m%C3%A8t - kategori orijin: derive nan franse
+- WS-1140 - men - https://en.wiktionary.org/wiki/men - kategori orijin: derive nan franse
+- WS-1141 - meni - https://en.wiktionary.org/wiki/meni - kategori orijin: derive nan franse
+- WS-1142 - menm - https://en.wiktionary.org/wiki/menm - kategori orijin: derive nan franse
+- WS-1143 - mennaj - https://en.wiktionary.org/wiki/mennaj - kategori orijin: derive nan franse
+- WS-1144 - mennase - https://en.wiktionary.org/wiki/mennase - kategori orijin: derive nan franse
+- WS-1145 - mennen - https://en.wiktionary.org/wiki/mennen - kategori orijin: derive nan franse
+- WS-1146 - mi - https://en.wiktionary.org/wiki/mi - kategori orijin: derive nan franse
+- WS-1147 - midi - https://en.wiktionary.org/wiki/midi - kategori orijin: derive nan franse
+- WS-1148 - mil - https://en.wiktionary.org/wiki/mil - kategori orijin: derive nan franse
+- WS-1149 - milat - https://en.wiktionary.org/wiki/milat - kategori orijin: derive nan panyòl, derive nan pòtigè, derive nan laten
+- WS-1150 - militè - https://en.wiktionary.org/wiki/milit%C3%A8 - kategori orijin: derive nan franse
+- WS-1151 - milyon - https://en.wiktionary.org/wiki/milyon - kategori orijin: derive nan franse
+- WS-1152 - minè - https://en.wiktionary.org/wiki/min%C3%A8 - kategori orijin: derive nan franse
+- WS-1153 - minis - https://en.wiktionary.org/wiki/minis - kategori orijin: derive nan franse
+- WS-1154 - minit - https://en.wiktionary.org/wiki/minit - kategori orijin: derive nan franse
+- WS-1155 - mirak - https://en.wiktionary.org/wiki/mirak - kategori orijin: derive nan franse
+- WS-1156 - miray - https://en.wiktionary.org/wiki/miray - kategori orijin: derive nan franse
+- WS-1157 - misk - https://en.wiktionary.org/wiki/misk - kategori orijin: derive nan franse
+- WS-1158 - misyon - https://en.wiktionary.org/wiki/misyon - kategori orijin: derive nan franse
+- WS-1159 - mitan - https://en.wiktionary.org/wiki/mitan - kategori orijin: derive nan franse
+- WS-1160 - mitrayèz - https://en.wiktionary.org/wiki/mitray%C3%A8z - kategori orijin: derive nan franse
+- WS-1161 - Miyami - https://en.wiktionary.org/wiki/Miyami - kategori orijin: derive nan angle
+- WS-1162 - miz - https://en.wiktionary.org/wiki/miz - kategori orijin: derive nan franse
+- WS-1163 - mizajou - https://en.wiktionary.org/wiki/mizajou - kategori orijin: derive nan franse
+- WS-1164 - mize - https://en.wiktionary.org/wiki/mize - kategori orijin: derive nan franse
+- WS-1165 - mizè - https://en.wiktionary.org/wiki/miz%C3%A8 - kategori orijin: derive nan franse
+- WS-1166 - mizik - https://en.wiktionary.org/wiki/mizik - kategori orijin: derive nan franse
+- WS-1167 - mizikal - https://en.wiktionary.org/wiki/mizikal - kategori orijin: derive nan franse
+- WS-1168 - mizisyen - https://en.wiktionary.org/wiki/mizisyen - kategori orijin: derive nan franse
+- WS-1169 - mo - https://en.wiktionary.org/wiki/mo - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan mwayen franse
+- WS-1170 - molisc - https://en.wiktionary.org/wiki/molisc - kategori orijin: derive nan franse
+- WS-1171 - moman - https://en.wiktionary.org/wiki/moman - kategori orijin: derive nan franse
+- WS-1172 - moske - https://en.wiktionary.org/wiki/moske - kategori orijin: derive nan franse, derive nan arab
+- WS-1173 - moso - https://en.wiktionary.org/wiki/moso - kategori orijin: derive nan franse
+- WS-1174 - motosiklèt - https://en.wiktionary.org/wiki/motosikl%C3%A8t - kategori orijin: derive nan franse
+- WS-1175 - move - https://en.wiktionary.org/wiki/move - kategori orijin: derive nan franse
+- WS-1176 - mò - https://en.wiktionary.org/wiki/m%C3%B2 - kategori orijin: derive nan franse
+- WS-1177 - mòn - https://en.wiktionary.org/wiki/m%C3%B2n - kategori orijin: derive nan franse
+- WS-1178 - monceler - https://en.wiktionary.org/wiki/monceler - kategori orijin: derive nan franse
+- WS-1179 - monde - https://en.wiktionary.org/wiki/monde - kategori orijin: derive nan franse
+- WS-1180 - monnonk - https://en.wiktionary.org/wiki/monnonk - kategori orijin: derive nan franse
+- WS-1181 - Monreyal - https://en.wiktionary.org/wiki/Monreyal - kategori orijin: derive nan franse
+- WS-1182 - mons - https://en.wiktionary.org/wiki/mons - kategori orijin: derive nan franse
+- WS-1183 - Monsera - https://en.wiktionary.org/wiki/Monsera - kategori orijin: derive nan franse
+- WS-1184 - montay - https://en.wiktionary.org/wiki/montay - kategori orijin: derive nan franse
+- WS-1185 - montany - https://en.wiktionary.org/wiki/montany - kategori orijin: derive nan franse
+- WS-1186 - monte - https://en.wiktionary.org/wiki/monte - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan mwayen franse, derive nan laten
+- WS-1187 - mouch - https://en.wiktionary.org/wiki/mouch - kategori orijin: derive nan franse
+- WS-1188 - mouchwa - https://en.wiktionary.org/wiki/mouchwa - kategori orijin: derive nan franse
+- WS-1189 - mouché - https://en.wiktionary.org/wiki/mouch%C3%A9 - kategori orijin: derive nan franse
+- WS-1190 - mouin - https://en.wiktionary.org/wiki/mouin - orijin pou revizyon
+- WS-1191 - mouri - https://en.wiktionary.org/wiki/mouri - kategori orijin: derive nan franse, derive nan ansyen franse, derive nan mwayen franse, derive nan laten
+- WS-1192 - moustach - https://en.wiktionary.org/wiki/moustach - kategori orijin: derive nan franse
+- WS-1193 - moutany - https://en.wiktionary.org/wiki/moutany - kategori orijin: derive nan franse
+- WS-1194 - mouton - https://en.wiktionary.org/wiki/mouton - kategori orijin: derive nan franse
+- WS-1195 - mouvman - https://en.wiktionary.org/wiki/mouvman - kategori orijin: derive nan franse
+- WS-1196 - moun - https://en.wiktionary.org/wiki/moun - kategori orijin: derive nan franse
+- WS-1197 - msye - https://en.wiktionary.org/wiki/msye - orijin pou revizyon
+- WS-1198 - mwa - https://en.wiktionary.org/wiki/mwa - kategori orijin: derive nan franse
+- WS-1199 - mwen - https://en.wiktionary.org/wiki/mwen - kategori orijin: derive nan franse
+- WS-1200 - mwens - https://en.wiktionary.org/wiki/mwens - kategori orijin: derive nan franse
+
+Total antre ki gen paj: 1200
